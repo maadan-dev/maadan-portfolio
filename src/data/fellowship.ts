@@ -14,10 +14,10 @@ export const REPO_URL = "https://github.com/maadan-dev/python-project-series";
 export const projectUrl = (slug: string) => `${REPO_URL}/tree/HEAD/${slug}`;
 
 export const fellowshipIntro =
-  "A Python project series, one repo, built during the Learn2Earn AI Engineering Fellowship. Each project links to its README for the full writeup.";
+  "A five-project Python series built during the Learn2Earn AI Engineering Fellowship, progressing from CLI fundamentals to a deployed FastAPI API. I wrote the project logic, using AI for code review and for Sudoku UI styling. Each project links to its README for implementation details, bugs and lessons learned.";
 
 export const recurringTheme =
-  "Across the first four projects the bugs came down to state ownership, actual types, and execution order. In Project 5, type hints with Pydantic and Pyright caught boundary mismatches before runtime — shifting effort from debugging typos to schema design.";
+  "Across the series, the recurring lessons were state ownership, correct data types, execution order and validating request boundaries before runtime.";
 
 export const nowBuilding = "Project 6 (Planning)";
 

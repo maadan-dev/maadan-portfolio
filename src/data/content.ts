@@ -4,21 +4,22 @@ export const personalInfo = {
   name: "YEKEEN MAADAN",
   role: "Software Developer",
   headline: "I don't build demos. I ship products.",
-  subHeadline: "Mathematics graduate turned software developer. Fellow at the Learn2Earn AI Engineering Fellowship (selected from ~50,000 applicants) — building production-grade web applications and systems.",
-  about: "I studied Mathematics at FUNAAB — it taught me to break problems into provable steps before writing a line of code. After NYSC as a STEM educator, I learned to build by shipping for paying clients, not following tutorials.\n\nMy main product is NextRole NG, an AI-powered CV optimizer built for Nigerian job seekers that earned organic traction on launch day through unprompted WhatsApp shares with zero ad spend. I've also engineered client solutions including an agribusiness legal contract generator, luxury safari platforms, nonprofit foundations, and executive digital platforms.\n\nCurrently an AI Engineering Fellow at Learn2Earn, deepening backend and systems engineering across Go, Python, and TypeScript, and documenting each build in public.",
+  subHeadline: "Learn2Earn AI Engineering Fellow (Cohort 2), focused on backend development and LLM applications while taking on select freelance work.",
+  about: "I studied Mathematics at FUNAAB, where I learned to break complex problems into structured steps. Since 2023, I've built websites and digital tools for paying clients across e-commerce, travel, nonprofit and executive work. I also served as a Mathematics and Further Mathematics teacher during NYSC. I'm now a Learn2Earn AI Engineering Fellow, focusing on backend development with Python and Go and building LLM-powered applications such as NextRole NG.",
   email: "maadan.dev@gmail.com",
   github: "https://github.com/maadan-dev",
   linkedin: "https://www.linkedin.com/in/abdulyekeenmaadan",
   twitter: "https://x.com/maadan_dev",
   resumePdf: "/resume",
-  personality: "Open to freelance contracts, part-time remote roles, and gig-based work."
+  personality: "Open to select freelance and part-time remote work."
 };
 
 
 export const education = {
   degree: "B.Sc. Mathematics",
   institution: "Federal University of Agriculture, Abeokuta",
-  description: "A mathematics degree taught me to break problems into provable steps before writing any code. That same discipline — structure first, then execution — shapes how I approach systems architecture, data modeling, and debugging."
+  duration: "2019 – 2024",
+  description: "A mathematics degree taught me to break problems into structured steps before writing code. That discipline shapes how I approach data modeling, algorithms and debugging."
 };
 
 export const fellowship = {
@@ -27,10 +28,10 @@ export const fellowship = {
   duration: "July 2026 – Present (24 months)",
   location: "Yaba, Lagos",
   status: "Active Fellow",
-  founder: "Iyinoluwa Aboyeji (Co-founder, Andela & Flutterwave)",
-  platform: "01-edu (peer-to-peer, project-based)",
-  selection: "Competitive — selected from ~50,000 Lagos applicants via gamified assessment and 30-day Go/Shell piscine",
-  description: "A tuition-free, 2-year fellowship training AI-native software engineers for global tech roles. Selected through a rigorous process: a gamified cognitive assessment, followed by a 30-day systems programming piscine in Go and Shell with zero instruction — peer-to-peer learning only."
+  description: "Learn2Earn AI Engineering Fellowship — Cohort 2. A 24-month programme focused on AI engineering and practical software development. Began in July 2026.",
+  piscineTitle: "Learn2Earn Piscine",
+  piscineDuration: "March 2026",
+  piscineDescription: "Learn2Earn Piscine — Completed March 2026. Four-week systems programming bootcamp covering Go, algorithms and Unix shell."
 };
 
 export const testimonials = [
@@ -44,43 +45,43 @@ export const testimonials = [
 export const projects: Project[] = [
   {
     title: "NextRole NG",
-    role: "Sole Developer — Full-Stack",
-    problem: "Nigerian graduates send one generic CV to every role — Sales, Tech, Admin, Graduate Trainee programs. Global tools like Teal and Resume Worded don't understand NYSC, GTBank's 2:1 requirement, or Lagos private sector CV conventions.",
-    execution: "Built a two-phase Gemini AI pipeline: Phase 1 extracts verified CV facts, Phase 2 generates tailored rewrites and strategy. SSE streaming shows real results in ~15 seconds. Handles Canva CVs via multimodal PDF extraction. Click-to-edit inline CV editor with live PDF sync.",
-    result: "Launched April 13, 2026. Got organic traction on day one — real users sharing it in WhatsApp groups unprompted. No marketing spend. On hold — active development resumes post-fellowship.",
-    tech: ["Go", "React", "TypeScript", "Tailwind CSS", "Gemini API", "Supabase"],
+    role: "Developer — AI CV Tool",
+    problem: "An AI-powered CV analysis and generation tool for Nigerian job seekers.",
+    execution: "Built a two-stage LLM pipeline: extracts facts from uploaded CVs, then generates tailored rewrites for Nigerian job categories. Integrated Gemini API initially, then migrated model inference to Groq, with PDF input and streamed responses.",
+    result: "Launched in 2026 and tried by around 30 people. Development is currently paused while I focus on the fellowship.",
+    tech: ["Go", "React", "TypeScript", "Tailwind CSS", "Groq API", "Supabase"],
     image: "/nextrole-ng.mp4",
     link: "https://nextroleng.tech",
-    github: 'https://github.com/maadan-dev/nextrole-ng-frontend',
+    github: 'https://github.com/maadan-dev/nextrole-ng',
+    caseStudy: "/projects/nextrole-ng",
     featured: true,
     highlights: [
-      "Two-phase AI pipeline separating fact extraction from generation to prevent hallucination",
-      "Role-specific prompt modules for 10 Nigerian job categories with hard-coded institutional knowledge",
-      "ATS-readable PDF generation with inline click-to-edit fields"
+      "Two-stage LLM pipeline: extracts facts from uploaded CVs, then generates tailored rewrites for Nigerian job categories.",
+      "Role-specific prompt modules tailored to 10 Nigerian job categories.",
+      "ATS-readable PDF output with inline editable fields."
     ]
   },
   {
     title: "Document Automation (Maadan Tools)",
-    role: "Sole Developer (Contract)",
-    problem: "A Lagos agribusiness needed to stop generating land contracts in Microsoft Word — eliminating typing errors, manual ROI calculations, and the security risk of sending client data to a backend server.",
-    execution: "Engineered a zero-backend, fully client-side generator using Next.js and @react-pdf/renderer. Resolved complex PDF ligature rendering bugs (GSUB font table stripping) and built a dynamic calculations engine for document clauses.",
-    result: "Generates print-ready Deeds of Assignment and Farm Management Agreements in under 2 seconds. Runs entirely in the client's browser, preserving 100% data privacy.",
+    role: "Developer (Contract)",
+    problem: "An in-browser document generator for a Lagos agribusiness, generating print-ready Deeds of Assignment and Farm Management Agreements from structured form inputs.",
+    execution: "Built a client-side PDF generator using Next.js and @react-pdf/renderer with dynamic legal clause selection based on payment schedules and plot calculations, plus custom font handling for the naira symbol (₦).",
+    result: "Generates print-ready Deeds of Assignment and Farm Management Agreements from structured form inputs in the browser.",
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     image: "/images/davidorlah-generator.webp",
     link: "https://tools.maadan.dev/davidorlah",
     featured: true,
     highlights: [
-      "100% client-side compilation ensuring zero sensitive data leaves the device",
-      "Dynamic legal clause mapping based on payment schedules and plot calculations",
-      "Robust custom font injection mapping the Naira symbol (₦) correctly in PDF"
+      "Client-side PDF generation with dynamic legal clauses based on payment schedules and plot calculations.",
+      "Configured PDF font handling so the naira symbol (₦) renders correctly."
     ]
   },
   {
     title: "Executive Persona — segunalabi.me",
-    role: "Frontend Developer (Repeat Client)",
-    problem: "Build an authoritative digital presence for a diplomatic executive and MD of Davidorlah Nigeria Limited.",
-    execution: "Designed and implemented a clean design system focusing on typography, whitespace, and high-performance load times. Contracted again for updates — second engagement with the same client.",
-    result: "Established a commanding web presence, optimized for both desktop and mobile viewing with zero layout shift.",
+    role: "Frontend Developer",
+    problem: "Portfolio website for the MD of Davidorlah Nigeria Limited.",
+    execution: "Built and launched a responsive executive portfolio website using React, JavaScript and Tailwind CSS.",
+    result: "Delivered a responsive executive portfolio website optimized for desktop and mobile viewing.",
     tech: ["React", "JavaScript", "Tailwind CSS"],
     image: "/images/segunalabi.webp",
     link: "https://segunalabi.me"
@@ -88,19 +89,19 @@ export const projects: Project[] = [
   {
     title: "ATEKER Luxury Safaris",
     role: "UI Developer (Contract)",
-    problem: "Needed a modern, responsive web presence that reflected the premium nature of their safari services.",
-    execution: "Developed the responsive hero section, interactive horizontal scroll cards, and collaborated on a brand visual refresh using React, Tailwind, and Framer Motion.",
-    result: "Delivered a mobile-optimized landing experience with improved usability and premium aesthetics.",
-    tech: ["React", "TypeScript", "TailwindCSS", "Framer Motion"],
+    problem: "Responsive website for a luxury safari brand.",
+    execution: "Developed the responsive hero section and interactive horizontal scroll cards using React, TypeScript, Tailwind CSS and Framer Motion.",
+    result: "Delivered a responsive landing experience built with React, TypeScript, Tailwind CSS and Framer Motion.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     image: "/images/ensii.webp",
     link: "https://ensiisafaris.ca/"
   },
   {
     title: "Jaytee Fayemi Foundation",
     role: "Web Developer (Contract)",
-    problem: "A nonprofit foundation needed a professional web presence that clearly communicated their mission, values, and programs to donors and beneficiaries.",
-    execution: "Built a 5-page responsive website with clear information architecture, donation CTAs, and a visual identity that reflects the foundation's work in community development.",
-    result: "Client said the work was 'visually appealing, top-notch, and exceeded expectations.' The site launched and serves as the foundation's primary public-facing platform.",
+    problem: "WordPress website for a nonprofit foundation communicating its mission, values and programs.",
+    execution: "Built a responsive WordPress website with clear information architecture and donation calls to action.",
+    result: "Delivered the foundation's public-facing WordPress website. Client feedback highlighted its organization and visual clarity.",
     tech: ["WordPress", "CSS"],
     image: "/images/JTFfoundation.webp"
   }
@@ -108,19 +109,50 @@ export const projects: Project[] = [
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Core Languages",
-    skills: ["JavaScript (ES6+)", "TypeScript", "Python", "HTML5/CSS3"]
+    title: "Languages",
+    skills: ["Python", "JavaScript (ES6+)", "TypeScript"]
   },
   {
-    title: "Frameworks & Tools",
+    title: "Frontend",
+    skills: ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "Framer Motion"]
+  },
+  {
+    title: "Backend and Data",
+    skills: ["Go", "FastAPI", "Pydantic", "SQLite", "Supabase", "REST APIs"]
+  },
+  {
+    title: "LLM Development",
+    skills: ["Groq API", "Gemini API", "Prompt Design", "LLM Applications"]
+  },
+  {
+    title: "Developer Workflow",
+    skills: ["Git/GitHub", "Cursor", "Codex", "Antigravity"]
+  }
+];
+
+export const resumeSkillCategories: SkillCategory[] = [
+  {
+    title: "Programming",
+    skills: ["Python", "JavaScript (ES6+)", "TypeScript", "HTML/CSS"]
+  },
+  {
+    title: "Frontend",
     skills: ["React", "Next.js", "Tailwind CSS", "Framer Motion"]
   },
   {
-    title: "Backend & Infrastructure",
-    skills: ["Go", "Python (FastAPI)", "SQLite", "Supabase", "REST APIs", "Vercel"]
+    title: "Backend and Data",
+    skills: ["Go", "FastAPI", "Pydantic", "SQLite", "Supabase", "REST APIs"]
   },
   {
-    title: "AI & Workflows",
-    skills: ["Gemini API", "Prompt Engineering", "Git/GitHub"]
+    title: "AI and LLMs",
+    skills: ["Groq API", "Gemini API", "Prompt design", "LLM chat assistant with persistent memory"]
+  },
+  {
+    title: "Developer Workflow",
+    skills: ["Git/GitHub", "Cursor", "Codex", "Antigravity"]
+  },
+  {
+    title: "Deployment",
+    skills: ["Vercel", "Render"]
   }
 ];

@@ -56,18 +56,18 @@ export const metadata: Metadata = {
     default: 'Yekeen Maadan | Software Developer — Lagos, Nigeria',
     template: '%s | Yekeen Maadan',
   },
-  description: 'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+  description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
   keywords: [
     'Software Developer',
     'Frontend Developer',
+    'Python',
     'Next.js',
     'React',
     'TypeScript',
     'Go',
     'Lagos',
     'Web Developer Nigeria',
-    'AI-Augmented Development',
-    'Fullstack'
+    'LLM Applications'
   ],
   authors: [{ name: 'Yekeen Maadan' }],
   creator: 'Yekeen Maadan',
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     url: 'https://www.maadan.dev/',
     siteName: 'Maadan Dev',
     title: 'Yekeen Maadan — Software Developer',
-    description: 'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+    description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
     images: [
       {
         url: '/og/og-image.jpg?v=2',
@@ -106,7 +106,7 @@ export const metadata: Metadata = {
     site: '@maadan_dev',
     creator: '@maadan_dev',
     title: 'Yekeen Maadan | Software Developer',
-    description: 'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+    description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
     images: ['/og/og-image.jpg?v=2'],
   },
 };

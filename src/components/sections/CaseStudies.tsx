@@ -1,6 +1,7 @@
 "use client";
 import { useRef } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { motion, useInView } from 'framer-motion';
 import { projects, testimonials } from '../../data/content';
 import { ArrowUpRight } from 'lucide-react';
@@ -387,21 +388,31 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
         )}
 
         {/* Tech stack — inline, no pills */}
-        <div className="flex items-center justify-between gap-4 pt-4 border-t border-zinc-800/40 mt-auto">
+        <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-zinc-800/40 mt-auto">
           <span className="font-mono text-[10px] text-zinc-500 tracking-wide">
             {project.tech.join(' · ')}
           </span>
 
-          {project.github && (
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-mono text-[10px] uppercase tracking-wider text-zinc-500 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
-            >
-              Source Code
-            </a>
-          )}
+          <div className="flex items-center gap-4">
+            {project.caseStudy && (
+              <Link
+                href={project.caseStudy}
+                className="font-mono text-[10px] uppercase tracking-wider text-[#60a5fa] hover:text-white transition-colors whitespace-nowrap"
+              >
+                Case Study →
+              </Link>
+            )}
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-[10px] uppercase tracking-wider text-zinc-500 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
+              >
+                Source Code
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </motion.div>

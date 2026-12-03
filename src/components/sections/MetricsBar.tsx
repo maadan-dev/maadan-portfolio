@@ -56,7 +56,7 @@ export function MetricsBar() {
             maxWidth: 800,
           }}
         >
-          Selected from <span style={{ color: ACCENT, fontWeight: 600 }}>~50,000 applicants</span> for the Learn2Earn AI Engineering Fellowship — building production systems while available for select contracts and part-time remote work.
+          <span style={{ color: ACCENT, fontWeight: 600 }}>Learn2Earn AI Engineering Fellow (Cohort 2)</span>, focused on backend development and LLM applications while taking on select freelance work.
         </motion.p>
       </div>
 

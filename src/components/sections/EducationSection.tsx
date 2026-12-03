@@ -62,8 +62,6 @@ export function EducationSection() {
                   { label: 'Cohort', val: fellowship.cohort },
                   { label: 'Duration', val: fellowship.duration },
                   { label: 'Location', val: fellowship.location },
-                  { label: 'Platform', val: fellowship.platform },
-                  { label: 'Founded by', val: fellowship.founder },
                 ].map((item) => (
                   <div key={item.label} className="flex items-start gap-4">
                     <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 500, fontSize: 10, letterSpacing: '0.2em', textTransform: 'uppercase', color: `rgba(${AR},0.5)`, minWidth: 80, paddingTop: 2 }}>{item.label}</span>
@@ -73,10 +71,10 @@ export function EducationSection() {
               </div>
             </motion.div>
 
-            {/* Selection badge */}
+            {/* Piscine block */}
             <motion.div initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.3 }} style={{ padding: '12px 16px', borderRadius: 6, background: 'rgba(255,255,255,0.02)', border: '1px solid rgba(255,255,255,0.05)' }}>
-              <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 500, fontSize: 10, letterSpacing: '0.18em', textTransform: 'uppercase', color: `rgba(${AR},0.45)`, display: 'block', marginBottom: 4 }}>Selection</span>
-              <span style={{ fontSize: 13, color: 'rgba(250,250,250,0.55)', lineHeight: 1.6 }}>{fellowship.selection}</span>
+              <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 500, fontSize: 10, letterSpacing: '0.18em', textTransform: 'uppercase', color: `rgba(${AR},0.45)`, display: 'block', marginBottom: 4 }}>{fellowship.piscineTitle}</span>
+              <span style={{ fontSize: 13, color: 'rgba(250,250,250,0.55)', lineHeight: 1.6 }}>{fellowship.piscineDescription}</span>
             </motion.div>
 
             {/* Fellowship project series bridge */}

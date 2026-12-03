@@ -66,7 +66,7 @@ export function WritingPreviewSection() {
                 maxWidth: 480
               }}
             >
-              Write-ups on bugs I've chased, production systems I've built, and how I break down engineering problems.
+              Write-ups on bugs I've chased, projects I've shipped, and how I break down engineering problems.
             </motion.p>
           </div>
         </div>

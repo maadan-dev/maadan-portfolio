@@ -11,14 +11,14 @@ import { ContactSection } from '../components/sections/ContactSection';
 export const metadata: Metadata = {
   title: 'Yekeen Maadan | Software Developer — Lagos, Nigeria',
   description:
-    'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+    'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
   alternates: {
     canonical: 'https://www.maadan.dev/',
   },
   openGraph: {
     title: 'Yekeen Maadan — Software Developer',
     description:
-      'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+      'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
     type: 'website',
     url: 'https://www.maadan.dev/',
     siteName: 'Maadan Dev',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Yekeen Maadan | Software Developer',
     description:
-      'Software developer based in Lagos. I build production software for real clients using Next.js, React, TypeScript, and Go. Open for freelance and part-time remote work.',
+      'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
     images: ['/og/og-image.jpg?v=2'],
     site: '@maadan_dev',
     creator: '@maadan_dev',
@@ -65,7 +65,7 @@ export default function HomeRoute() {
                 "@type": "Person",
                 "@id": "https://www.maadan.dev/#person",
                 "name": "Yekeen Maadan",
-                "description": "Full-stack developer based in Lagos, Nigeria. Builds production AI tools and web applications using Next.js, React, TypeScript, and Go. Open for remote freelance and part-time engagements.",
+                "description": "Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.",
                 "jobTitle": "Software Developer",
                 "url": "https://www.maadan.dev",
                 "image": "https://maadan.dev/images/profile.webp?v=2",
@@ -85,17 +85,20 @@ export default function HomeRoute() {
                   "name": "Federal University of Agriculture, Abeokuta"
                 },
                 "knowsAbout": [
-                  "Next.js",
-                  "React",
-                  "TypeScript",
-                  "JavaScript",
                   "Python",
+                  "JavaScript",
+                  "TypeScript",
+                  "React",
+                  "Next.js",
                   "Tailwind CSS",
                   "Go",
+                  "FastAPI",
+                  "Pydantic",
+                  "SQLite",
                   "Supabase",
-                  "Gemini AI",
-                  "Frontend Development",
-                  "AI-Augmented Development"
+                  "Groq API",
+                  "Gemini API",
+                  "LLM Applications"
                 ]
               }
             ]
@@ -106,8 +109,9 @@ export default function HomeRoute() {
       <div className="sr-only">
         <h1>Yekeen Maadan — Software Developer, Lagos, Nigeria</h1>
         <p>
-          Software developer based in Lagos. I build production software for real
-          clients using Next.js, React, TypeScript, and Go. Open for freelance and
+          Software developer based in Lagos. I build client-facing web
+          applications with React, Next.js and TypeScript, and develop backend
+          and LLM projects with Python and Go. Open to select freelance and
           part-time remote work.
         </p>
       </div>

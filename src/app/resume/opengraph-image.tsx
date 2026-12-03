@@ -70,7 +70,7 @@ export default async function Image() {
               textAlign: 'center',
             }}
           >
-            Next.js · React · TypeScript · Go · AI-Augmented Development
+            Python · Go · React · Next.js · TypeScript · LLM Applications
           </p>
           <div
             style={{

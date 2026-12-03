@@ -10,6 +10,7 @@ export interface Project {
   featured?: boolean;
   highlights?: string[];
   github?: string;
+  caseStudy?: string;
 }
 
 export interface Metric {

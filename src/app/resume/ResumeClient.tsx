@@ -2,59 +2,81 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
-import { personalInfo, projects, skillCategories } from '../../data/content';
+import Link from 'next/link';
+import { personalInfo, projects, resumeSkillCategories } from '../../data/content';
 
 // Unified structured data for experience, education, certifications, and additional notes
 const experienceData = [
   {
-    role: "Contract Frontend Developer",
+    role: "Freelance Web and E-commerce Developer",
     company: "Self-Employed",
-    duration: "May 2023 – Dec 2025",
-    tags: ["nextjs", "react", "typescript", "javascript", "framer-motion", "tailwind-css", "figma", "chrome-devtools", "rest-apis"],
+    duration: "2023 – Present",
+    tags: ["nextjs", "react", "typescript", "javascript", "framer-motion", "tailwind-css", "html-css"],
     category: "frontend",
     bullets: [
-      "Delivered production Next.js and React/TypeScript interfaces for paying clients across travel, non-profit, and executive persona verticals — including ATEKER Luxury Safaris (Canada) and a diplomatic executive's digital platform (segunalabi.me).",
-      "Built interactive UI components with Framer Motion; enforced strict TypeScript typing across API boundaries; developed dev-mode fallbacks to maintain build velocity.",
-      "Managed full project cycles independently — scoping, building, testing, and deploying without institutional support."
+      "Built and shipped client websites using React and Next.js, including ATEKER Luxury Safaris and the segunalabi.me executive platform.",
+      "Delivered Shopify, Etsy and print-on-demand store setups, plus a WordPress website for Jaytee Fayemi Foundation.",
+      "Worked on client delivery and SEO across e-commerce, travel, nonprofit and executive projects."
+    ]
+  },
+  {
+    role: "Client Service Executive",
+    company: "Davidorlah Nigeria Limited",
+    duration: "February 2026",
+    tags: ["react", "javascript", "tailwind-css"],
+    category: "frontend",
+    bullets: [
+      "Handled IT support and client queries, supported domain registration and executive digital setup, and independently built the CEO's portfolio website."
+    ]
+  },
+  {
+    role: "Mathematics and Further Mathematics Teacher (NYSC)",
+    company: "Royal Brook High School",
+    duration: "January 2025 – December 2025",
+    tags: ["mathematics"],
+    category: "go",
+    bullets: [
+      "Delivered Mathematics and Further Mathematics lessons and coordinated classroom learning."
     ]
   }
 ];
 
 const educationData = [
   {
-    role: "Learn2Earn AI Engineering Fellowship",
-    company: "Learn2Earn · Cohort 2",
+    role: "Learn2Earn AI Engineering Fellowship — Cohort 2",
+    company: "Learn2Earn · Yaba, Lagos",
     duration: "July 2026 – Present",
-    tags: ["learn2earn"],
+    tags: ["learn2earn", "python", "go", "groq-api", "gemini-api"],
     category: "ai go",
-    description: "Tuition-free, 24-month systems and AI software engineering program founded by Iyinoluwa Aboyeji (Andela, Flutterwave). Selected through a highly competitive assessment process from ~50,000 Lagos applicants. Located in Yaba, Lagos."
+    description: "24-month programme focused on AI engineering and practical software development. Yaba, Lagos."
   },
   {
-    role: "01-edu Piscine",
+    role: "Learn2Earn Piscine",
     company: "Learn2Earn",
     duration: "March 2026",
     tags: ["go", "learn2earn", "unix-shell"],
     category: "go",
-    description: "Intensive 4-week systems programming bootcamp focusing on Go, data structures, algorithms, and Unix shell environment. Deep peer-to-peer collaboration and test-driven development."
+    description: "Four-week systems programming bootcamp covering Go, algorithms and Unix shell."
   },
   {
     role: "B.Sc. Mathematics",
-    company: "Federal University of Agriculture, Abeokuta (FUNAAB)",
+    company: "Federal University of Agriculture, Abeokuta",
     duration: "2019 – 2024",
     tags: ["mathematics"],
     category: "go",
-    description: "Mathematics background trains a structured, logic-driven approach to architectural decisions, debugging, complex logic state modeling, and problem decomposition."
+    description: "Federal University of Agriculture, Abeokuta (FUNAAB). Strong foundation in problem decomposition and algorithmic problem solving."
   }
 ];
 
 const certifications = [
+  { name: "Python Developer Certification", issuer: "freeCodeCamp", date: "August 2026", category: "go" },
   { name: "Responsive Web Design", issuer: "freeCodeCamp", date: "June 2022", category: "frontend" },
   { name: "NYSC Discharge Certificate", issuer: "National Youth Service Corps", date: "2025", category: "go" }
 ];
 
 const additionalInfo = [
-  "Self-taught developer — built real client projects from scratch without formal CS training or bootcamp support prior to Learn2Earn.",
-  "Mathematics background informs structured debugging, algorithm analysis, and state machine architecture."
+  "Strongest in Python and algorithmic problem solving, with client-facing experience in React, Next.js and TypeScript.",
+  "Uses AI coding tools (Cursor, Codex, Antigravity) in workflow while reviewing and validating implementation details."
 ];
 
 export function ResumeClient() {
@@ -143,16 +165,20 @@ export function ResumeClient() {
     if (name.includes('next.js') || name.includes('nextjs')) return 'nextjs';
     if (name.includes('typescript')) return 'typescript';
     if (name.includes('javascript') || name.includes('es6+')) return 'javascript';
+    if (name.includes('html')) return 'html-css';
     if (name.includes('python')) return 'python';
     if (name === 'go' || name.includes('go (net') || name.includes('go,')) return 'go';
+    if (name.includes('fastapi')) return 'fastapi';
+    if (name.includes('pydantic')) return 'pydantic';
+    if (name.includes('sqlite')) return 'sqlite';
     if (name.includes('react')) return 'react';
     if (name.includes('tailwind')) return 'tailwind-css';
+    if (name.includes('groq')) return 'groq-api';
     if (name.includes('gemini')) return 'gemini-api';
     if (name.includes('supabase')) return 'supabase';
-    if (name.includes('railway')) return 'railway';
+    if (name.includes('render')) return 'render';
     if (name.includes('vercel')) return 'vercel';
     if (name.includes('framer') || name.includes('motion')) return 'framer-motion';
-    if (name.includes('sse') || name.includes('streaming')) return 'sse-streaming';
     if (name.includes('learn2earn') || name.includes('fellowship')) return 'learn2earn';
     if (name.includes('math')) return 'mathematics';
     return name.replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
@@ -222,35 +248,35 @@ export function ResumeClient() {
         case 'summary':
           setTerminalOutput(prev => [...prev, {
             type: 'success',
-            text: 'Yekeen Maadan · Software Developer\nLagos-based developer with a Mathematics background and 2+ years delivering production client applications across the full stack (Next.js, React, TypeScript, Go).\nFellow at the Learn2Earn AI Engineering Fellowship (Cohort 2), selected from ~50,000 applicants.'
+            text: 'Yekeen Maadan · Software Developer\nSoftware developer with a Mathematics background and 2+ years building and shipping client websites and digital tools. Strongest in Python and algorithmic problem solving, with client-facing experience in React, Next.js and TypeScript. Currently a Learn2Earn AI Engineering Fellow (Cohort 2), working on backend and LLM applications with Python, Go, Gemini and Groq.'
           }]);
           break;
 
         case 'projects':
           setTerminalOutput(prev => [...prev, {
             type: 'success',
-            text: 'NextRole NG — Full-Stack AI CV Optimisation Tool (nextroleng.tech)\n• Built a two-phase Gemini AI pipeline for tailored CV fact extractions and categories re-writing.\n• Designed SSE streaming pipelines for real-time extraction (~15s) with multimodal PDF extraction.\n• Stack: Go, Next.js, React, TypeScript, Tailwind, Gemini API, Supabase, Railway, Vercel.'
+            text: 'NextRole NG — AI CV Analysis & Generation Tool (nextroleng.tech)\n• Built a two-stage LLM pipeline that extracts structured facts from uploaded CVs, then generates tailored rewrites for 10 Nigerian job categories.\n• Integrated Gemini API initially, then migrated model inference to Groq; added PDF CV input and streamed responses.\n• Approximately 30 people have tried the product. Stack: Go, React, TypeScript, Tailwind CSS, Supabase, Groq API.'
           }]);
           break;
 
         case 'experience':
           setTerminalOutput(prev => [...prev, {
             type: 'success',
-            text: 'Contract Frontend Developer — Self-Employed (May 2023 - Dec 2025)\n• Shipped high-performance Next.js and React/TypeScript applications vertically for paying international clients (ATEKER Luxury Safaris, segunalabi.me).\n• Implemented interactive visual transitions using Framer Motion and typed API boundaries.'
+            text: 'Freelance Web and E-commerce Developer — Self-Employed (2023 – Present)\n• Built and shipped client websites using React and Next.js, including ATEKER Luxury Safaris and the segunalabi.me executive platform.\n• Delivered Shopify, Etsy and print-on-demand store setups, plus a WordPress website for Jaytee Fayemi Foundation.\n\nClient Service Executive — Davidorlah Nigeria Limited (February 2026)\n• Handled IT support and client queries, supported domain registration and executive digital setup, and independently built the CEO\'s portfolio website.\n\nMathematics and Further Mathematics Teacher (NYSC) — Royal Brook High School (January 2025 – December 2025)\n• Delivered Mathematics and Further Mathematics lessons and coordinated classroom learning.'
           }]);
           break;
 
         case 'skills':
           setTerminalOutput(prev => [...prev, {
             type: 'info',
-            text: 'Languages: TypeScript, JavaScript, Python, Go, HTML5, CSS3\nFrameworks: Next.js, React, Vite, Tailwind CSS, Framer Motion\nBackend & DB: Go (net/http), Supabase (PostgreSQL), REST, SSE Streaming\nAI & Workflows: Gemini API, Prompt Engineering, Git, Vercel, Railway'
+            text: 'Programming: Python, JavaScript (ES6+), TypeScript, HTML/CSS\nFrontend: React, Next.js, Tailwind CSS, Framer Motion\nBackend and Data: Go, FastAPI, Pydantic, SQLite, Supabase, REST APIs\nAI and LLMs: Groq API, Gemini API, prompt design, LLM chat assistant with persistent memory\nDeveloper Workflow: Git/GitHub, Cursor, Codex, Antigravity\nDeployment: Vercel, Render'
           }]);
           break;
 
         case 'education':
           setTerminalOutput(prev => [...prev, {
             type: 'info',
-            text: '• Learn2Earn AI Engineering Fellowship | Learn2Earn (Cohort 2, Active Fellow)\n• 01-edu Piscine | Learn2Earn (March 2026 boot camp in Go & Unix shell)\n• B.Sc. Mathematics | FUNAAB (2019 - 2024)'
+            text: '• Learn2Earn AI Engineering Fellowship — Cohort 2 (July 2026 – Present, Yaba, Lagos)\n• Learn2Earn Piscine (March 2026 — Go, algorithms and Unix shell)\n• B.Sc. Mathematics — Federal University of Agriculture, Abeokuta (2019 – 2024)'
           }]);
           break;
 
@@ -305,13 +331,28 @@ export function ResumeClient() {
     if (proj.title === 'NextRole NG') {
       return {
         ...proj,
+        problem: "An AI-powered CV analysis and generation tool for Nigerian job seekers.",
+        tech: ["Go", "React", "TypeScript", "Tailwind CSS", "Supabase", "Groq API"],
         category: 'ai go frontend',
-        tags: ['go', 'nextjs', 'react', 'typescript', 'tailwind-css', 'gemini-api', 'supabase', 'railway', 'vercel', 'sse-streaming'],
+        tags: ['go', 'react', 'typescript', 'tailwind-css', 'supabase', 'groq-api', 'gemini-api'],
         bullets: [
-          "Built a two-phase Gemini AI pipeline: Phase 1 extracts verified CV facts, Phase 2 generates tailored rewrites per Nigerian job category — reducing hallucination and improving output reliability.",
-          "Implemented SSE streaming for real-time results (~15 seconds), with multimodal PDF extraction handling Canva-formatted CVs.",
-          "Built role-specific prompt modules for 10 Nigerian job categories with hard-coded institutional knowledge of the local hiring market.",
-          "Gained organic traction within the first week — users sharing the tool in WhatsApp groups unprompted with zero marketing spend."
+          "Built a two-stage LLM pipeline that extracts structured facts from uploaded CVs, then generates tailored rewrites for 10 Nigerian job categories.",
+          "Integrated Gemini API initially, then migrated model inference to Groq; added PDF CV input and streamed responses.",
+          "Generated ATS-readable PDF output with inline editable fields.",
+          "Approximately 30 people have tried the product."
+        ]
+      };
+    }
+    if (proj.title.includes('Document Automation')) {
+      return {
+        ...proj,
+        problem: "An in-browser document generator for a Lagos agribusiness, generating print-ready Deeds of Assignment and Farm Management Agreements from structured form inputs.",
+        category: 'frontend',
+        tags: proj.tech.map(t => getTagKey(t)),
+        bullets: [
+          "Generates PDFs client-side from structured form data.",
+          "Selects dynamic legal clauses based on payment schedules and plot calculations.",
+          "Handles PDF font rendering, including the naira symbol (₦)."
         ]
       };
     }
@@ -390,7 +431,7 @@ export function ResumeClient() {
                 <span className="bg-gradient-to-r from-text-primary to-text-secondary bg-clip-text text-transparent">Maadan</span>
               </h1>
               <p className="text-xs text-text-secondary leading-relaxed font-light">
-                Next.js &middot; React &middot; TypeScript &middot; Go &middot; AI-Augmented Development
+                Python &middot; Go &middot; React &middot; Next.js &middot; TypeScript &middot; LLM Applications
               </p>
             </div>
 
@@ -534,14 +575,16 @@ export function ResumeClient() {
               <span className="h-[1px] bg-border/50 flex-grow" />
             </h2>
             <p className="text-[15px] text-text-secondary leading-relaxed font-light">
-              Software developer with a Mathematics background and 2+ years delivering production applications for real clients. 
-              Ships across the full stack &mdash; <strong onClick={(e) => handleTagClick(e, 'nextjs')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'nextjs' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Next.js</strong>,{' '}
+              Software developer with a Mathematics background and 2+ years building and shipping client websites and digital tools. Strongest in{' '}
+              <strong onClick={(e) => handleTagClick(e, 'python')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'python' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Python</strong> and algorithmic problem solving, with client-facing experience in{' '}
               <strong onClick={(e) => handleTagClick(e, 'react')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'react' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>React</strong>,{' '}
-              <strong onClick={(e) => handleTagClick(e, 'typescript')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'typescript' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>TypeScript</strong>,{' '}
-              <strong onClick={(e) => handleTagClick(e, 'go')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'go' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Go</strong> &mdash; and builds AI-augmented products using{' '}
+              <strong onClick={(e) => handleTagClick(e, 'nextjs')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'nextjs' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Next.js</strong> and{' '}
+              <strong onClick={(e) => handleTagClick(e, 'typescript')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'typescript' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>TypeScript</strong>. Currently a{' '}
+              <strong onClick={(e) => handleTagClick(e, 'learn2earn')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'learn2earn' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Learn2Earn AI Engineering Fellow</strong> (Cohort 2), working on backend and LLM applications with{' '}
+              <strong onClick={(e) => handleTagClick(e, 'python')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'python' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Python</strong>,{' '}
+              <strong onClick={(e) => handleTagClick(e, 'go')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'go' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Go</strong>,{' '}
               <strong onClick={(e) => handleTagClick(e, 'gemini-api')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'gemini-api' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Gemini</strong> and{' '}
-              <strong onClick={(e) => handleTagClick(e, 'sse-streaming')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'sse-streaming' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>SSE streaming</strong> pipelines. Selected from ~50,000 Lagos applicants for the{' '}
-              <strong onClick={(e) => handleTagClick(e, 'learn2earn')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'learn2earn' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Learn2Earn AI Engineering Fellowship</strong> (Cohort 2, 2026&ndash;2028).
+              <strong onClick={(e) => handleTagClick(e, 'groq-api')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'groq-api' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Groq</strong>.
             </p>
           </section>
 
@@ -570,14 +613,21 @@ export function ResumeClient() {
                         </h3>
                         <span className="font-mono text-[9px] uppercase tracking-wider text-accent mt-2 block">{proj.role}</span>
                       </div>
-                      {proj.link && (
-                        <a href={proj.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
-                          <span>Live</span>
-                          <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                          </svg>
-                        </a>
-                      )}
+                      <div className="flex items-center gap-2 shrink-0">
+                        {proj.caseStudy && (
+                          <Link href={proj.caseStudy} className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-xs font-medium text-accent hover:bg-accent/20 transition-colors">
+                            <span>Case Study</span>
+                          </Link>
+                        )}
+                        {proj.link && (
+                          <a href={proj.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
+                            <span>Live</span>
+                            <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                          </a>
+                        )}
+                      </div>
                     </header>
 
                     <div className="relative z-10">
@@ -672,12 +722,12 @@ export function ResumeClient() {
               <span className="h-[1px] bg-border/50 flex-grow" />
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {skillCategories.map(cat => {
+              {resumeSkillCategories.map(cat => {
                 // Determine if category belongs to active category filter
                 const isCategoryActive = activeFilter === 'all' || 
-                  (activeFilter === 'frontend' && (cat.title.includes('Frameworks') || cat.title.includes('Core'))) ||
-                  (activeFilter === 'go' && (cat.title.includes('Backend') || cat.title.includes('Core'))) ||
-                  (activeFilter === 'ai' && cat.title.includes('AI'));
+                  (activeFilter === 'frontend' && (cat.title.includes('Frontend') || cat.title.includes('Programming') || cat.title.includes('Deployment'))) ||
+                  (activeFilter === 'go' && (cat.title.includes('Backend') || cat.title.includes('Programming') || cat.title.includes('Deployment'))) ||
+                  (activeFilter === 'ai' && (cat.title.includes('AI') || cat.title.includes('Workflow')));
                 
                 return (
                   <div 
@@ -790,7 +840,7 @@ export function ResumeClient() {
 
           {/* Small details Actively Maintained Timestamp */}
           <div className="text-right text-[10px] font-mono text-text-secondary/20 pt-6">
-            Last updated: June 2026
+            Last updated: December 2026
           </div>
         </main>
       </div>

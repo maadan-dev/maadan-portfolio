@@ -13,7 +13,7 @@ export function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
-  const isBlogPage = pathname.startsWith('/blog') || pathname === '/writing' || pathname === '/fellowship';
+  const isBlogPage = pathname.startsWith('/blog') || pathname === '/writing' || pathname === '/fellowship' || pathname.startsWith('/projects');
   const isHomePage = pathname === '/';
 
   useEffect(() => {

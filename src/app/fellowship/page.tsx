@@ -1,18 +1,16 @@
 import type { Metadata } from "next";
 import { FellowshipView } from "@/views/FellowshipView";
-import { fellowshipIntro, projects, recurringTheme } from "@/data/fellowship";
+import { fellowshipIntro } from "@/data/fellowship";
 
 export const metadata: Metadata = {
   title: "Fellowship",
-  description:
-    "A Python project series built during the Learn2Earn AI Engineering Fellowship — one repo, real bugs, and what each project taught me.",
+  description: fellowshipIntro,
   alternates: {
     canonical: "https://www.maadan.dev/fellowship",
   },
   openGraph: {
-    title: "Fellowship | Yekeen Maadan",
-    description:
-      "A Python project series built during the Learn2Earn AI Engineering Fellowship — one repo, real bugs, and what each project taught me.",
+    title: "Learn2Earn AI Engineering Fellowship — Python Project Series | Yekeen Maadan",
+    description: fellowshipIntro,
     url: "https://www.maadan.dev/fellowship",
     siteName: "Maadan Dev",
     images: [
@@ -20,15 +18,14 @@ export const metadata: Metadata = {
         url: "/og/fellowship.jpg",
         width: 1200,
         height: 630,
-        alt: "Fellowship Python Project Series — Yekeen Maadan",
+        alt: "Learn2Earn AI Engineering Fellowship — Python Project Series",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fellowship | Yekeen Maadan",
-    description:
-      "A Python project series built during the Learn2Earn AI Engineering Fellowship — one repo, real bugs, and what each project taught me.",
+    title: "Learn2Earn AI Engineering Fellowship — Python Project Series | Yekeen Maadan",
+    description: fellowshipIntro,
     images: ["/og/fellowship.jpg"],
     site: "@maadan_dev",
     creator: "@maadan_dev",
@@ -38,29 +35,13 @@ export const metadata: Metadata = {
 export default function FellowshipPage() {
   return (
     <>
-      {/* SEO-visible server-rendered content for search crawlers */}
+      {/* SEO-visible server-rendered summary for search crawlers */}
       <div className="sr-only">
-        <h1>Learn2Earn AI Engineering Fellowship Python Project Series — Yekeen Maadan</h1>
+        <h1>Learn2Earn AI Engineering Fellowship — Python Project Series</h1>
         <p>{fellowshipIntro}</p>
-        <p>{recurringTheme}</p>
-        <ul>
-          {projects.map((p) => (
-            <li key={p.slug}>
-              <h2>
-                {p.number}. {p.title} ({p.type})
-              </h2>
-              <p>{p.concept}</p>
-              <ul>
-                {p.broke.map((b, i) => (
-                  <li key={i}>{b}</li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
       </div>
 
-      {/* Main client view with rich animations and interactive cards */}
+      {/* Main client view with detailed project cards */}
       <div data-nosnippet>
         <FellowshipView />
       </div>

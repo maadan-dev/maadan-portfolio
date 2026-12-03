@@ -71,13 +71,13 @@ export function FellowshipView() {
             </div>
 
             {/* Title: Bebas Neue with Accent Series */}
-            <h1 className="font-bebas text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight text-text-primary leading-[0.92] uppercase mb-2.5 sm:mb-4">
-              FELLOWSHIP <span className="text-accent">SERIES.</span>
+            <h1 className="font-bebas text-3xl sm:text-5xl md:text-6xl tracking-tight text-text-primary leading-[0.95] uppercase mb-2.5 sm:mb-4">
+              Learn2Earn AI Engineering Fellowship — <span className="text-accent">Python Project Series</span>
             </h1>
 
-            {/* Short, Punchy Subtitle — Constrained width */}
-            <p className="font-sans text-xs sm:text-base text-text-secondary font-light max-w-[280px] sm:max-w-lg leading-relaxed mb-4 sm:mb-6">
-              A documented Python series built during the Learn2Earn AI Engineering Fellowship — real bugs, design tradeoffs, and what each build taught me.
+            {/* Introductory description */}
+            <p className="font-sans text-xs sm:text-base text-text-secondary font-light max-w-[300px] sm:max-w-xl leading-relaxed mb-4 sm:mb-6">
+              {fellowshipIntro}
             </p>
 
             {/* Metrics Bar & GitHub CTA — Compact corner arrangement */}
