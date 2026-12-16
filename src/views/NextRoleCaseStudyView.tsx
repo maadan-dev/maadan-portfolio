@@ -8,7 +8,7 @@ export function NextRoleCaseStudyView() {
   const cs = nextRoleCaseStudy;
 
   return (
-    <main className="min-h-screen pt-28 sm:pt-32 pb-24 bg-background text-text-primary">
+    <div className="min-h-screen pt-28 sm:pt-32 pb-24 bg-background text-text-primary">
       <div className="max-w-4xl mx-auto px-5 sm:px-8">
         {/* Back link */}
         <Link
@@ -429,39 +429,38 @@ export function NextRoleCaseStudyView() {
             </div>
           </section>
 
-          {/* 8. Development Process */}
+          {/* 8. Engineering Ownership & Verification */}
           <section aria-labelledby="process">
-            <SectionHeading id="process" index="08" title="My Development Process" />
+            <SectionHeading id="process" index="08" title="Engineering Ownership & Verification" />
             <div className="bg-surface/35 border border-border/70 rounded-2xl p-6 space-y-4 text-sm sm:text-base text-text-secondary leading-relaxed font-light">
               <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-accent">
                 <Terminal className="w-3.5 h-3.5" />
-                <span>How This Was Built</span>
+                <span>Architecture, Debugging &amp; Verification</span>
               </div>
               <p className="m-0">
-                AI coding tools assisted with implementation across both the Go backend and the
-                React/TypeScript frontend — I did not hand-write every line from scratch. My role
-                centered on the engineering decisions that determine whether a system actually works
-                in practice:
+                Shipping an LLM product where hallucinations carry real career risk required tight
+                engineering ownership over architecture, failure modes, and automated verification:
               </p>
               <ul className="space-y-2 pl-5 list-disc text-sm text-text-secondary m-0">
                 <li>
                   Defining the system architecture — splitting the pipeline into two stages,
-                  choosing SSE streaming, designing the 24-hour cache key, and structuring the
-                  modular Go server.
+                  choosing SSE streaming, designing the 24-hour SHA-256 cache key, and structuring
+                  the modular Go server.
                 </li>
                 <li>
-                  Directing implementation step by step — specifying Nigerian HR rules for the 10
-                  role modules, migration from Gemini to Groq, and saved-result persistence.
+                  Encoding domain constraints — specifying Nigerian HR rules for the 10 role
+                  modules, migrating inference from Gemini to Groq, and persisting shareable
+                  reports.
                 </li>
                 <li>
-                  Reviewing generated changes critically — spotting issues like contradictory
-                  matched/missing keywords, degraded cache poisoning, missing OOXML hyperlinks, and
-                  SSE writer concurrency.
+                  Hunting down subtle production bugs — catching contradictory matched/missing
+                  keywords, degraded cache poisoning, missing OOXML hyperlinks in DOCX archives,
+                  and SSE writer concurrency races.
                 </li>
                 <li>
-                  Testing and validating behavior end to end — running the offline Go test suite,
-                  enforcing <code className="font-mono text-xs text-text-primary">-race</code>{" "}
-                  checks in GitHub Actions, and verifying live user flows before shipping.
+                  Validating behavior end to end — maintaining ~87% Go module coverage, enforcing{" "}
+                  <code className="font-mono text-xs text-text-primary">-race</code> checks in
+                  GitHub Actions, and verifying live user flows before shipping.
                 </li>
               </ul>
             </div>
@@ -507,7 +506,7 @@ export function NextRoleCaseStudyView() {
           </Link>
         </footer>
       </div>
-    </main>
+    </div>
   );
 }
 

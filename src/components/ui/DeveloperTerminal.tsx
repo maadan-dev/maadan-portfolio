@@ -10,9 +10,9 @@ const ACCENT = '#60a5fa';
 const TIMEOUT_MS = 20000;
 
 const SUGGESTED_PROMPTS = [
-  'What did Maadan build?',
-  'Why Go + React?',
-  'Is he available for work?',
+  'What AI systems has he built?',
+  'Tell me about the Math Playground & Lab',
+  'Is he available for AI Engineering roles?',
 ];
 
 function getMessageText(m: UIMessage): string {
@@ -165,7 +165,7 @@ export function DeveloperTerminal() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.4 }}
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-6 right-6 z-50 flex items-center justify-center rounded-full shadow-lg group"
+          className="fixed bottom-6 right-6 z-50 flex items-center justify-center rounded-full shadow-lg group no-print"
           style={{
             width: 56,
             height: 56,
@@ -190,7 +190,7 @@ export function DeveloperTerminal() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
             transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-            className="fixed z-50 flex flex-col overflow-hidden"
+            className="fixed z-50 flex flex-col overflow-hidden no-print"
             style={{
               bottom: isExpanded ? 0 : 24,
               right: isExpanded ? 0 : 24,

@@ -56,7 +56,7 @@ export function MetricsBar() {
             maxWidth: 800,
           }}
         >
-          <span style={{ color: ACCENT, fontWeight: 600 }}>Learn2Earn AI Engineering Fellow (Cohort 2)</span>, focused on backend development and LLM applications while taking on select freelance work.
+          <span style={{ color: ACCENT, fontWeight: 600 }}>B.Sc. Mathematics · Learn2Earn AI Engineering Fellow (Cohort 2)</span> — building Python backends, reliable LLM pipelines, and retrieval systems.
         </motion.p>
       </div>
 

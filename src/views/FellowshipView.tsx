@@ -6,6 +6,8 @@ import {
   projectUrl,
   REPO_URL,
   fellowshipIntro,
+  independentNotice,
+  companionLabs,
   recurringTheme,
   nowBuilding,
 } from "../data/fellowship";
@@ -14,7 +16,7 @@ export function FellowshipView() {
   const visibleProjects = projects.filter((project) => !project.draft);
 
   return (
-    <main className="min-h-screen pt-24 sm:pt-28 pb-20 bg-background">
+    <div className="min-h-screen pt-24 sm:pt-28 pb-20 bg-background">
       {/* ── Split Hero: Tall Mobile Height, Bottom-Left Corner Text & Fading Photo ── */}
       <section className="relative w-full border-b border-border/50 overflow-hidden min-h-[72vh] sm:min-h-[44vh] flex flex-col justify-end mb-12 sm:mb-16">
         {/* Right-anchored fading photo backdrop: tall on mobile with head in upper half */}
@@ -61,18 +63,18 @@ export function FellowshipView() {
             {/* Kicker */}
             <div className="flex items-center gap-2.5 sm:gap-3 mb-2 sm:mb-3 flex-wrap">
               <span className="font-mono text-[11px] sm:text-xs uppercase tracking-widest text-accent flex items-center gap-1.5">
-                <span>&gt;_</span> SYSTEMS &amp; AI
+                <span>&gt;_</span> INDEPENDENT ENGINEERING LABS
               </span>
               <span className="h-px w-4 sm:w-6 bg-border/80 hidden sm:inline-block" />
               <span className="inline-flex items-center gap-1.5 font-mono text-[10px] sm:text-[11px] text-text-secondary/70 uppercase tracking-wider">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                LEARN2EARN
+                SELF-DIRECTED
               </span>
             </div>
 
             {/* Title: Bebas Neue with Accent Series */}
             <h1 className="font-bebas text-3xl sm:text-5xl md:text-6xl tracking-tight text-text-primary leading-[0.95] uppercase mb-2.5 sm:mb-4">
-              Learn2Earn AI Engineering Fellowship — <span className="text-accent">Python Project Series</span>
+              Independent Python &amp; AI Builds — <span className="text-accent">Project Series</span>
             </h1>
 
             {/* Introductory description */}
@@ -120,10 +122,71 @@ export function FellowshipView() {
         </div>
       </section>
 
-      {/* ── Main Content: Clean, Minimal Editorial List (No Glassmorphism Cards, No Glowing Blobs) ── */}
+      {/* ── Main Content: Clean, Minimal Editorial List ── */}
       <div className="max-w-3xl mx-auto px-5 md:px-8">
+        {/* Independent Work Framing Callout */}
+        <div className="mb-10 p-4 rounded-xl bg-surface/50 border border-border/70">
+          <p className="font-mono text-xs text-text-secondary leading-relaxed m-0">
+            {independentNotice}
+          </p>
+        </div>
+
+        {/* Independent Companion Labs */}
+        <section aria-labelledby="companion-labs" className="mb-12">
+          <h2
+            id="companion-labs"
+            className="font-mono text-xs tracking-widest uppercase text-accent mb-4"
+          >
+            Independent Companion Repositories
+          </h2>
+          <div className="grid grid-cols-1 gap-4">
+            {companionLabs.map((lab) => (
+              <div
+                key={lab.title}
+                className="p-5 rounded-xl bg-surface/40 border border-border/70 flex flex-col gap-2.5"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h3 className="font-bebas text-2xl tracking-wide text-text-primary m-0 leading-none">
+                    {lab.title}
+                  </h3>
+                  <span className="font-mono text-[10px] tracking-wider uppercase text-text-secondary/75 border border-border/70 rounded-full px-2.5 py-0.5 bg-background/60">
+                    {lab.badge}
+                  </span>
+                </div>
+                <p className="font-sans text-sm text-text-secondary leading-relaxed font-light m-0">
+                  {lab.summary}
+                </p>
+                <div className="flex flex-wrap items-center gap-5 pt-1">
+                  {lab.liveUrl && (
+                    <a
+                      href={lab.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-xs uppercase tracking-widest text-emerald-400 hover:text-white border-b border-emerald-400/40 hover:border-white pb-0.5 transition-colors inline-flex items-center gap-1.5"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                      {lab.liveLabel || "Try Live"} ↗
+                    </a>
+                  )}
+                  <a
+                    href={lab.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-xs uppercase tracking-widest text-accent hover:text-white border-b border-accent/40 hover:border-white pb-0.5 transition-colors"
+                  >
+                    View Repository ↗
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Project List */}
-        <ol className="list-none p-0 m-0" aria-label="Fellowship projects">
+        <h2 className="font-mono text-xs tracking-widest uppercase text-text-secondary/70 mb-4">
+          python-project-series (01 – 05)
+        </h2>
+        <ol className="list-none p-0 m-0" aria-label="Independent Python projects">
           {visibleProjects.map((project) => (
             <li
               key={project.slug}
@@ -222,6 +285,6 @@ export function FellowshipView() {
           Now building — <span className="text-text-primary/80">{nowBuilding}</span>
         </p>
       </div>
-    </main>
+    </div>
   );
 }

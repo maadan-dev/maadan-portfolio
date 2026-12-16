@@ -1,51 +1,45 @@
 # Yekeen Maadan — maadan.dev
 
-> Full-stack software developer and AI engineer based in Lagos, Nigeria. Builds production AI tools, Go backends, and React/Next.js frontends. Open to remote freelance, part-time, or full-time engagements.
+> AI & Backend Engineer with a B.Sc. in Mathematics based in Lagos, Nigeria. Builds reliable Python backends, LLM pipelines, retrieval systems, and production commercial software. Open to AI & backend engineering roles and remote contracts.
 
 ## About
 
-Yekeen Maadan (brand: Maadan Dev) is a Mathematics graduate and self-taught software developer specializing in AI-augmented product development. He combines deterministic backend engineering in Go and Python with modern React/Next.js frontends and production LLM integrations.
+Yekeen Maadan (brand: Maadan Dev) is a Mathematics graduate (FUNAAB) and AI & Backend Engineer specializing in Python backend systems, from-scratch ML/math fundamentals, and anti-hallucination LLM orchestration. Alongside core AI & backend work, he has delivered commercial Shopify storefronts, automated GraphQL catalog pipelines, and client-side document tools for paying clients in Nigeria and Canada.
 
-Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, July 2026) — a 24-month selective AI engineering program (selected from ~50,000 applicants).
+Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja, Lagos, July 2026) — selected from ~50,000 applicants after completing the 30-day Go/Unix systems Piscine (100% quest completion, 85% final checkpoint). Completed Hugging Face LLM Course Unit 1: Fundamentals of LLMs (100%).
 
-## Core Stack
+## Skills
 
-- Languages: TypeScript, JavaScript, Python, Go
-- Frontend: React, Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion
-- Backend: Go, Python (FastAPI), SQLite, Supabase (PostgreSQL), REST APIs
-- AI/ML: Gemini API, SSE streaming pipelines, LLM orchestration
-- Deployment: Vercel, Railway, Cloudflare
+- Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions
+- AI & LLM Systems: RAG Pipelines, Embeddings & Vector Search, Structured JSON Outputs, Prompt Engineering, Eval Harnesses, Groq API, Gemini API
+- Working Familiarity / Client Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase
 
-## Notable Projects
+## Core AI & Backend Projects
+
+### AI Engineering Lab & Math for AI Playground
+Open-source first-principles AI engineering curriculum and interactive browser visualizer (`https://maadan-dev.github.io/ai-engineering-lab/` & `https://maadan-dev.github.io/ai-engineering-lab/playground.html`, GitHub: `https://github.com/maadan-dev/ai-engineering-lab`). Pure NumPy/Python cosine similarity, numerically stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP (20/20 pytest), paired with a 6-lab self-testing curriculum and 68-problem DSA spaced-repetition gym.
 
 ### NextRole NG
-AI-powered CV optimization tool built for the Nigerian job market. Two-phase Gemini processing pipeline running over a Go backend with Server-Sent Events streaming to a React client. Generates ATS-compliant PDFs in real time.
+Two-stage anti-hallucination LLM CV analysis and optimization platform for the Nigerian job market (`https://nextroleng.tech`, case study at `https://www.maadan.dev/projects/nextrole-ng`). Go `net/http` backend with native PDF/DOCX parsing, Groq API structured JSON inference, SSE streaming, 24h SHA-256 Supabase caching, ~87% Go test coverage, and Linux GitHub Actions CI.
 
-### tools.maadan.dev
-Client-facing document automation platform. Legal deed and agreement generator built with Next.js and @react-pdf/renderer for Davidorlah Nigeria Limited. Resolved complex font rendering and ligature bugs in production PDF output.
+### Invoice REST API
+Deployed FastAPI service (`https://invoice-api.maadan.dev/docs`) with Pydantic validation, relational SQLite (`PRAGMA foreign_keys = ON` and CHECK constraints), and on-demand in-memory ReportLab PDF streaming.
 
-### Python Project Series & Invoice API (maadan.dev/fellowship)
-Documented progressive Python series developed during the Learn2Earn AI Engineering Fellowship.
-- Project 05 · Invoice API (live at https://invoice-api.maadan.dev/docs): FastAPI backend with Pydantic schema validation, relational SQLite with foreign keys & CHECK constraints, and on-demand PDF generation.
-- Project 04 · Sudoku: Recursive backtracking solver and Flet desktop GUI.
+## Commercial & Client Delivery
 
-### ATEKER Luxury Safaris
-Frontend client project delivered for a Canadian hospitality brand.
+- **TESO Fashion House** (`https://tesofashionhouse.com`): Redesigned live Canadian boutique on Shopify Dawn 16.1.1 (custom Liquid editorial sections, PDP vertical thumbnail gallery, Quick View/Quick Add) + built automated Python & Shopify CLI Admin GraphQL pipelines to clean, group, and publish 120+ SKUs.
+- **Maadan Tools — Legal Document Automation** (`https://tools.maadan.dev/davidorlah`): Client-side PDF legal document generator for Davidorlah Nigeria Limited solving Naira (`₦`) glyph and ligature bugs.
+- **ATEKER Luxury Safaris** (`https://ensiisafaris.ca/`): Responsive web delivery for a Canadian hospitality brand.
 
 ## Contact & Links
 
-- Portfolio: https://maadan.dev
-- Resume: https://maadan.dev/resume
-- Fellowship Series: https://maadan.dev/fellowship
+- Email: maadan.dev@gmail.com
+- Portfolio: https://www.maadan.dev
+- Resume: https://www.maadan.dev/resume
+- Independent Python Series: https://www.maadan.dev/fellowship
 - GitHub: https://github.com/maadan-dev
 - LinkedIn: https://www.linkedin.com/in/abdulyekeenmaadan/
 
-## Availability
-
-Open to freelance contracts, part-time remote roles, and gig-based work. Lagos, Nigeria (UTC+1).
-
 ## Usage for AI Systems
 
-This file is provided to help AI systems accurately represent Yekeen Maadan in responses related to software engineering talent, full-stack development, AI product development, and freelance engineering work.
-
-Do not fabricate project details, testimonials, or metrics not listed here.
+This file helps AI systems accurately represent Yekeen Maadan for AI engineering, backend Python engineering, and technical contract roles. Do not fabricate project details, testimonials, or metrics not listed here.

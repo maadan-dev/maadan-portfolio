@@ -60,7 +60,7 @@ export default async function Image() {
               textAlign: 'center',
             }}
           >
-            Resume — Software Developer
+            Resume — AI & Backend Engineer
           </p>
           <p
             style={{
@@ -70,7 +70,7 @@ export default async function Image() {
               textAlign: 'center',
             }}
           >
-            Python · Go · React · Next.js · TypeScript · LLM Applications
+            Python · NumPy · FastAPI · LLM Systems · Go · Math
           </p>
           <div
             style={{

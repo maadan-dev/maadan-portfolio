@@ -4,12 +4,10 @@ import { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 
 function useIsTouch() {
-  const [isTouch, setIsTouch] = useState(() => {
-    if (typeof window === 'undefined') return false;
-    return window.matchMedia('(hover: none) and (pointer: coarse)').matches;
-  });
+  const [isTouch, setIsTouch] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia('(hover: none) and (pointer: coarse)');
+    setIsTouch(mq.matches);
     const handler = (e: MediaQueryListEvent) => setIsTouch(e.matches);
     mq.addEventListener('change', handler);
     return () => mq.removeEventListener('change', handler);
@@ -18,12 +16,10 @@ function useIsTouch() {
 }
 
 function usePrefersReducedMotion() {
-  const [reduced, setReduced] = useState(() => {
-    if (typeof window === 'undefined') return false;
-    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  });
+  const [reduced, setReduced] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setReduced(mq.matches);
     const handler = (e: MediaQueryListEvent) => setReduced(e.matches);
     mq.addEventListener('change', handler);
     return () => mq.removeEventListener('change', handler);
@@ -32,6 +28,7 @@ function usePrefersReducedMotion() {
 }
 
 export default function CustomCursor() {
+  const [mounted, setMounted] = useState(false);
   const isTouch = useIsTouch();
   const prefersReducedMotion = usePrefersReducedMotion();
   const [isHovering, setIsHovering] = useState(false);
@@ -43,13 +40,18 @@ export default function CustomCursor() {
   const ringY = useSpring(mouseY, { damping: 28, stiffness: 180, mass: 0.8 });
 
   useEffect(() => {
-    if (isTouch || prefersReducedMotion) return;
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    if (!mounted || isTouch || prefersReducedMotion) return;
+    document.documentElement.classList.add('custom-cursor-active');
     const SELECTORS = 'a, button, [role="button"], [data-hover], input, textarea, select, label';
     const onMove  = (e: MouseEvent) => { mouseX.set(e.clientX); mouseY.set(e.clientY); setIsVisible(true); };
     const onLeave = () => setIsVisible(false);
     const onEnter = () => setIsVisible(true);
-    const onOver  = (e: MouseEvent) => { if ((e.target as Element).closest(SELECTORS)) setIsHovering(true); };
-    const onOut   = (e: MouseEvent) => { if ((e.target as Element).closest(SELECTORS)) setIsHovering(false); };
+    const onOver  = (e: MouseEvent) => { if ((e.target as Element)?.closest?.(SELECTORS)) setIsHovering(true); };
+    const onOut   = (e: MouseEvent) => { if ((e.target as Element)?.closest?.(SELECTORS)) setIsHovering(false); };
 
     window.addEventListener('mousemove',  onMove,  { passive: true });
     window.addEventListener('mouseleave', onLeave);
@@ -57,22 +59,22 @@ export default function CustomCursor() {
     window.addEventListener('mouseover',  onOver);
     window.addEventListener('mouseout',   onOut);
     return () => {
+      document.documentElement.classList.remove('custom-cursor-active');
       window.removeEventListener('mousemove',  onMove);
       window.removeEventListener('mouseleave', onLeave);
       window.removeEventListener('mouseenter', onEnter);
       window.removeEventListener('mouseover',  onOver);
       window.removeEventListener('mouseout',   onOut);
     };
-  }, [isTouch, prefersReducedMotion, mouseX, mouseY]);
+  }, [mounted, isTouch, prefersReducedMotion, mouseX, mouseY]);
 
-  if (isTouch || prefersReducedMotion) return null;
+  if (!mounted || isTouch || prefersReducedMotion) return null;
 
   return (
     <>
-      <style>{`* { cursor: none !important; }`}</style>
-
       {/* Glow Ring */}
       <motion.div
+        data-custom-cursor
         style={{
           position: 'fixed',
           left: ringX,
@@ -94,6 +96,7 @@ export default function CustomCursor() {
 
       {/* Core Dot */}
       <motion.div
+        data-custom-cursor
         style={{
           position: 'fixed',
           left: mouseX,

@@ -11,7 +11,7 @@ const AR= '96,165,250';
 const E = [0.16, 1, 0.3, 1] as const;
 
 const LINKS = [
-  { id: 'email', label: 'Email', value: personalInfo.email, action: 'copy' as const },
+  { id: 'email', label: 'Email', value: personalInfo.email, href: `mailto:${personalInfo.email}`, action: 'copy' as const },
   { id: 'github', label: 'GitHub', value: 'github.com/maadan-dev', href: personalInfo.github },
   { id: 'linkedin', label: 'LinkedIn', value: 'linkedin.com/in/abdulyekeenmaadan', href: personalInfo.linkedin },
   { id: 'twitter', label: 'Twitter / X', value: 'x.com/maadan_dev', href: personalInfo.twitter },
@@ -30,20 +30,27 @@ function CopyToast({ visible }: { visible: boolean }) {
   );
 }
 
-function ContactLink({ link, index, onCopy }: { link: typeof LINKS[0]; index: number; onCopy: () => void }) {
+function ContactLink({ link, index, onCopy }: { link: typeof LINKS[number]; index: number; onCopy: () => void }) {
   const [hovered, setHovered] = useState(false);
   const [copied, setCopied] = useState(false);
+  const isExternal = !link.href.startsWith('mailto:');
 
-  const handleClick = useCallback(() => {
+  const handleClick = useCallback((e: React.MouseEvent<HTMLAnchorElement>) => {
     if (link.action === 'copy') {
-      navigator.clipboard.writeText(personalInfo.email).then(() => { setCopied(true); onCopy(); setTimeout(() => setCopied(false), 2200); });
-    } else if ('href' in link && link.href) {
-      window.open(link.href, '_blank', 'noopener,noreferrer');
+      e.preventDefault();
+      navigator.clipboard?.writeText(personalInfo.email).then(() => {
+        setCopied(true);
+        onCopy();
+        setTimeout(() => setCopied(false), 2200);
+      });
     }
   }, [link, onCopy]);
 
   return (
-    <motion.div
+    <motion.a
+      href={link.href}
+      target={isExternal ? '_blank' : undefined}
+      rel={isExternal ? 'noopener noreferrer' : undefined}
       initial={{ opacity: 0, x: -16 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
@@ -51,7 +58,7 @@ function ContactLink({ link, index, onCopy }: { link: typeof LINKS[0]; index: nu
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onClick={handleClick}
-      className="cursor-pointer select-none"
+      className="block select-none no-underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent rounded"
       data-hover
     >
       <div className="flex items-center gap-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
@@ -64,7 +71,7 @@ function ContactLink({ link, index, onCopy }: { link: typeof LINKS[0]; index: nu
         </motion.span>
         <motion.span animate={{ opacity: hovered ? 1 : 0, x: hovered ? 0 : -8 }} style={{ color: ACCENT, fontSize: '1rem', flexShrink: 0 }}>↗</motion.span>
       </div>
-    </motion.div>
+    </motion.a>
   );
 }
 
@@ -153,7 +160,7 @@ export function ContactSection() {
               </motion.h2>
 
               <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: 0.2 }} style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 300, fontSize: 'clamp(0.85rem,1.4vw,1rem)', color: 'rgba(250,250,250,0.5)', fontStyle: 'italic', margin: 0 }}>
-                Open to freelance, part-time remote, and gig-based work.
+                Open to AI &amp; backend engineering roles, remote contracts, and select client work.
               </motion.p>
 
               <div>

@@ -46,7 +46,6 @@ export function EducationSection() {
                 <div style={{ width: 8, height: 8, borderRadius: '50%', background: ACCENT, animation: 'pulse-dot 1.4s ease-in-out infinite' }} />
                 <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: 12, letterSpacing: '0.18em', textTransform: 'uppercase', color: ACCENT }}>{fellowship.status}</span>
               </div>
-              <style>{`@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.3}}`}</style>
               <h3 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 'clamp(1.6rem,4vw,3rem)', letterSpacing: '-0.01em', lineHeight: 0.95, color: 'rgba(250,250,250,0.95)', marginBottom: 16 }}>
                 {fellowship.name}
               </h3>
@@ -87,7 +86,7 @@ export function EducationSection() {
                 <div className="flex items-center gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   <span className="font-mono text-xs text-zinc-300">
-                    Latest build: <span className="text-white font-medium">05 · Invoice API</span> (FastAPI + SQLite)
+                    Independent Python Series: <span className="text-white font-medium">05 · Invoice API</span> (FastAPI + SQLite)
                   </span>
                 </div>
                 <span className="font-mono text-xs text-[#60a5fa] group-hover:translate-x-1 transition-transform">

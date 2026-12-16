@@ -9,10 +9,10 @@ interface StatusTickerProps {
 }
 
 const ITEMS = [
-  'OPEN FOR FREELANCE',
-  'BASED IN LAGOS',
-  'REACT · GO · PYTHON',
-  'LATEST: INVOICE API (05)',
+  'PYTHON · LLM SYSTEMS · MATH',
+  'AI & BACKEND ENGINEER',
+  'BASED IN LAGOS · OPEN TO REMOTE',
+  'LIVE: MATH FOR AI PLAYGROUND',
 ];
 
 export default function StatusTicker({ visible }: StatusTickerProps) {
@@ -26,7 +26,6 @@ export default function StatusTicker({ visible }: StatusTickerProps) {
 
   return (
     <div className="flex items-center gap-3 overflow-hidden" style={{ height: 16 }}>
-      <style>{`@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.2}}`}</style>
       <div
         style={{
           width: 5,

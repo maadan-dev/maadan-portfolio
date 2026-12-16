@@ -114,6 +114,16 @@
   to { transform: translateY(0); opacity: 1; }
 }
 
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+html.custom-cursor-active,
+html.custom-cursor-active * {
+  cursor: none !important;
+}
+
 /* Lenis Recommended CSS */
 html.lenis, html.lenis body {
   height: auto;

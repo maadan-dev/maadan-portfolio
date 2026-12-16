@@ -28,6 +28,9 @@ export function MotivationPost() {
       <p>
         In July, I’m starting the 2-year Learn2Earn AI Engineering Fellowship. No instructors. No hand-holding. Just complex problems in Go, Rust, and C++, and a room full of people trying to figure it out at the same time.
       </p>
+      <blockquote>
+        <strong>Update:</strong> Written in April 2026 ahead of Cohort 2. I am now an active Fellow at the Ikeja, Lagos campus, focusing on Python backend systems and applied AI alongside independent open-source labs (including <a href="/fellowship">python-project-series</a> and my <a href="https://maadan-dev.github.io/ai-engineering-lab/" target="_blank" rel="noopener noreferrer">AI Engineering Lab</a>).
+      </blockquote>
       <p>
         It starts with the Piscine — a one-month pressure test. No safety net. Just you, the problems, and everyone else pushing through theirs.
       </p>

@@ -13,8 +13,8 @@ export function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
-  const isBlogPage = pathname.startsWith('/blog') || pathname === '/writing' || pathname === '/fellowship' || pathname.startsWith('/projects');
   const isHomePage = pathname === '/';
+  const isSubPage = !isHomePage;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -69,7 +69,7 @@ export function Navigation() {
         </Link>
         {/* Desktop Links */}
         <nav className="hidden md:flex items-center gap-8">
-          {isBlogPage ? (
+          {isSubPage ? (
             <>
               <Link href="/" data-hover style={navLinkStyle}>Home</Link>
               <Link href="/#case-studies" data-hover style={navLinkStyle}>Work</Link>
@@ -109,10 +109,8 @@ export function Navigation() {
 
         {/* Resume CTA */}
         <div className="hidden md:block">
-          <a
+          <Link
             href={personalInfo.resumePdf}
-            target="_blank"
-            rel="noopener noreferrer"
             data-hover
             style={{
               fontFamily: "'Barlow Condensed', sans-serif",
@@ -120,8 +118,8 @@ export function Navigation() {
               fontSize: 11,
               letterSpacing: '0.2em',
               textTransform: 'uppercase',
-              color: '#050505',
-              background: 'rgba(250,250,250,0.92)',
+              color: pathname === '/resume' ? '#ffffff' : '#050505',
+              background: pathname === '/resume' ? 'rgba(59,130,246,0.9)' : 'rgba(250,250,250,0.92)',
               padding: '7px 18px',
               borderRadius: 999,
               textDecoration: 'none',
@@ -129,7 +127,7 @@ export function Navigation() {
             }}
           >
             Resume
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Menu Toggle */}
@@ -149,7 +147,7 @@ export function Navigation() {
         className={`md:hidden fixed inset-0 transition-all duration-500 flex flex-col items-center justify-center gap-8 ${isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}
         style={{ background: 'rgba(5,5,5,0.97)', backdropFilter: 'blur(24px)' }}
       >
-        {isBlogPage ? (
+        {isSubPage ? (
           <>
             <Link href="/" onClick={() => setIsOpen(false)} style={mobileLinkStyle}>Home</Link>
             <Link href="/#case-studies" onClick={() => setIsOpen(false)} style={mobileLinkStyle}>Work</Link>
@@ -167,10 +165,8 @@ export function Navigation() {
             <a href="#contact" onClick={() => setIsOpen(false)} style={mobileLinkStyle}>Contact</a>
           </>
         )}
-        <a
+        <Link
           href={personalInfo.resumePdf}
-          target="_blank"
-          rel="noopener noreferrer"
           onClick={() => setIsOpen(false)}
           style={{
             fontFamily: "'Barlow Condensed', sans-serif",
@@ -186,8 +182,8 @@ export function Navigation() {
             marginTop: 16,
           }}
         >
-          Download Resume
-        </a>
+          View Resume
+        </Link>
       </div>
     </motion.header>
   );

@@ -27,8 +27,11 @@ export function HallucinationPost() {
 
       <h2>The Two-Phase Solution</h2>
       <p>
-        <strong>Phase 1</strong> has one job: extract verified facts. Nothing else. It receives the CV — either as raw text or as a PDF passed directly to Gemini's multimodal API — and returns a structured JSON object I call <code>CVFacts</code>. This contains the candidate's roles with their original bullets, tools they actually used, achievements with real numbers, education with actual grades, and projects with real links.
+        <strong>Phase 1</strong> has one job: extract verified facts. Nothing else. It receives the CV — either as raw text or as a PDF passed directly to Gemini&apos;s multimodal API — and returns a structured JSON object I call <code>CVFacts</code>. This contains the candidate&apos;s roles with their original bullets, tools they actually used, achievements with real numbers, education with actual grades, and projects with real links.
       </p>
+      <blockquote>
+        <strong>Architecture Update:</strong> NextRole NG later migrated inference from the Gemini API to the Groq API with native Go PDF/DOCX extraction (recovering embedded LinkedIn/GitHub hyperlinks directly from PDF buffers and OOXML archives), while keeping the exact two-stage <code>CVFacts</code> separation intact. Full backend details are documented in the <a href="/projects/nextrole-ng">NextRole NG engineering case study</a>.
+      </blockquote>
       <p>
         The Phase 1 prompt has no generative instruction in it at all. It is purely extractive. The model is not asked to improve anything, reframe anything, or make anything sound better. It is asked to report what is there.
       </p>

@@ -8,7 +8,10 @@ export function Footer() {
       style={{
         background: '#050505',
         borderTop: '1px solid rgba(255,255,255,0.04)',
-        padding: 'clamp(24px, 4vh, 40px) clamp(24px, 5vw, 80px)',
+        paddingTop: 'clamp(24px, 4vh, 40px)',
+        paddingBottom: 'clamp(24px, 4vh, 40px)',
+        paddingLeft: 'clamp(24px, 5vw, 80px)',
+        paddingRight: 'max(clamp(24px, 5vw, 80px), 104px)',
       }}
     >
       <div

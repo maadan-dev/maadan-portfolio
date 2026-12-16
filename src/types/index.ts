@@ -7,6 +7,11 @@ export interface Project {
   tech: string[];
   image: string;
   link?: string;
+  linkLabel?: string;
+  secondaryLink?: {
+    label: string;
+    href: string;
+  };
   featured?: boolean;
   highlights?: string[];
   github?: string;

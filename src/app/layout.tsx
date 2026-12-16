@@ -53,21 +53,21 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.maadan.dev'),
   title: {
-    default: 'Yekeen Maadan | Software Developer — Lagos, Nigeria',
+    default: 'Yekeen Maadan | AI & Backend Engineer — Lagos, Nigeria',
     template: '%s | Yekeen Maadan',
   },
-  description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
+  description: 'AI & Backend Engineer with a B.Sc. in Mathematics, building reliable Python backends, LLM pipelines, and retrieval systems — backed by commercial shipping across Nigeria and Canada.',
   keywords: [
-    'Software Developer',
-    'Frontend Developer',
+    'AI Engineer',
+    'Backend Engineer',
     'Python',
-    'Next.js',
-    'React',
-    'TypeScript',
+    'LLM Systems',
+    'FastAPI',
+    'NumPy',
+    'RAG',
     'Go',
     'Lagos',
-    'Web Developer Nigeria',
-    'LLM Applications'
+    'Mathematics'
   ],
   authors: [{ name: 'Yekeen Maadan' }],
   creator: 'Yekeen Maadan',
@@ -90,8 +90,8 @@ export const metadata: Metadata = {
     type: 'website',
     url: 'https://www.maadan.dev/',
     siteName: 'Maadan Dev',
-    title: 'Yekeen Maadan — Software Developer',
-    description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
+    title: 'Yekeen Maadan — AI & Backend Engineer',
+    description: 'AI & Backend Engineer with a B.Sc. in Mathematics, building reliable Python backends, LLM pipelines, and retrieval systems — backed by commercial shipping.',
     images: [
       {
         url: '/og/og-image.jpg?v=2',
@@ -105,8 +105,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@maadan_dev',
     creator: '@maadan_dev',
-    title: 'Yekeen Maadan | Software Developer',
-    description: 'Software developer based in Lagos. I build client-facing web applications with React, Next.js and TypeScript, and develop backend and LLM projects with Python and Go. Open to select freelance and part-time remote work.',
+    title: 'Yekeen Maadan | AI & Backend Engineer',
+    description: 'AI & Backend Engineer with a B.Sc. in Mathematics, building reliable Python backends, LLM pipelines, and retrieval systems.',
     images: ['/og/og-image.jpg?v=2'],
   },
 };

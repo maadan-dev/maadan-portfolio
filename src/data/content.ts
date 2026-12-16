@@ -1,37 +1,36 @@
-import type { Project, Metric, SkillCategory } from '../types';
+import type { Project, SkillCategory } from '../types';
 
 export const personalInfo = {
   name: "YEKEEN MAADAN",
-  role: "Software Developer",
-  headline: "I don't build demos. I ship products.",
-  subHeadline: "Learn2Earn AI Engineering Fellow (Cohort 2), focused on backend development and LLM applications while taking on select freelance work.",
-  about: "I studied Mathematics at FUNAAB, where I learned to break complex problems into structured steps. Since 2023, I've built websites and digital tools for paying clients across e-commerce, travel, nonprofit and executive work. I also served as a Mathematics and Further Mathematics teacher during NYSC. I'm now a Learn2Earn AI Engineering Fellow, focusing on backend development with Python and Go and building LLM-powered applications such as NextRole NG.",
+  role: "AI & Backend Engineer",
+  headline: "Mathematics graduate building reliable LLM pipelines, retrieval systems, and production software.",
+  subHeadline: "Learn2Earn AI Engineering Fellow (Cohort 2) · Python, LLM Systems, and Backend Engineering.",
+  about: "I hold a B.Sc. in Mathematics from FUNAAB, which shapes how I decompose systems before writing code — from implementing linear algebra and scalar autograd in pure NumPy to designing anti-hallucination LLM pipelines and REST APIs. I'm currently a Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos) focused on Python backend systems and applied AI. Since 2023, I've also shipped commercial storefronts, automated Shopify GraphQL catalog pipelines, and client-side document tools for paying clients in Nigeria and Canada.",
   email: "maadan.dev@gmail.com",
   github: "https://github.com/maadan-dev",
   linkedin: "https://www.linkedin.com/in/abdulyekeenmaadan",
   twitter: "https://x.com/maadan_dev",
   resumePdf: "/resume",
-  personality: "Open to select freelance and part-time remote work."
+  personality: "Open to AI & backend engineering roles, remote contracts, and select client work."
 };
-
 
 export const education = {
   degree: "B.Sc. Mathematics",
-  institution: "Federal University of Agriculture, Abeokuta",
+  institution: "Federal University of Agriculture, Abeokuta (FUNAAB)",
   duration: "2019 – 2024",
-  description: "A mathematics degree taught me to break problems into structured steps before writing code. That discipline shapes how I approach data modeling, algorithms and debugging."
+  description: "A mathematics degree trained me to break complex systems into provable steps before writing code. That foundation directly informs how I build linear algebra primitives, autograd graphs, retrieval pipelines, and deterministic backend APIs."
 };
 
 export const fellowship = {
   name: "Learn2Earn AI Engineering Fellowship",
   cohort: "Cohort 2",
   duration: "July 2026 – Present (24 months)",
-  location: "Yaba, Lagos",
+  location: "Ikeja, Lagos",
   status: "Active Fellow",
-  description: "Learn2Earn AI Engineering Fellowship — Cohort 2. A 24-month programme focused on AI engineering and practical software development. Began in July 2026.",
+  description: "Learn2Earn AI Engineering Fellowship — Cohort 2 (Ikeja, Lagos). A 24-month programme focused on AI engineering and practical software development. Selected from ~50,000 applicants; began July 2026.",
   piscineTitle: "Learn2Earn Piscine",
   piscineDuration: "March 2026",
-  piscineDescription: "Learn2Earn Piscine — Completed March 2026. Four-week systems programming bootcamp covering Go, algorithms and Unix shell."
+  piscineDescription: "Learn2Earn Piscine — Completed March 2026 (100% quest completion, 85% final checkpoint). Four-week peer-only systems programming bootcamp covering Go, algorithms, and Unix shell."
 };
 
 export const testimonials = [
@@ -43,116 +42,123 @@ export const testimonials = [
 ];
 
 export const projects: Project[] = [
+  // ── Tier 1: Core AI & Backend Engineering (Primary) ──
+  {
+    title: "AI Engineering Lab & Math Playground",
+    role: "Core AI & Math From Scratch",
+    problem: "First-principles AI engineering curriculum, pure-NumPy math implementations, and an interactive in-browser visualizer.",
+    execution: "Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP in pure NumPy/Python (20/20 pytest), paired with a 6-lab self-testing curriculum, a 68-problem DSA spaced-repetition gym, and an interactive browser playground.",
+    result: "Pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP verified by 20/20 pytest — paired with a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and interactive in-browser visualizer.",
+    tech: ["Python", "NumPy", "Pytest", "Autograd", "LLM Systems"],
+    image: "/images/ai-engineering-lab.webp",
+    link: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
+    linkLabel: "Math Playground",
+    secondaryLink: {
+      label: "Curriculum Lab",
+      href: "https://maadan-dev.github.io/ai-engineering-lab/",
+    },
+    github: "https://github.com/maadan-dev/ai-engineering-lab",
+    featured: true,
+    highlights: [
+      "From-scratch NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG training an XOR MLP (20/20 pytest).",
+      "6-lab self-testing AI engineering curriculum, 68-problem DSA spaced-repetition gym, and live in-browser Math for AI Playground."
+    ]
+  },
   {
     title: "NextRole NG",
-    role: "Developer — AI CV Tool",
-    problem: "An AI-powered CV analysis and generation tool for Nigerian job seekers.",
-    execution: "Built a two-stage LLM pipeline: extracts facts from uploaded CVs, then generates tailored rewrites for Nigerian job categories. Integrated Gemini API initially, then migrated model inference to Groq, with PDF input and streamed responses.",
-    result: "Launched in 2026 and tried by around 30 people. Development is currently paused while I focus on the fellowship.",
-    tech: ["Go", "React", "TypeScript", "Tailwind CSS", "Groq API", "Supabase"],
+    role: "LLM Pipeline & Go Backend",
+    problem: "Two-stage anti-hallucination LLM pipeline for CV analysis and optimization in the Nigerian job market.",
+    execution: "Built a deterministic two-stage Groq inference pipeline (strict JSON fact extraction -> role-constrained rewrites across 10 Nigerian job modules) on a Go net/http backend with native PDF/DOCX parsing, SSE streaming, 24h SHA-256 Supabase caching, ~87% test coverage, and GitHub Actions CI.",
+    result: "Launched in 2026 and tried by ~30 users with ~15s streamed analyses, ~87% Go test coverage, and Linux GitHub Actions CI with -race detection. Active feature work is paused during the fellowship.",
+    tech: ["Go", "Groq API", "SSE Streaming", "Supabase", "GitHub Actions", "React"],
     image: "/nextrole-ng.mp4",
     link: "https://nextroleng.tech",
-    github: 'https://github.com/maadan-dev/nextrole-ng',
+    github: "https://github.com/maadan-dev/nextrole-ng",
     caseStudy: "/projects/nextrole-ng",
     featured: true,
     highlights: [
-      "Two-stage LLM pipeline: extracts facts from uploaded CVs, then generates tailored rewrites for Nigerian job categories.",
-      "Role-specific prompt modules tailored to 10 Nigerian job categories.",
-      "ATS-readable PDF output with inline editable fields."
+      "Two-stage LLM architecture (Stage 1 CVFacts extraction -> Stage 2 role-constrained rewrites) eliminating fabricated skills across 10 Nigerian hiring modules.",
+      "Native Go PDF/DOCX extraction, SSE streaming, 24h SHA-256 caching, ~87% backend test coverage, and automated -race CI."
     ]
   },
   {
-    title: "Document Automation (Maadan Tools)",
-    role: "Developer (Contract)",
-    problem: "An in-browser document generator for a Lagos agribusiness, generating print-ready Deeds of Assignment and Farm Management Agreements from structured form inputs.",
-    execution: "Built a client-side PDF generator using Next.js and @react-pdf/renderer with dynamic legal clause selection based on payment schedules and plot calculations, plus custom font handling for the naira symbol (₦).",
-    result: "Generates print-ready Deeds of Assignment and Farm Management Agreements from structured form inputs in the browser.",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    image: "/images/davidorlah-generator.webp",
-    link: "https://tools.maadan.dev/davidorlah",
+    title: "Invoice REST API",
+    role: "Backend Engineer · FastAPI",
+    problem: "Production invoice management REST API with relational SQLite integrity and on-demand PDF streaming.",
+    execution: "Built with FastAPI, Pydantic schema validation, relational SQLite enforcing PRAGMA foreign_keys = ON and CHECK constraints, and in-memory ReportLab PDF streaming.",
+    result: "Deployed FastAPI backend supporting validated invoice creation, relational line-item persistence (PRAGMA foreign_keys = ON), retrieval, and on-demand ReportLab PDF streaming with live OpenAPI docs.",
+    tech: ["Python", "FastAPI", "Pydantic", "SQLite", "ReportLab", "REST API"],
+    image: "/images/invoice-api.webp",
+    link: "https://invoice-api.maadan.dev/docs",
+    linkLabel: "Live API Docs",
+    github: "https://github.com/maadan-dev/python-project-series/tree/HEAD/05-invoice-api",
     featured: true,
     highlights: [
-      "Client-side PDF generation with dynamic legal clauses based on payment schedules and plot calculations.",
-      "Configured PDF font handling so the naira symbol (₦) renders correctly."
+      "Strict Pydantic validation and relational SQLite schema enforcing PRAGMA foreign_keys = ON and CHECK constraints.",
+      "On-demand ReportLab PDF generation streamed directly from in-memory buffers via interactive Swagger docs."
+    ]
+  },
+
+  // ── Tier 2: Selected Commercial & Client Delivery (Compact Secondary Strip) ──
+  {
+    title: "TESO Fashion House",
+    role: "Shopify & GraphQL Pipeline (Contract)",
+    problem: "Storefront redesign and automated SKU catalog pipeline for a live Canadian fashion boutique.",
+    execution: "Redesigned the live Shopify Dawn 16.1.1 storefront (custom Liquid editorial sections, PDP vertical thumbnail gallery, Quick View/Quick Add) and built automated Python + Shopify CLI Admin GraphQL pipelines to clean, group, and publish 120+ SKUs.",
+    result: "Redesigned live Canadian boutique on Shopify Dawn 16.1.1 (custom Liquid sections, vertical PDP gallery, Quick View/Add) + automated Python/Shopify Admin GraphQL pipelines for 120+ SKUs.",
+    tech: ["Python", "Shopify Admin GraphQL", "Shopify Liquid", "Dawn 16.1.1"],
+    image: "/images/teso-fashion-house.webp",
+    link: "https://tesofashionhouse.com",
+    featured: false,
+    highlights: [
+      "Redesigned live Canadian boutique on Shopify Dawn 16.1.1 with custom Liquid editorial sections, PDP vertical thumbnail gallery, and Quick View/Quick Add.",
+      "Automated Python + Shopify CLI Admin GraphQL pipelines to clean, group, and publish 120+ SKUs."
     ]
   },
   {
-    title: "Executive Persona — segunalabi.me",
-    role: "Frontend Developer",
-    problem: "Portfolio website for the MD of Davidorlah Nigeria Limited.",
-    execution: "Built and launched a responsive executive portfolio website using React, JavaScript and Tailwind CSS.",
-    result: "Delivered a responsive executive portfolio website optimized for desktop and mobile viewing.",
-    tech: ["React", "JavaScript", "Tailwind CSS"],
-    image: "/images/segunalabi.webp",
-    link: "https://segunalabi.me"
+    title: "Maadan Tools — Legal Document Automation",
+    role: "Client Tooling (Contract)",
+    problem: "Client-side PDF legal document generator for a Lagos agribusiness (Davidorlah Nigeria Limited).",
+    execution: "Built an in-browser PDF generator using Next.js and @react-pdf/renderer with dynamic legal clause logic and custom fontkit configuration solving Naira (₦) glyph and ligature bugs.",
+    result: "Client-side PDF legal document generator producing print-ready Deeds of Assignment & Farm Agreements in-browser, solving production Naira (₦) glyph & ligature bugs.",
+    tech: ["Next.js", "TypeScript", "@react-pdf/renderer", "Tailwind CSS"],
+    image: "/images/davidorlah-generator.webp",
+    link: "https://tools.maadan.dev/davidorlah",
+    featured: false,
+    highlights: [
+      "Client-side PDF generation with dynamic legal clauses based on payment schedules and plot calculations.",
+      "Solved @react-pdf/renderer fontkit issues causing broken Naira (₦) glyphs and ligature rendering."
+    ]
   },
   {
     title: "ATEKER Luxury Safaris",
-    role: "UI Developer (Contract)",
-    problem: "Responsive website for a luxury safari brand.",
-    execution: "Developed the responsive hero section and interactive horizontal scroll cards using React, TypeScript, Tailwind CSS and Framer Motion.",
-    result: "Delivered a responsive landing experience built with React, TypeScript, Tailwind CSS and Framer Motion.",
+    role: "Client Web Delivery (Contract)",
+    problem: "Responsive marketing website for a Canadian luxury safari brand.",
+    execution: "Delivered a responsive landing experience with interactive horizontal scroll cards using React, TypeScript, Tailwind CSS, and Framer Motion.",
+    result: "Responsive client web delivery for a Canadian luxury safari brand with interactive editorial sections and smooth motion.",
     tech: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     image: "/images/ensii.webp",
-    link: "https://ensiisafaris.ca/"
-  },
-  {
-    title: "Jaytee Fayemi Foundation",
-    role: "Web Developer (Contract)",
-    problem: "WordPress website for a nonprofit foundation communicating its mission, values and programs.",
-    execution: "Built a responsive WordPress website with clear information architecture and donation calls to action.",
-    result: "Delivered the foundation's public-facing WordPress website. Client feedback highlighted its organization and visual clarity.",
-    tech: ["WordPress", "CSS"],
-    image: "/images/JTFfoundation.webp"
+    link: "https://ensiisafaris.ca/",
+    featured: false,
+    highlights: [
+      "Responsive hero and interactive horizontal scroll sections delivered for a Canadian hospitality client."
+    ]
   }
 ];
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Languages",
-    skills: ["Python", "JavaScript (ES6+)", "TypeScript"]
+    title: "Core Engineering",
+    skills: ["Python", "NumPy", "FastAPI", "SQL / SQLite", "Pydantic", "Pytest", "Git & GitHub Actions"]
   },
   {
-    title: "Frontend",
-    skills: ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "Framer Motion"]
+    title: "AI & LLM Systems",
+    skills: ["RAG Pipelines", "Embeddings & Vector Search", "Structured Outputs", "Prompt Engineering", "Eval Harnesses", "Groq / Gemini APIs"]
   },
   {
-    title: "Backend and Data",
-    skills: ["Go", "FastAPI", "Pydantic", "SQLite", "Supabase", "REST APIs"]
-  },
-  {
-    title: "LLM Development",
-    skills: ["Groq API", "Gemini API", "Prompt Design", "LLM Applications"]
-  },
-  {
-    title: "Developer Workflow",
-    skills: ["Git/GitHub", "Cursor", "Codex", "Antigravity"]
+    title: "Working Familiarity / Delivery",
+    skills: ["Go (net/http & testing)", "JavaScript / TypeScript", "React / Next.js", "Shopify Liquid & Admin GraphQL", "Supabase"]
   }
 ];
 
-export const resumeSkillCategories: SkillCategory[] = [
-  {
-    title: "Programming",
-    skills: ["Python", "JavaScript (ES6+)", "TypeScript", "HTML/CSS"]
-  },
-  {
-    title: "Frontend",
-    skills: ["React", "Next.js", "Tailwind CSS", "Framer Motion"]
-  },
-  {
-    title: "Backend and Data",
-    skills: ["Go", "FastAPI", "Pydantic", "SQLite", "Supabase", "REST APIs"]
-  },
-  {
-    title: "AI and LLMs",
-    skills: ["Groq API", "Gemini API", "Prompt design", "LLM chat assistant with persistent memory"]
-  },
-  {
-    title: "Developer Workflow",
-    skills: ["Git/GitHub", "Cursor", "Codex", "Antigravity"]
-  },
-  {
-    title: "Deployment",
-    skills: ["Vercel", "Render"]
-  }
-];
+export const resumeSkillCategories: SkillCategory[] = skillCategories;

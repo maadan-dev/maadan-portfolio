@@ -9,10 +9,10 @@ const AR= '96,165,250';
 const E = [0.16, 1, 0.3, 1] as const;
 
 const LINES = [
-  [{ text: 'I', em: false }, { text: 'ship', em: false }],
-  [{ text: 'real', em: true }, { text: 'products', em: true }],
-  [{ text: 'for', em: false }, { text: 'real', em: false }],
-  [{ text: 'people.', em: false }],
+  [{ text: 'Math', em: false }, { text: 'rigor,', em: false }],
+  [{ text: 'reliable', em: true }, { text: 'AI', em: true }],
+  [{ text: '&', em: false }, { text: 'backend', em: false }],
+  [{ text: 'systems.', em: false }],
 ];
 
 
@@ -42,7 +42,7 @@ export function MethodSection() {
             </motion.div>
 
             <motion.span initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.3 }} style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 300, fontSize: 11, letterSpacing: '0.12em', color: 'rgba(250,250,250,0.5)' }}>
-              React · TypeScript · Go · Python
+              Python · LLM Systems · FastAPI · Math
             </motion.span>
           </div>
 

@@ -114,11 +114,11 @@ export function CaseStudies() {
             color: 'rgba(250,250,250,0.5)',
           }}
         >
-          Shipped products and client work.
+          Core AI &amp; backend engineering first, backed by real commercial shipping.
         </motion.p>
       </div>
 
-      {/* ── Featured Products — Editorial Rows ── */}
+      {/* ── Tier 1: Core AI & Backend Engineering ── */}
       <div
         style={{
           maxWidth: 1200,
@@ -127,11 +127,14 @@ export function CaseStudies() {
           borderTop: '1px solid rgba(255,255,255,0.04)',
         }}
       >
-        <h4
-          className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase mb-12 mt-12"
-        >
-          Featured Products & Systems
-        </h4>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-12 mt-12">
+          <h4 className="font-mono text-[10px] tracking-widest text-[#60a5fa] uppercase">
+            Tier 01 // Core AI &amp; Backend Engineering
+          </h4>
+          <span className="font-mono text-[10px] tracking-wider text-zinc-500 uppercase">
+            Primary Focus
+          </span>
+        </div>
 
         <div className="flex flex-col gap-20 lg:gap-24">
           {spotlightProjects.map((project, idx) => {
@@ -153,7 +156,7 @@ export function CaseStudies() {
         </div>
       </div>
 
-      {/* ── Client Work — Compact List ── */}
+      {/* ── Tier 2: Selected Commercial & Client Delivery — Compact Strip ── */}
       <div
         style={{
           maxWidth: 1200,
@@ -161,9 +164,14 @@ export function CaseStudies() {
           padding: '0 clamp(24px, 5vw, 80px) 48px',
         }}
       >
-        <h4 className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase mb-6 mt-16 pt-12 border-t border-zinc-900">
-          Client Contracts & Web Projects
-        </h4>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-6 mt-12 pt-12 border-t border-zinc-900">
+          <h4 className="font-mono text-[10px] tracking-widest text-zinc-400 uppercase">
+            Tier 02 // Selected Commercial &amp; Client Delivery
+          </h4>
+          <span className="font-mono text-[10px] tracking-wider text-zinc-600 uppercase">
+            Paid Production Shipping
+          </span>
+        </div>
 
         <div className="flex flex-col">
           {clientProjects.map((project, idx) => (
@@ -393,7 +401,27 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
             {project.tech.join(' · ')}
           </span>
 
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
+            {project.link && project.linkLabel && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-[10px] uppercase tracking-wider text-[#60a5fa] hover:text-white transition-colors whitespace-nowrap"
+              >
+                {project.linkLabel} ↗
+              </a>
+            )}
+            {project.secondaryLink && (
+              <a
+                href={project.secondaryLink.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
+              >
+                {project.secondaryLink.label} ↗
+              </a>
+            )}
             {project.caseStudy && (
               <Link
                 href={project.caseStudy}

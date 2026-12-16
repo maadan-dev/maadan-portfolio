@@ -9,17 +9,48 @@ export type Project = {
   draft: boolean; // draft projects are not rendered
 };
 
+export type CompanionLab = {
+  title: string;
+  badge: string;
+  summary: string;
+  repoUrl: string;
+  liveUrl?: string;
+  liveLabel?: string;
+};
+
 export const REPO_URL = "https://github.com/maadan-dev/python-project-series";
 
 export const projectUrl = (slug: string) => `${REPO_URL}/tree/HEAD/${slug}`;
 
 export const fellowshipIntro =
-  "A five-project Python series built during the Learn2Earn AI Engineering Fellowship, progressing from CLI fundamentals to a deployed FastAPI API. I wrote the project logic, using AI for code review and for Sudoku UI styling. Each project links to its README for implementation details, bugs and lessons learned.";
+  "An independent, self-directed five-project Python engineering series built outside official Learn2Earn coursework — progressing from CLI state management to a deployed FastAPI & SQLite REST API. Each build documents implementation details, real failure modes, and lessons learned.";
+
+export const independentNotice =
+  "Independent Work Note: python-project-series, python-dojo, and ai-engineering-lab are independent, self-directed open-source repositories conceived and built on my own time — separate from official Learn2Earn Fellowship coursework.";
+
+export const companionLabs: CompanionLab[] = [
+  {
+    title: "AI Engineering Lab & Math Playground",
+    badge: "Independent Open-Source Lab",
+    summary:
+      "Pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP (20/20 pytest), paired with a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and live in-browser Math Playground.",
+    repoUrl: "https://github.com/maadan-dev/ai-engineering-lab",
+    liveUrl: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
+    liveLabel: "Open Math Playground",
+  },
+  {
+    title: "Python Dojo",
+    badge: "Independent Practice Repo",
+    summary:
+      "80 structured algorithmic drills across recursion, Big O complexity, hashing/hash maps, and decorators/closures with three difficulty tiers, test suites, complexity explanations, and a timed assessment arena.",
+    repoUrl: "https://github.com/maadan-dev/python-dojo",
+  },
+];
 
 export const recurringTheme =
-  "Across the series, the recurring lessons were state ownership, correct data types, execution order and validating request boundaries before runtime.";
+  "Across these independent builds, the recurring engineering lessons were state ownership, strict type and schema boundaries, deterministic testing, and catching failure modes before runtime.";
 
-export const nowBuilding = "Project 6 (Planning)";
+export const nowBuilding = "AI Engineering Lab — Labs 02–06 (Pure-Python Agent & Hybrid RAG)";
 
 export const projects: Project[] = [
   {
