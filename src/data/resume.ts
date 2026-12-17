@@ -57,7 +57,7 @@ export const RESUME_IDENTITY = {
 };
 
 export const RESUME_SUMMARY =
-  "AI & Backend Engineer with a B.Sc. in Mathematics (FUNAAB), focused on Python backend systems, from-scratch ML fundamentals, and reliable LLM pipelines. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos; selected from ~50,000 applicants after completing the 30-day Go Piscine with 100% quest completion and an 85% checkpoint). Backed by real commercial shipping across Nigeria and Canada.";
+  "AI & Backend Engineer with a B.Sc. in Mathematics (FUNAAB), building Python backends, from-scratch ML fundamentals, and reliable LLM pipelines. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos) with commercial shipping across Nigeria and Canada.";
 
 export const RESUME_SKILLS = [
   {
@@ -68,7 +68,7 @@ export const RESUME_SKILLS = [
   {
     title: "AI & LLM Systems",
     category: "ai",
-    skills: ["RAG Pipelines", "Embeddings & Vector Search", "Structured Outputs", "Prompt Engineering", "Eval Harnesses", "Groq API", "Gemini API"],
+    skills: ["RAG Architecture", "Embeddings & Cosine Retrieval", "Structured Outputs", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"],
   },
   {
     title: "Working Familiarity / Delivery",

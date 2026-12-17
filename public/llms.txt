@@ -11,7 +11,7 @@ Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja,
 ## Skills
 
 - Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions
-- AI & LLM Systems: RAG Pipelines, Embeddings & Vector Search, Structured JSON Outputs, Prompt Engineering, Eval Harnesses, Groq API, Gemini API
+- AI & LLM Systems: RAG Architecture, Embeddings & Cosine Retrieval, Structured Outputs, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs
 - Working Familiarity / Client Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase
 
 ## Core AI & Backend Projects

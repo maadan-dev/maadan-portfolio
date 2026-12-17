@@ -37,7 +37,7 @@ export const testimonials = [
   {
     quote: "I'm thrilled to share my positive experience working with Yekeen on the website for the Jaytee Fayemi Foundation. The website is visually appealing, well-organized, and perfectly reflects our mission and values. The design and functionality are top-notch, making it easy for our visitors to engage with our content. He was attentive to our needs and delivered a product that exceeds our expectations. For anyone looking for a skilled professional in web design, I highly recommend Yekeen.",
     author: "Janet Fayemi",
-    role: "Operations Coordinator & Nonprofit Program Leader"
+    role: "Operations Coordinator · Jaytee Fayemi Foundation (Nonprofit Web Delivery)"
   }
 ];
 
@@ -153,7 +153,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "AI & LLM Systems",
-    skills: ["RAG Pipelines", "Embeddings & Vector Search", "Structured Outputs", "Prompt Engineering", "Eval Harnesses", "Groq / Gemini APIs"]
+    skills: ["RAG Architecture", "Embeddings & Cosine Retrieval", "Structured Outputs", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"]
   },
   {
     title: "Working Familiarity / Delivery",

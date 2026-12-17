@@ -75,8 +75,8 @@ export function HeroSection({ visible = true }: HeroSectionProps) {
         background: BG,
         paddingLeft: 'clamp(24px, 5vw, 80px)',
         paddingRight: 'clamp(24px, 5vw, 80px)',
-        paddingTop: 'clamp(16px, 3vh, 48px)',
-        paddingBottom: 'clamp(24px, 4vh, 64px)',
+        paddingTop: 'clamp(80px, 10vh, 104px)',
+        paddingBottom: 'clamp(24px, 4vh, 52px)',
       }}
     >
       {/* Subtle accent gradient — left side wash */}
@@ -219,7 +219,7 @@ export function HeroSection({ visible = true }: HeroSectionProps) {
             fontWeight: 300,
             fontSize: 'clamp(0.75rem, 1.2vw, 0.95rem)',
             letterSpacing: '0.12em',
-            color: 'rgba(250,250,250,0.5)',
+            color: 'rgba(250,250,250,0.72)',
             textTransform: 'uppercase',
           }}>
             {personalInfo.headline}
@@ -274,29 +274,29 @@ export function HeroSection({ visible = true }: HeroSectionProps) {
 
       {/* Bottom HUD */}
       <motion.div
-        className="relative flex justify-between items-end z-10 mt-16"
+        className="relative flex justify-between items-end z-10 mt-10"
         initial={{ opacity: 0 }}
         animate={visible ? { opacity: 1 } : {}}
-        transition={{ delay: 1.4, duration: 0.6 }}
+        transition={{ delay: 0.9, duration: 0.5 }}
       >
         {/* Top divider line */}
         <motion.div
           initial={{ scaleX: 0 }}
           animate={visible ? { scaleX: 1 } : {}}
           transition={{ duration: 1.3, ease: E as any, delay: 0.3 }}
-          className="absolute -top-10 left-0 w-full h-px origin-left"
+          className="absolute -top-8 left-0 w-full h-px origin-left"
           style={{
-            background: `linear-gradient(to right, rgba(59,130,246,0.2), rgba(255,255,255,0.03), transparent)`,
+            background: `linear-gradient(to right, rgba(59,130,246,0.28), rgba(255,255,255,0.06), transparent)`,
           }}
         />
 
         <div className="flex flex-col gap-1">
           <span style={{
             fontFamily: "'Barlow Condensed', sans-serif",
-            fontWeight: 400,
+            fontWeight: 500,
             fontSize: 10,
             letterSpacing: '0.3em',
-            color: 'rgba(255,255,255,0.5)',
+            color: 'rgba(250,250,250,0.75)',
             textTransform: 'uppercase',
           }}>
             Role
@@ -307,18 +307,18 @@ export function HeroSection({ visible = true }: HeroSectionProps) {
             fontSize: 13,
             letterSpacing: '0.12em',
             textTransform: 'uppercase',
-            color: 'rgba(250,250,250,0.65)',
+            color: 'rgba(250,250,250,0.95)',
           }}>
             {personalInfo.role}
           </span>
         </div>
 
-        <div className="flex items-end gap-3">
+        <div className="flex items-end gap-3 pr-16 sm:pr-14">
           <div
             style={{
               width: 1,
               height: 32,
-              background: 'rgba(250,250,250,0.06)',
+              background: 'rgba(250,250,250,0.18)',
               position: 'relative',
               overflow: 'hidden',
               borderRadius: 1,
@@ -347,7 +347,7 @@ export function HeroSection({ visible = true }: HeroSectionProps) {
             fontWeight: 500,
             fontSize: 9,
             letterSpacing: '0.28em',
-            color: 'rgba(250,250,250,0.5)',
+            color: 'rgba(250,250,250,0.75)',
             textTransform: 'uppercase',
             writingMode: 'vertical-rl' as const,
             lineHeight: 1,

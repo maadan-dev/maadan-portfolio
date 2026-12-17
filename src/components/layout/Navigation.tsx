@@ -21,9 +21,10 @@ export function Navigation() {
       setScrolled(window.scrollY > 50);
     };
 
+    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [pathname]);
 
   // On homepage, hero has its own branding — hide nav until scrolled
   const showNav = !isHomePage || scrolled;

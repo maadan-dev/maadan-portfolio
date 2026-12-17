@@ -31,7 +31,7 @@
   body {
     @apply bg-background text-text-primary font-sans antialiased selection:bg-accent selection:text-white;
     scroll-behavior: smooth;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   /* Hide scrollbar for cinematic feel */

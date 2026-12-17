@@ -222,7 +222,7 @@ export function CaseStudies() {
               color: `rgba(${AR},0.5)`,
               display: 'block',
               marginBottom: 12,
-            }}>Client Feedback</span>
+            }}>Client Feedback · Jaytee Fayemi Foundation (Nonprofit Web Delivery)</span>
 
             <p style={{
               fontSize: 'clamp(0.85rem, 1vw, 0.95rem)',

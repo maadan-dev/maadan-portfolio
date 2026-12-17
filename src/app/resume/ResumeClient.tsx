@@ -32,7 +32,6 @@ export function ResumeClient() {
   // 2. Refs
   const terminalEndRef = useRef<HTMLDivElement>(null);
   const terminalInputRef = useRef<HTMLInputElement>(null);
-  const sidebarRef = useRef<HTMLElement>(null);
 
   // 3. Effects
   useEffect(() => {
@@ -52,30 +51,6 @@ export function ResumeClient() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
-
-  useEffect(() => {
-    const sidebar = sidebarRef.current;
-    if (!sidebar) return;
-
-    const handleMouseEnter = () => {
-      if (window.matchMedia('(min-width: 1024px)').matches) {
-        document.body.style.overflow = 'hidden';
-      }
-    };
-
-    const handleMouseLeave = () => {
-      document.body.style.overflow = '';
-    };
-
-    sidebar.addEventListener('mouseenter', handleMouseEnter);
-    sidebar.addEventListener('mouseleave', handleMouseLeave);
-
-    return () => {
-      sidebar.removeEventListener('mouseenter', handleMouseEnter);
-      sidebar.removeEventListener('mouseleave', handleMouseLeave);
-      document.body.style.overflow = '';
-    };
   }, []);
 
   useEffect(() => {
@@ -303,7 +278,7 @@ export function ResumeClient() {
   );
 
   return (
-    <div className="relative min-h-screen pt-32 pb-24 px-6 md:px-12 bg-background select-none">
+    <div className="relative min-h-screen pt-32 pb-28 px-6 md:px-12 bg-background select-none">
       {/* Toast Notification */}
       <div
         className={`fixed bottom-6 right-24 bg-emerald-600 text-white px-6 py-3 rounded-xl text-sm font-semibold shadow-2xl z-50 transition-all duration-300 transform no-print ${
@@ -314,19 +289,18 @@ export function ResumeClient() {
         {toastMsg}
       </div>
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-12 lg:gap-24 relative">
-        {/* Sidebar Left Pane */}
-        <div>
-          <aside ref={sidebarRef} className="lg:fixed lg:top-28 lg:bottom-8 lg:w-[340px] lg:overflow-y-auto flex flex-col gap-6">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[340px_1fr] items-start gap-12 lg:gap-24 relative">
+        {/* Sidebar Left Pane — sticky inside grid track so it always stops cleanly above footer */}
+        <aside className="lg:sticky lg:top-24 lg:self-start flex flex-col gap-4 pb-2">
             {/* Profile Photo */}
-            <div className="relative w-36 h-36">
+            <div className="relative w-28 h-28">
               <Image
                 src="/images/profile.webp"
                 alt={RESUME_IDENTITY.name}
-                width={144}
-                height={144}
+                width={112}
+                height={112}
                 priority
-                className="w-full h-full rounded-[28px] object-cover border-2 border-border shadow-2xl transition-all duration-300 hover:border-accent hover:scale-[1.02] hover:shadow-accent/15"
+                className="w-full h-full rounded-[24px] object-cover border-2 border-border shadow-2xl transition-all duration-300 hover:border-accent hover:scale-[1.02] hover:shadow-accent/15"
               />
               <div
                 className="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-emerald-500 border-[3.5px] border-[#050505] shadow-[0_0_10px_rgba(16,185,129,0.6)] animate-pulse"
@@ -354,8 +328,8 @@ export function ResumeClient() {
             </div>
 
             {/* Header Name */}
-            <div className="flex flex-col gap-3">
-              <h1 className="font-display font-bold text-[2.75rem] leading-[1.1] tracking-tighter uppercase flex flex-col">
+            <div className="flex flex-col gap-2">
+              <h1 className="font-display font-bold text-[2.4rem] leading-[1.05] tracking-tighter uppercase flex flex-col">
                 <span className="text-text-primary">Yekeen</span>
                 <span className="bg-gradient-to-r from-text-primary to-text-secondary bg-clip-text text-transparent">Maadan</span>
               </h1>
@@ -365,7 +339,7 @@ export function ResumeClient() {
             </div>
 
             {/* Contacts info card */}
-            <section className="bg-surface/30 border border-border/80 rounded-2xl p-6 backdrop-blur-md flex flex-col gap-4 shadow-xl hover:border-border transition-colors">
+            <section className="bg-surface/30 border border-border/80 rounded-2xl p-5 backdrop-blur-md flex flex-col gap-3 shadow-xl hover:border-border transition-colors">
               {[
                 { label: 'Email', value: RESUME_IDENTITY.email, link: `mailto:${RESUME_IDENTITY.email}` },
                 { label: 'Website', value: RESUME_IDENTITY.websiteDisplay, link: RESUME_IDENTITY.website },
@@ -403,11 +377,10 @@ export function ResumeClient() {
               ))}
             </section>
 
-            <p className="hidden lg:block text-[11px] text-text-secondary/30 italic">
+            <p className="hidden lg:block text-[11px] text-text-secondary/35 italic">
               Tips: Click tags to highlight matching skills, or press ` to toggle the CLI.
             </p>
-          </aside>
-        </div>
+        </aside>
 
         {/* Right Pane Scroll Area (div, not nested <main>) */}
         <div className="flex flex-col gap-12">
@@ -510,14 +483,12 @@ export function ResumeClient() {
             <p className="text-[15px] text-text-secondary leading-relaxed font-light">
               AI &amp; Backend Engineer with a{' '}
               <strong onClick={(e) => handleTagClick(e, 'mathematics')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'mathematics' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>B.Sc. in Mathematics</strong>{' '}
-              (FUNAAB), focused on{' '}
+              (FUNAAB), building{' '}
               <strong onClick={(e) => handleTagClick(e, 'python')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'python' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Python</strong>{' '}
-              backend systems, from-scratch ML fundamentals, and reliable{' '}
+              backends, from-scratch ML fundamentals, and reliable{' '}
               <strong onClick={(e) => handleTagClick(e, 'llm-systems')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'llm-systems' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>LLM pipelines</strong>.{' '}
               <strong onClick={(e) => handleTagClick(e, 'learn2earn')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'learn2earn' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Learn2Earn AI Engineering Fellow</strong>{' '}
-              (Cohort 2, Ikeja, Lagos; selected from ~50,000 applicants after completing the 30-day{' '}
-              <strong onClick={(e) => handleTagClick(e, 'go')} className={`font-semibold cursor-pointer border-b border-dashed border-white/20 hover:text-accent hover:border-accent transition-colors ${activeTagKey === 'go' ? 'bg-accent/10 text-accent border-accent/40 px-1 rounded' : ''}`}>Go</strong>{' '}
-              Piscine with 100% quest completion and an 85% checkpoint). Backed by real commercial shipping across Nigeria and Canada.
+              (Cohort 2, Ikeja, Lagos) with commercial shipping across Nigeria and Canada.
             </p>
           </section>
 

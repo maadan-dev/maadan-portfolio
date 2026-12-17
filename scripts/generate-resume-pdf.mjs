@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <style>
   @page {
     size: Letter;
-    margin: 0.36in 0.48in 0.36in 0.48in;
+    margin: 0.38in 0.42in 0.36in 0.42in;
   }
 
   * {
@@ -107,7 +107,7 @@ const html = `<!DOCTYPE html>
   }
 
   .skill-row {
-    font-size: 8.65pt;
+    font-size: 8.35pt;
     color: #27272a;
   }
 
@@ -209,7 +209,7 @@ const html = `<!DOCTYPE html>
   <section>
     <h2>Summary</h2>
     <p class="summary">
-      AI &amp; Backend Engineer with a B.Sc. in Mathematics (FUNAAB), focused on Python backend systems, from-scratch ML fundamentals, and reliable LLM pipelines. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos; selected from ~50,000 applicants after completing the 30-day Go Piscine with 100% quest completion and 85% checkpoint), backed by commercial shipping across Nigeria and Canada.
+      AI &amp; Backend Engineer with a B.Sc. in Mathematics (FUNAAB), building Python backends, from-scratch ML fundamentals, and reliable LLM pipelines. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos) with commercial shipping across Nigeria and Canada.
     </p>
   </section>
 
@@ -217,7 +217,7 @@ const html = `<!DOCTYPE html>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
       <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git &amp; GitHub Actions</div>
-      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> RAG Pipelines, Embeddings &amp; Vector Search, Structured Outputs, Prompt Engineering, Evals, Groq / Gemini APIs</div>
+      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> RAG Architecture, Embeddings &amp; Cosine Retrieval, Structured Outputs, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs</div>
       <div class="skill-row"><span class="skill-label">Working Familiarity / Delivery:</span> Go (net/http &amp; testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid &amp; Admin GraphQL, Supabase</div>
     </div>
   </section>
@@ -232,7 +232,7 @@ const html = `<!DOCTYPE html>
           <span class="entry-sub"> — Open-Source AI Lab</span>
         </div>
         <div class="entry-links">
-          <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">playground.html</a>
+          <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">Live Playground</a>
           <span class="sep">|</span>
           <a href="https://github.com/maadan-dev/ai-engineering-lab">github.com/maadan-dev/ai-engineering-lab</a>
         </div>

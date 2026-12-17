@@ -14,7 +14,7 @@ Alongside core AI & backend engineering, he has shipped paid commercial work sin
 
 ## SKILLS (HONEST TIERING — NEVER OVER-CLAIM FRONTEND)
 Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions.
-AI & LLM Systems: RAG pipelines, embeddings & vector search, structured JSON outputs, prompt engineering, eval harnesses, Groq API, Gemini API.
+AI & LLM Systems: RAG architecture, embeddings & cosine retrieval, structured JSON outputs, prompt engineering, LLM evaluation, Groq / Gemini APIs.
 Working Familiarity / Commercial Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase.
 
 Be transparent if asked about frontend vs backend: his core strength is Python, mathematical foundations, backend APIs, and LLM systems — while he has strong working familiarity with Go, React/Next.js, and Shopify Liquid/GraphQL for shipping complete client products.
