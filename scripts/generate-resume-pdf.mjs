@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <style>
   @page {
     size: Letter;
-    margin: 0.38in 0.42in 0.36in 0.42in;
+    margin: 0.34in 0.42in 0.32in 0.42in;
   }
 
   * {
@@ -107,7 +107,7 @@ const html = `<!DOCTYPE html>
   }
 
   .skill-row {
-    font-size: 8.35pt;
+    font-size: 8.2pt;
     color: #27272a;
   }
 
@@ -217,7 +217,7 @@ const html = `<!DOCTYPE html>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
       <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git &amp; GitHub Actions</div>
-      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> RAG Architecture, Embeddings &amp; Cosine Retrieval, Structured Outputs, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs</div>
+      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Tool-Calling Agents, Structured Outputs, Embeddings &amp; Cosine Retrieval, RAG Architecture, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs</div>
       <div class="skill-row"><span class="skill-label">Working Familiarity / Delivery:</span> Go (net/http &amp; testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid &amp; Admin GraphQL, Supabase</div>
     </div>
   </section>
@@ -229,7 +229,7 @@ const html = `<!DOCTYPE html>
       <div class="entry-head">
         <div>
           <span class="entry-title">AI Engineering Lab &amp; Math Playground</span>
-          <span class="entry-sub"> — Open-Source AI Lab</span>
+          <span class="entry-sub"> — Open-Source AI Lab (30/30 Pytest)</span>
         </div>
         <div class="entry-links">
           <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">Live Playground</a>
@@ -238,8 +238,9 @@ const html = `<!DOCTYPE html>
         </div>
       </div>
       <ul>
-        <li>Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP from scratch in pure NumPy/Python verified by <strong>20/20 offline pytest tests</strong>.</li>
-        <li>Built an interactive in-browser Math for AI Playground alongside a 6-lab self-testing AI engineering curriculum and a 68-problem DSA spaced-repetition gym.</li>
+        <li><strong>Lab 01 (20/20 pytest):</strong> Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP in pure NumPy/Python, paired with an interactive in-browser Math Playground.</li>
+        <li><strong>Lab 02 (10/10 pytest):</strong> Built a zero-framework pure-Python ReAct tool-calling agent with Pydantic validation, an <code>ast</code>-whitelisted calculator blocking prompt-injection code execution, JSON tracing, 8 offline HTTP/LLM drills, and a verified live Groq (<code>openai/gpt-oss-120b</code>) CLI run.</li>
+        <li>Engineered a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker.</li>
       </ul>
     </div>
 
@@ -338,7 +339,7 @@ const html = `<!DOCTYPE html>
       <div class="entry-meta">2019 – 2024</div>
     </div>
     <ul class="cert-list">
-      <li><strong>Hugging Face</strong> — LLM Course: Unit 1 Fundamentals of LLMs (100%) (2026)</li>
+      <li><strong>Hugging Face</strong> — AI Agents Unit 1: Fundamentals of Agents (100%) &amp; LLM Unit 1: Fundamentals of LLMs (100%) (Dec 2026)</li>
       <li><strong>freeCodeCamp</strong> — Python Developer Certification (August 2026) &middot; Responsive Web Design (June 2022)</li>
     </ul>
   </section>
@@ -349,7 +350,7 @@ const html = `<!DOCTYPE html>
 async function generate() {
   const browser = await puppeteer.launch({ headless: true });
   const page = await browser.newPage();
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setContent(html, { waitUntil: 'load' });
 
   const heightPx = await page.evaluate(() => document.body.scrollHeight);
   console.log('Rendered HTML body scrollHeight (px):', heightPx);

@@ -31,9 +31,9 @@ export const independentNotice =
 export const companionLabs: CompanionLab[] = [
   {
     title: "AI Engineering Lab & Math Playground",
-    badge: "Independent Open-Source Lab",
+    badge: "Independent Open-Source Lab · 30/30 Pytest",
     summary:
-      "Pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP (20/20 pytest), paired with a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and live in-browser Math Playground.",
+      "Lab 01 (20/20 pytest): pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live in-browser Math Playground. Lab 02 (10/10 pytest): zero-framework pure-Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator blocking prompt-injection execution, JSON execution tracing, live Groq (openai/gpt-oss-120b) CLI run, and 8 offline HTTP/LLM drills (02b-http-api-drills) — paired with a 6-lab curriculum, 68-problem DSA gym, and private GitHub Gist auto-sync tracker.",
     repoUrl: "https://github.com/maadan-dev/ai-engineering-lab",
     liveUrl: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
     liveLabel: "Open Math Playground",
@@ -50,7 +50,7 @@ export const companionLabs: CompanionLab[] = [
 export const recurringTheme =
   "Across these independent builds, the recurring engineering lessons were state ownership, strict type and schema boundaries, deterministic testing, and catching failure modes before runtime.";
 
-export const nowBuilding = "AI Engineering Lab — Labs 02–06 (Pure-Python Agent & Hybrid RAG)";
+export const nowBuilding = "AI Engineering Lab — Labs 03–06 (Hybrid RAG & Evaluation Harness)";
 
 export const projects: Project[] = [
   {

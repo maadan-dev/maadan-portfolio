@@ -68,7 +68,7 @@ export const RESUME_SKILLS = [
   {
     title: "AI & LLM Systems",
     category: "ai",
-    skills: ["RAG Architecture", "Embeddings & Cosine Retrieval", "Structured Outputs", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"],
+    skills: ["Tool-Calling Agents", "Structured Outputs", "Embeddings & Cosine Retrieval", "RAG Architecture", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"],
   },
   {
     title: "Working Familiarity / Delivery",
@@ -80,22 +80,23 @@ export const RESUME_SKILLS = [
 export const RESUME_PROJECTS: ResumeProject[] = [
   {
     title: "AI Engineering Lab & Math Playground",
-    subtitle: "First-Principles NumPy Math, Autograd Engine & Interactive Visualizer (Independent)",
-    role: "Creator · Applied AI & Math",
+    subtitle: "Pure-NumPy Math, Zero-Framework ReAct Agent (30/30 Pytest) & Live Visualizer",
+    role: "Creator · Applied AI, Agents & Math",
     link: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
-    linkDisplay: "maadan-dev.github.io/ai-engineering-lab",
+    linkDisplay: "Live Playground",
     secondaryLink: {
       label: "Curriculum Lab",
       href: "https://maadan-dev.github.io/ai-engineering-lab/",
     },
     github: "https://github.com/maadan-dev/ai-engineering-lab",
     githubDisplay: "github.com/maadan-dev/ai-engineering-lab",
-    tech: ["Python", "NumPy", "Pytest", "Autograd", "LLM Systems"],
+    tech: ["Python", "NumPy", "Pydantic", "Pytest", "Tool-Calling Agents", "Groq API"],
     category: "ai backend",
-    tags: ["python", "numpy", "pytest", "autograd", "llm-systems", "mathematics"],
+    tags: ["python", "numpy", "pydantic", "pytest", "autograd", "llm-systems", "groq-api", "mathematics"],
     bullets: [
-      "Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP from scratch in pure NumPy/Python verified by 20/20 offline pytest tests.",
-      "Built an interactive in-browser Math for AI Playground (playground.html) alongside a 6-lab self-testing AI engineering curriculum and a 68-problem DSA spaced-repetition gym.",
+      "Lab 01 — Math for AI (20/20 pytest): Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP from scratch in pure NumPy/Python, paired with an interactive in-browser Math Playground.",
+      "Lab 02 — Pure-Python ReAct Agent (10/10 pytest): Built a zero-framework tool-calling agent loop with Pydantic schema validation, an AST-whitelisted safe calculator blocking prompt-injection code execution, structured JSON tracing, 8 offline HTTP/LLM drills (02b-http-api-drills), and a verified live multi-step Groq (openai/gpt-oss-120b) CLI run.",
+      "Built a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker (30/30 offline pytest passing across Labs 01–02).",
     ],
   },
   {
@@ -186,9 +187,15 @@ export const RESUME_EDUCATION: ResumeEducation[] = [
 
 export const RESUME_CERTIFICATIONS: ResumeCertification[] = [
   {
+    name: "AI Agents Course: Unit 1 — Fundamentals of Agents (100%)",
+    issuer: "Hugging Face",
+    date: "December 2026",
+    category: "ai",
+  },
+  {
     name: "LLM Course: Unit 1 — Fundamentals of LLMs (100%)",
     issuer: "Hugging Face",
-    date: "2026",
+    date: "December 2026",
     category: "ai",
   },
   {

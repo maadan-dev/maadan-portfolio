@@ -74,7 +74,7 @@ export function ResumeClient() {
     if (name.includes('rest')) return 'rest-apis';
     if (name.includes('git')) return 'git-github-actions';
     if (name.includes('autograd')) return 'autograd';
-    if (name.includes('llm') || name.includes('rag') || name.includes('embed') || name.includes('prompt') || name.includes('eval')) return 'llm-systems';
+    if (name.includes('llm') || name.includes('rag') || name.includes('embed') || name.includes('prompt') || name.includes('eval') || name.includes('agent') || name.includes('tool-calling')) return 'llm-systems';
     if (name.includes('groq')) return 'groq-api';
     if (name.includes('gemini')) return 'gemini-api';
     if (name === 'go' || name.startsWith('go ')) return 'go';
@@ -137,7 +137,7 @@ export function ResumeClient() {
             ...prev,
             {
               type: 'info',
-              text: 'Available Commands:\n  about           - AI & Backend Engineer summary\n  projects        - Core AI, Math & Backend projects\n  experience      - Fellowship & commercial delivery\n  skills          - 3-tier technical skill breakdown\n  education       - B.Sc. Mathematics (FUNAAB)\n  certifications  - HF LLM Unit 1 (100%) & Python certs\n  download        - Download 1-page PDF resume\n  clear           - Clear terminal screen\n  close           - Hide terminal drawer',
+              text: 'Available Commands:\n  about           - AI & Backend Engineer summary\n  projects        - Core AI, Agents, Math & Backend projects\n  experience      - Fellowship & commercial delivery\n  skills          - 3-tier technical skill breakdown\n  education       - B.Sc. Mathematics (FUNAAB)\n  certifications  - HF Agents & LLM Unit 1 (100%) & Python certs\n  download        - Download 1-page PDF resume\n  clear           - Clear terminal screen\n  close           - Hide terminal drawer',
             },
           ]);
           break;

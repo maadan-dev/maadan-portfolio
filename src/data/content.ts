@@ -45,11 +45,11 @@ export const projects: Project[] = [
   // ── Tier 1: Core AI & Backend Engineering (Primary) ──
   {
     title: "AI Engineering Lab & Math Playground",
-    role: "Core AI & Math From Scratch",
-    problem: "First-principles AI engineering curriculum, pure-NumPy math implementations, and an interactive in-browser visualizer.",
-    execution: "Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP in pure NumPy/Python (20/20 pytest), paired with a 6-lab self-testing curriculum, a 68-problem DSA spaced-repetition gym, and an interactive browser playground.",
-    result: "Pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP verified by 20/20 pytest — paired with a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and interactive in-browser visualizer.",
-    tech: ["Python", "NumPy", "Pytest", "Autograd", "LLM Systems"],
+    role: "Core AI, Agents & Math From Scratch",
+    problem: "First-principles AI engineering labs (30/30 pytest): pure-NumPy math, zero-framework ReAct agent, and an interactive Math Playground.",
+    execution: "Built Lab 01 (NumPy cosine similarity, stable softmax, Log-Sum-Exp, scalar autograd DAG + XOR MLP, 20/20 pytest, interactive playground.html) and Lab 02 (zero-framework pure-Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator blocking prompt-injection code execution, JSON execution tracing, 10/10 mock-LLM pytest, live Groq openai/gpt-oss-120b CLI run, plus 8 offline HTTP/LLM drills), paired with a 6-lab curriculum, 68-problem DSA gym, and private GitHub Gist auto-sync tracker.",
+    result: "30/30 offline pytest across Lab 01 (NumPy cosine, stable softmax, Log-Sum-Exp, scalar autograd XOR MLP + live Math Playground) and Lab 02 (zero-framework Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator, JSON tracing & live Groq CLI run) — plus a 6-lab curriculum, 68-problem DSA gym, 8 HTTP/LLM drills, and Gist auto-sync tracker.",
+    tech: ["Python", "NumPy", "Pydantic", "Pytest", "Tool-Calling Agents", "Groq API"],
     image: "/images/ai-engineering-lab.webp",
     link: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
     linkLabel: "Math Playground",
@@ -60,8 +60,8 @@ export const projects: Project[] = [
     github: "https://github.com/maadan-dev/ai-engineering-lab",
     featured: true,
     highlights: [
-      "From-scratch NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG training an XOR MLP (20/20 pytest).",
-      "6-lab self-testing AI engineering curriculum, 68-problem DSA spaced-repetition gym, and live in-browser Math for AI Playground."
+      "Lab 01 (20/20 pytest): Pure NumPy cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live in-browser Math Playground.",
+      "Lab 02 (10/10 pytest): Zero-framework Python ReAct agent with Pydantic validation, AST-whitelisted safe calculator, structured JSON tracing, 8 HTTP/LLM drills, and live Groq CLI run."
     ]
   },
   {
@@ -153,7 +153,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "AI & LLM Systems",
-    skills: ["RAG Architecture", "Embeddings & Cosine Retrieval", "Structured Outputs", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"]
+    skills: ["Tool-Calling Agents", "Structured Outputs", "Embeddings & Cosine Retrieval", "RAG Architecture", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"]
   },
   {
     title: "Working Familiarity / Delivery",

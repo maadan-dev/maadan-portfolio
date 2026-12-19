@@ -91,6 +91,7 @@ export default function HomeRoute() {
                   "SQLite",
                   "Pydantic",
                   "Pytest",
+                  "Tool-Calling Agents",
                   "RAG Architecture",
                   "Embeddings & Cosine Retrieval",
                   "Structured LLM Outputs",

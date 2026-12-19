@@ -6,18 +6,18 @@
 
 Yekeen Maadan (brand: Maadan Dev) is a Mathematics graduate (FUNAAB) and AI & Backend Engineer specializing in Python backend systems, from-scratch ML/math fundamentals, and anti-hallucination LLM orchestration. Alongside core AI & backend work, he has delivered commercial Shopify storefronts, automated GraphQL catalog pipelines, and client-side document tools for paying clients in Nigeria and Canada.
 
-Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja, Lagos, July 2026) — selected from ~50,000 applicants after completing the 30-day Go/Unix systems Piscine (100% quest completion, 85% final checkpoint). Completed Hugging Face LLM Course Unit 1: Fundamentals of LLMs (100%).
+Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja, Lagos, July 2026) — selected from ~50,000 applicants after completing the 30-day Go/Unix systems Piscine (100% quest completion, 85% final checkpoint). Completed Hugging Face AI Agents Course Unit 1: Fundamentals of Agents (100%, December 2026) and Hugging Face LLM Course Unit 1: Fundamentals of LLMs (100%, December 2026).
 
 ## Skills
 
 - Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions
-- AI & LLM Systems: RAG Architecture, Embeddings & Cosine Retrieval, Structured Outputs, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs
+- AI & LLM Systems: Tool-Calling Agents, Structured Outputs, Embeddings & Cosine Retrieval, RAG Architecture, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs
 - Working Familiarity / Client Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase
 
 ## Core AI & Backend Projects
 
 ### AI Engineering Lab & Math for AI Playground
-Open-source first-principles AI engineering curriculum and interactive browser visualizer (`https://maadan-dev.github.io/ai-engineering-lab/` & `https://maadan-dev.github.io/ai-engineering-lab/playground.html`, GitHub: `https://github.com/maadan-dev/ai-engineering-lab`). Pure NumPy/Python cosine similarity, numerically stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP (20/20 pytest), paired with a 6-lab self-testing curriculum and 68-problem DSA spaced-repetition gym.
+Open-source first-principles AI engineering curriculum and interactive browser visualizer (`https://maadan-dev.github.io/ai-engineering-lab/` & `https://maadan-dev.github.io/ai-engineering-lab/playground.html`, GitHub: `https://github.com/maadan-dev/ai-engineering-lab`) with 30/30 offline pytest tests passing across Labs 01–02. Lab 01 (`01-math-for-ai`, 20/20 pytest): pure NumPy/Python cosine similarity, numerically stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live browser visualizer. Lab 02 (`02-agent-from-scratch`, 10/10 pytest): zero-framework pure-Python ReAct tool-calling agent with Pydantic schema validation, AST-whitelisted safe calculator blocking prompt-injection code execution, structured JSON tracing, 8 offline HTTP/LLM drills (`02b-http-api-drills`), and verified live Groq (`openai/gpt-oss-120b`) CLI run — paired with a 6-lab curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker.
 
 ### NextRole NG
 Two-stage anti-hallucination LLM CV analysis and optimization platform for the Nigerian job market (`https://nextroleng.tech`, case study at `https://www.maadan.dev/projects/nextrole-ng`). Go `net/http` backend with native PDF/DOCX parsing, Groq API structured JSON inference, SSE streaming, 24h SHA-256 Supabase caching, ~87% Go test coverage, and Linux GitHub Actions CI.
