@@ -36,7 +36,7 @@ export function MethodSection() {
               <div style={{ width: 24, height: 1, background: ACCENT, opacity: 0.4 }} />
             </motion.div>
 
-            <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: 0.8, ease: E as any }} className="relative overflow-hidden rounded-lg" style={{ border: '1px solid rgba(255,255,255,0.04)' }}>
+            <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.8, ease: E as any }} className="relative overflow-hidden rounded-lg" style={{ border: '1px solid rgba(255,255,255,0.04)' }}>
               <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent z-10" />
               <Image src="/images/profile.webp" alt="Yekeen Maadan" width={600} height={800} className="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" style={{ maxHeight: 340, objectPosition: 'center top' }} />
             </motion.div>
@@ -71,7 +71,7 @@ export function MethodSection() {
             </div>
 
             {/* Philosophy */}
-            <motion.p initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: 0.7, delay: 0.2, ease: E as any }} style={{ fontWeight: 300, fontSize: 'clamp(0.9rem,1.2vw,1.05rem)', lineHeight: 1.85, color: 'rgba(250,250,250,0.55)', maxWidth: 520, paddingLeft: 16, borderLeft: `2px solid rgba(${AR},0.2)` }}>
+            <motion.p initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.7, delay: 0.2, ease: E as any }} style={{ fontWeight: 300, fontSize: 'clamp(0.9rem,1.2vw,1.05rem)', lineHeight: 1.85, color: 'rgba(250,250,250,0.55)', maxWidth: 520, paddingLeft: 16, borderLeft: `2px solid rgba(${AR},0.2)` }}>
               {personalInfo.about}
             </motion.p>
 
@@ -82,7 +82,7 @@ export function MethodSection() {
             </motion.div>
 
             {/* Skills */}
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: 0.7, delay: 0.1 }} style={{ display: 'flex', flexWrap: 'wrap', gap: 'clamp(20px,3vw,36px)' }}>
+            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.7, delay: 0.1 }} style={{ display: 'flex', flexWrap: 'wrap', gap: 'clamp(20px,3vw,36px)' }}>
               {skillCategories.map((cat) => (
                 <div key={cat.title} style={{ minWidth: 160 }}>
                   <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 500, fontSize: 10, letterSpacing: '0.2em', textTransform: 'uppercase', color: `rgba(${AR},0.45)`, display: 'block', marginBottom: 8 }}>{cat.title}</span>

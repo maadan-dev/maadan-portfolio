@@ -42,7 +42,7 @@ export function MetricsBar() {
         <motion.p
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-10%' }}
+          viewport={{ once: true, amount: 'some' }}
           transition={{ duration: 0.8, ease: E as any }}
           style={{
             fontFamily: "'Barlow Condensed', sans-serif",

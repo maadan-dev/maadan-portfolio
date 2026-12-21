@@ -53,7 +53,7 @@ function ContactLink({ link, index, onCopy }: { link: typeof LINKS[number]; inde
       rel={isExternal ? 'noopener noreferrer' : undefined}
       initial={{ opacity: 0, x: -16 }}
       whileInView={{ opacity: 1, x: 0 }}
-      viewport={{ once: true }}
+      viewport={{ once: true, amount: 'some' }}
       transition={{ duration: 0.6, delay: index * 0.08, ease: E as any }}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
@@ -61,15 +61,15 @@ function ContactLink({ link, index, onCopy }: { link: typeof LINKS[number]; inde
       className="block select-none no-underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent rounded"
       data-hover
     >
-      <div className="flex items-center gap-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-        <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: 11, letterSpacing: '0.20em', color: `rgba(${AR},0.35)`, minWidth: 28 }}>0{index + 1}</span>
-        <motion.span animate={{ color: hovered ? '#FFF' : 'rgba(250,250,250,0.5)', x: hovered ? 6 : 0 }} transition={{ duration: 0.22 }} style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 'clamp(1.4rem,3vw,2.5rem)', letterSpacing: '0.02em', textTransform: 'uppercase', lineHeight: 1, flex: 1 }}>
+      <div className="flex items-center gap-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
+        <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: 11, letterSpacing: '0.20em', color: `rgba(${AR},0.65)`, minWidth: 28 }}>0{index + 1}</span>
+        <motion.span animate={{ color: hovered ? '#FFF' : 'rgba(250,250,250,0.82)', x: hovered ? 6 : 0 }} transition={{ duration: 0.22 }} style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 'clamp(1.4rem,3vw,2.5rem)', letterSpacing: '0.02em', textTransform: 'uppercase', lineHeight: 1, flex: 1 }}>
           {link.label}
         </motion.span>
-        <motion.span animate={{ color: copied ? ACCENT : hovered ? 'rgba(250,250,250,0.5)' : 'rgba(250,250,250,0.18)' }} className="hidden md:block" style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 300, fontSize: 'clamp(0.65rem,1vw,0.80rem)', letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>
+        <motion.span animate={{ color: copied ? ACCENT : hovered ? 'rgba(250,250,250,0.95)' : 'rgba(250,250,250,0.65)' }} className="hidden md:block" style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 400, fontSize: 'clamp(0.7rem,1vw,0.84rem)', letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>
           {link.action === 'copy' && copied ? 'Copied ✓' : link.value}
         </motion.span>
-        <motion.span animate={{ opacity: hovered ? 1 : 0, x: hovered ? 0 : -8 }} style={{ color: ACCENT, fontSize: '1rem', flexShrink: 0 }}>↗</motion.span>
+        <motion.span animate={{ opacity: hovered ? 1 : 0.4, x: hovered ? 0 : -4 }} style={{ color: ACCENT, fontSize: '1rem', flexShrink: 0 }}>↗</motion.span>
       </div>
     </motion.a>
   );
@@ -150,16 +150,16 @@ export function ContactSection() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Left: links */}
             <div className="flex flex-col gap-8">
-              <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="flex items-center gap-4">
+              <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true, amount: 'some' }} className="flex items-center gap-4">
                 <div style={{ width: 24, height: 1, background: ACCENT, opacity: 0.5 }} />
-                <span style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 400, fontSize: 10, letterSpacing: '0.32em', textTransform: 'uppercase', color: `rgba(${AR},0.55)` }}>05 / Contact</span>
+                <span style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 400, fontSize: 10, letterSpacing: '0.32em', textTransform: 'uppercase', color: `rgba(${AR},0.72)` }}>05 / Contact</span>
               </motion.div>
 
-              <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, ease: E as any }} style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 'clamp(2.5rem,7vw,5rem)', letterSpacing: '-0.02em', textTransform: 'uppercase', lineHeight: 0.92, color: 'rgba(250,250,250,0.95)', margin: 0 }}>
+              <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.7, ease: E as any }} style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 'clamp(2.5rem,7vw,5rem)', letterSpacing: '-0.02em', textTransform: 'uppercase', lineHeight: 0.92, color: 'rgba(250,250,250,0.95)', margin: 0 }}>
                 Let's build<br /><span style={{ color: ACCENT }}>something</span><br />that matters.
               </motion.h2>
 
-              <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: 0.2 }} style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 300, fontSize: 'clamp(0.85rem,1.4vw,1rem)', color: 'rgba(250,250,250,0.5)', fontStyle: 'italic', margin: 0 }}>
+              <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true, amount: 'some' }} transition={{ delay: 0.2 }} style={{ fontFamily: "'Barlow',sans-serif", fontWeight: 300, fontSize: 'clamp(0.85rem,1.4vw,1rem)', color: 'rgba(250,250,250,0.68)', fontStyle: 'italic', margin: 0 }}>
                 Open to AI &amp; backend engineering roles, remote contracts, and select client work.
               </motion.p>
 
@@ -169,7 +169,7 @@ export function ContactSection() {
             </div>
 
             {/* Right: form */}
-            <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, delay: 0.15 }} className="flex flex-col justify-center">
+            <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.7, delay: 0.15 }} className="flex flex-col justify-center">
               <form ref={formRef} onSubmit={handleSubmit} className="flex flex-col gap-5">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-2">

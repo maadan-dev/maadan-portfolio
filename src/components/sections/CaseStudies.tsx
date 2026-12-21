@@ -192,7 +192,7 @@ export function CaseStudies() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-10%' }}
+            viewport={{ once: true, amount: 'some' }}
             transition={{ duration: 0.7, ease: E as any }}
             style={{
               position: 'relative',
@@ -299,7 +299,7 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
     <motion.div
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-10%' }}
+      viewport={{ once: true, amount: 'some' }}
       transition={{ duration: 0.8, delay: idx * 0.1, ease: E as any }}
       className={`group grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start`}
     >
@@ -462,7 +462,7 @@ function ClientRow({ project, idx }: ClientRowProps) {
     <motion.div
       initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-5%' }}
+      viewport={{ once: true, amount: 'some' }}
       transition={{ duration: 0.5, delay: idx * 0.06, ease: E as any }}
       className="group flex items-center gap-5 py-5 border-b border-zinc-900/60 last:border-b-0"
     >

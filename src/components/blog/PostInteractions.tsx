@@ -16,13 +16,13 @@ export function PostInteractions({ slug, title }: PostInteractionsProps) {
   const [userLikes, setUserLikes] = useState<number>(0);
   const [copied, setCopied] = useState(false);
   const [isLiking, setIsLiking] = useState(false);
-  const [shareUrl, setShareUrl] = useState('');
+  const [shareUrl, setShareUrl] = useState(`https://www.maadan.dev/blog/${slug}`);
 
   const pendingLikesRef = useRef(0);
   const debounceTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
-    setShareUrl(window.location.href);
+    setShareUrl(window.location.href || `https://www.maadan.dev/blog/${slug}`);
 
     // Fetch initial stats from Redis
     getPostStats(slug).then((stats) => {
