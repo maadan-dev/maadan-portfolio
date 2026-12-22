@@ -65,6 +65,23 @@ export const projects: Project[] = [
     ]
   },
   {
+    title: "Company Policy RAG",
+    role: "Applied RAG & Evaluation · FastAPI",
+    problem: "Source-grounded company policy Q&A REST API with verifiable citations, two-layer refusal enforcement, and a 15-question evaluation harness.",
+    execution: "Built a FastAPI RAG service (POST /ask) with section-based Markdown chunking (48 doc_id#section units), local ONNX BAAI/bge-small-en-v1.5 asymmetric embeddings via FastEmbed, exact NumPy cosine retrieval (top_k = 5 -> 8 recall ablation), strict JSON schema generation (Groq, temperature = 0), and post-generation verbatim quote verification in app/validation.py.",
+    result: "Achieved 14/15 (93.3%) fully correct across answerable and refusal benchmarks in results.csv with 0 hallucinated answers, 3/3 exact refusals, and documented cross-document failure analysis.",
+    tech: ["Python", "FastAPI", "FastEmbed", "NumPy", "Pydantic", "Groq API"],
+    image: "/images/company-policy-rag.webp",
+    link: "https://github.com/maadan-dev/company-policy-rag",
+    linkLabel: "Source & Eval Report",
+    github: "https://github.com/maadan-dev/company-policy-rag",
+    featured: true,
+    highlights: [
+      "Section-based Markdown chunking + local ONNX BAAI/bge-small-en-v1.5 asymmetric embeddings with top_k = 5 -> 8 recall ablation reaching 100% section recall across answerable queries.",
+      "Two-layer refusal guardrail + verbatim quote verification (app/validation.py) scoring 14/15 (93.3%) in results.csv with 0 hallucinations and HTTP 500 error transparency."
+    ]
+  },
+  {
     title: "NextRole NG",
     role: "LLM Pipeline & Go Backend",
     problem: "Two-stage anti-hallucination LLM pipeline for CV analysis and optimization in the Nigerian job market.",

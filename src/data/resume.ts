@@ -100,6 +100,23 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     ],
   },
   {
+    title: "Company Policy RAG",
+    subtitle: "Source-Grounded FastAPI Q&A Service with Verbatim Citation Verification (93.3% Eval)",
+    role: "Applied RAG & Evaluation · Technical Assessment Build",
+    link: "https://github.com/maadan-dev/company-policy-rag",
+    linkDisplay: "github.com/maadan-dev/company-policy-rag",
+    github: "https://github.com/maadan-dev/company-policy-rag",
+    githubDisplay: "github.com/maadan-dev/company-policy-rag",
+    tech: ["Python", "FastAPI", "FastEmbed", "NumPy", "Pydantic", "Groq API"],
+    category: "ai backend",
+    tags: ["python", "fastapi", "numpy", "pydantic", "rag", "llm-systems", "groq-api", "rest-apis"],
+    bullets: [
+      "Engineered a source-grounded FastAPI RAG endpoint (POST /ask) with section-based Markdown chunking (10 policy documents -> 48 doc_id#section units) and local ONNX BAAI/bge-small-en-v1.5 asymmetric embeddings (FastEmbed).",
+      "Ran a retrieval ablation from top_k = 5 to top_k = 8 to recover phrasing-mismatch and cross-document sections, reaching 100% section recall across all 12 answerable benchmark queries.",
+      "Implemented two-layer refusal enforcement and post-generation verbatim quote verification (app/validation.py) with strict JSON schema generation (temperature = 0), achieving 14/15 (93.3%) fully correct in results.csv with 0 hallucinations and transparent HTTP 500 error handling.",
+    ],
+  },
+  {
     title: "NextRole NG",
     subtitle: "Two-Stage Anti-Hallucination LLM Pipeline for Nigerian CV Optimization",
     role: "Backend & LLM Systems Engineer",
