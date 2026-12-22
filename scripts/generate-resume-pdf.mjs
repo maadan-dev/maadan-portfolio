@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <style>
   @page {
     size: Letter;
-    margin: 0.34in 0.42in 0.32in 0.42in;
+    margin: 0.28in 0.40in 0.26in 0.40in;
   }
 
   * {
@@ -25,8 +25,8 @@ const html = `<!DOCTYPE html>
     font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     color: #18181b;
     background: #ffffff;
-    font-size: 8.85pt;
-    line-height: 1.28;
+    font-size: 8.45pt;
+    line-height: 1.24;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -38,19 +38,19 @@ const html = `<!DOCTYPE html>
 
   code {
     font-family: 'Consolas', 'Courier New', monospace;
-    font-size: 8.2pt;
+    font-size: 7.9pt;
     color: #0f172a;
   }
 
   /* Header */
   .header {
-    margin-bottom: 7px;
-    padding-bottom: 6px;
+    margin-bottom: 6px;
+    padding-bottom: 5px;
     border-bottom: 1.5px solid #18181b;
   }
 
   .name {
-    font-size: 19pt;
+    font-size: 18pt;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: #09090b;
@@ -58,16 +58,16 @@ const html = `<!DOCTYPE html>
   }
 
   .headline {
-    font-size: 9.8pt;
+    font-size: 9.4pt;
     font-weight: 600;
     color: #1d4ed8;
     margin-top: 2px;
   }
 
   .contact-row {
-    font-size: 8.4pt;
+    font-size: 8.2pt;
     color: #3f3f46;
-    margin-top: 3px;
+    margin-top: 2.5px;
   }
 
   .contact-row a {
@@ -81,18 +81,18 @@ const html = `<!DOCTYPE html>
 
   /* Sections */
   section {
-    margin-top: 7.5px;
+    margin-top: 6px;
   }
 
   h2 {
-    font-size: 8.9pt;
+    font-size: 8.6pt;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: #1e3a8a;
     border-bottom: 1px solid #d4d4d8;
-    padding-bottom: 2px;
-    margin-bottom: 4.5px;
+    padding-bottom: 1.5px;
+    margin-bottom: 4px;
   }
 
   .summary {
@@ -103,11 +103,11 @@ const html = `<!DOCTYPE html>
   .skills-grid {
     display: flex;
     flex-direction: column;
-    gap: 2px;
+    gap: 1.5px;
   }
 
   .skill-row {
-    font-size: 8.2pt;
+    font-size: 8.05pt;
     color: #27272a;
   }
 
@@ -118,7 +118,7 @@ const html = `<!DOCTYPE html>
 
   /* Entries */
   .entry {
-    margin-bottom: 5.5px;
+    margin-bottom: 4.5px;
   }
 
   .entry:last-child {
@@ -133,36 +133,36 @@ const html = `<!DOCTYPE html>
   }
 
   .entry-title {
-    font-size: 9.15pt;
+    font-size: 8.9pt;
     font-weight: 700;
     color: #09090b;
   }
 
   .entry-sub {
-    font-size: 8.4pt;
+    font-size: 8.15pt;
     color: #52525b;
     font-style: italic;
   }
 
   .entry-meta {
-    font-size: 8.2pt;
+    font-size: 8.0pt;
     color: #52525b;
     white-space: nowrap;
   }
 
   .entry-links {
-    font-size: 8.1pt;
+    font-size: 7.9pt;
     color: #1e40af;
     white-space: nowrap;
   }
 
   ul {
-    margin-top: 2px;
+    margin-top: 1.5px;
     padding-left: 14px;
   }
 
   li {
-    margin-bottom: 1.8px;
+    margin-bottom: 1.4px;
     color: #27272a;
   }
 
@@ -180,11 +180,11 @@ const html = `<!DOCTYPE html>
     justify-content: space-between;
     align-items: baseline;
     gap: 8px;
-    margin-bottom: 2.5px;
+    margin-bottom: 2px;
   }
 
   .cert-list {
-    margin-top: 2px;
+    margin-top: 1.5px;
     padding-left: 14px;
   }
 </style>
@@ -209,14 +209,14 @@ const html = `<!DOCTYPE html>
   <section>
     <h2>Summary</h2>
     <p class="summary">
-      AI &amp; Backend Engineer with a B.Sc. in Mathematics (FUNAAB), building Python backends, from-scratch ML fundamentals, and reliable LLM pipelines. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos) with commercial shipping across Nigeria and Canada.
+      AI &amp; Backend Engineer with a B.Sc. in Mathematics (FUNAAB), building Python backends, evaluated RAG &amp; agent systems, and from-scratch ML fundamentals. Learn2Earn AI Engineering Fellow (Cohort 2, Ikeja, Lagos) with commercial shipping across Nigeria and Canada.
     </p>
   </section>
 
   <section>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
-      <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git &amp; GitHub Actions</div>
+      <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Docker, Git &amp; GitHub Actions</div>
       <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Tool-Calling Agents, Structured Outputs, Embeddings &amp; Cosine Retrieval, RAG Architecture, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs</div>
       <div class="skill-row"><span class="skill-label">Working Familiarity / Delivery:</span> Go (net/http &amp; testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid &amp; Admin GraphQL, Supabase</div>
     </div>
@@ -229,7 +229,7 @@ const html = `<!DOCTYPE html>
       <div class="entry-head">
         <div>
           <span class="entry-title">AI Engineering Lab &amp; Math Playground</span>
-          <span class="entry-sub"> — Open-Source AI Lab (30/30 Pytest)</span>
+          <span class="entry-sub"> — Open-Source AI Lab (30/30 Pytest CI)</span>
         </div>
         <div class="entry-links">
           <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">Live Playground</a>
@@ -239,8 +239,23 @@ const html = `<!DOCTYPE html>
       </div>
       <ul>
         <li><strong>Lab 01 (20/20 pytest):</strong> Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP in pure NumPy/Python, paired with an interactive in-browser Math Playground.</li>
-        <li><strong>Lab 02 (10/10 pytest):</strong> Built a zero-framework pure-Python ReAct tool-calling agent with Pydantic validation, an <code>ast</code>-whitelisted calculator blocking prompt-injection code execution, JSON tracing, 8 offline HTTP/LLM drills, and a verified live Groq (<code>openai/gpt-oss-120b</code>) CLI run.</li>
-        <li>Engineered a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker.</li>
+        <li><strong>Lab 02 (10/10 pytest):</strong> Built a zero-framework pure-Python ReAct tool-calling agent with Pydantic validation, an <code>ast</code>-whitelisted calculator blocking prompt-injection code execution, JSON tracing, 8 offline HTTP/LLM drills, and a live Groq (<code>openai/gpt-oss-120b</code>) CLI run.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Company Policy RAG</span>
+          <span class="entry-sub"> — Source-Grounded FastAPI Q&amp;A &amp; Eval Harness (93.3% Benchmark)</span>
+        </div>
+        <div class="entry-links">
+          <a href="https://github.com/maadan-dev/company-policy-rag">github.com/maadan-dev/company-policy-rag</a>
+        </div>
+      </div>
+      <ul>
+        <li>Engineered a source-grounded FastAPI RAG API (<code>POST /ask</code>) with section-based Markdown chunking (48 <code>doc_id#section</code> units), local ONNX <code>BAAI/bge-small-en-v1.5</code> asymmetric embeddings (FastEmbed), and a <code>top_k = 5 &rarr; 8</code> recall ablation reaching 100% section recall on answerable queries.</li>
+        <li>Implemented two-layer refusal enforcement and post-generation verbatim quote validation (<code>app/validation.py</code>) with strict JSON schema generation (<code>temperature=0</code>), achieving <strong>14/15 (93.3%)</strong> in <code>results.csv</code> with <strong>0 hallucinations</strong>, 3/3 exact refusals, and transparent HTTP 500 error handling.</li>
       </ul>
     </div>
 
@@ -258,9 +273,8 @@ const html = `<!DOCTYPE html>
       </div>
       <ul>
         <li>Architected a deterministic two-stage Groq LLM pipeline (<code>temperature: 0.0</code>, JSON mode) separating structured <code>CVFacts</code> extraction from role-constrained rewrites across 10 Nigerian hiring modules to eliminate fabricated skills.</li>
-        <li>Built a Go <code>net/http</code> backend with native PDF/DOCX text &amp; hyperlink extraction, SSE streaming, 24-hour SHA-256 Supabase caching, and context-aware Groq retries (~15s analyses; tried by ~30 users).</li>
-        <li>Expanded offline Go test coverage to <strong>~87%</strong> across handlers, extraction, pipeline parsing, and concurrency guards; fixed OOXML hyperlink recovery, PDF readability validation, and degraded cache poisoning.</li>
-        <li>Configured Linux GitHub Actions CI enforcing <code>gofmt</code>, <code>go vet</code>, <code>go test -race</code>, and coverage reporting on every push and PR.</li>
+        <li>Built a Go <code>net/http</code> backend with native PDF/DOCX text &amp; OOXML hyperlink extraction, SSE streaming, 24-hour SHA-256 Supabase caching, and context-aware Groq retries (~15s analyses; tried by ~30 users).</li>
+        <li>Reached <strong>~88%</strong> offline Go test coverage with Linux GitHub Actions CI enforcing <code>gofmt</code>, <code>go vet</code>, and <code>go test -race</code> on every push and PR.</li>
       </ul>
     </div>
 
@@ -268,7 +282,7 @@ const html = `<!DOCTYPE html>
       <div class="entry-head">
         <div>
           <span class="entry-title">Invoice REST API &amp; Python Series</span>
-          <span class="entry-sub"> — FastAPI &amp; Python</span>
+          <span class="entry-sub"> — FastAPI &amp; Docker (10/10 Pytest)</span>
         </div>
         <div class="entry-links">
           <a href="https://invoice-api.maadan.dev/docs">invoice-api.maadan.dev/docs</a>
@@ -277,8 +291,7 @@ const html = `<!DOCTYPE html>
         </div>
       </div>
       <ul>
-        <li>Built and deployed a FastAPI invoice REST API with Pydantic validation, relational SQLite (<code>PRAGMA foreign_keys = ON</code>, <code>CHECK</code> constraints), and on-demand in-memory ReportLab PDF streaming.</li>
-        <li>Completed 5 progressive independent Python builds (CLI persistence, Groq study-planner agent, OOP ReportLab engine, recursive-backtracking Sudoku GUI, FastAPI API) plus <strong>Python Dojo</strong> (80 algorithmic drills with tests and a timed arena).</li>
+        <li>Built and deployed a Dockerized FastAPI invoice REST API with Pydantic validation, relational SQLite (<code>PRAGMA foreign_keys = ON</code>, <code>CHECK</code> constraints), on-demand ReportLab PDF streaming, and a 10-test <code>TestClient</code> CI suite; plus <strong>Python Dojo</strong> (80 algorithmic drills).</li>
       </ul>
     </div>
   </section>
@@ -348,7 +361,12 @@ const html = `<!DOCTYPE html>
 `;
 
 async function generate() {
-  const browser = await puppeteer.launch({ headless: true });
+  const launchOpts = { headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] };
+  const systemChrome = process.env.CHROME_PATH || '/usr/bin/google-chrome';
+  if (fs.existsSync(systemChrome)) {
+    launchOpts.executablePath = systemChrome;
+  }
+  const browser = await puppeteer.launch(launchOpts);
   const page = await browser.newPage();
   await page.setContent(html, { waitUntil: 'load' });
 
