@@ -8,7 +8,10 @@ const __dirname = path.dirname(__filename);
 
 async function generateFellowshipOG() {
   console.log('Launching headless browser...');
-  const browser = await puppeteer.launch();
+  const launchOpts = { headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] };
+  const systemChrome = process.env.CHROME_PATH || '/usr/bin/google-chrome';
+  if (fs.existsSync(systemChrome)) launchOpts.executablePath = systemChrome;
+  const browser = await puppeteer.launch(launchOpts);
   const page = await browser.newPage();
 
   // Set viewport to exact OG image size

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: 'Maadan Dev',
     images: [
       {
-        url: '/og/og-image.jpg?v=2',
+        url: '/og/og-image.jpg?v=3',
         width: 1200,
         height: 630,
         alt: 'Portfolio preview of Yekeen Maadan',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: 'Yekeen Maadan | AI & Backend Engineer',
     description:
       'AI & Backend Engineer with a B.Sc. in Mathematics, building reliable Python backends, LLM pipelines, and retrieval systems.',
-    images: ['/og/og-image.jpg?v=2'],
+    images: ['/og/og-image.jpg?v=3'],
     site: '@maadan_dev',
     creator: '@maadan_dev',
   },

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Maadan Dev",
     images: [
       {
-        url: "/og/fellowship.jpg",
+        url: "/og/fellowship.jpg?v=2",
         width: 1200,
         height: 630,
         alt: "Independent Python & AI Builds — Yekeen Maadan",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Independent Python & AI Builds — Project Series | Yekeen Maadan",
     description: fellowshipIntro,
-    images: ["/og/fellowship.jpg"],
+    images: ["/og/fellowship.jpg?v=2"],
     site: "@maadan_dev",
     creator: "@maadan_dev",
   },

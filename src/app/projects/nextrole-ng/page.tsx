@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: "Maadan Dev",
     images: [
       {
-        url: "/og/og-image.jpg?v=2",
+        url: "/og/og-image.jpg?v=3",
         width: 1200,
         height: 630,
         alt: "NextRole NG Engineering Case Study — Yekeen Maadan",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og/og-image.jpg?v=2"],
+    images: ["/og/og-image.jpg?v=3"],
     site: "@maadan_dev",
     creator: "@maadan_dev",
   },

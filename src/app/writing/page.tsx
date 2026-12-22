@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: 'https://www.maadan.dev/writing',
     images: [
       {
-        url: '/og/og-image.jpg?v=2',
+        url: '/og/og-image.jpg?v=3',
         width: 1200,
         height: 630,
         alt: 'Writing archive preview',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Writing | Yekeen Maadan',
     description: 'Thoughts on systems, engineering, and personal growth.',
-    images: ['/og/og-image.jpg?v=2'],
+    images: ['/og/og-image.jpg?v=3'],
     site: '@maadan_dev',
     creator: '@maadan_dev',
   },
