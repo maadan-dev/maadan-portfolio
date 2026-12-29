@@ -11,13 +11,17 @@ Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja,
 ## Skills
 
 - Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions
-- AI & LLM Systems: Tool-Calling Agents, Structured Outputs, Embeddings & Cosine Retrieval, RAG Architecture, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs
+- AI & LLM Systems: Hybrid RAG (FAISS, BM25, RRF, Cross-Encoder Reranking), Retrieval Evaluation (Recall@K, MRR, latency), Tool-Calling Agents, Structured Outputs, Prompt Engineering, Groq / Gemini APIs
 - Working Familiarity / Client Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase
 
 ## Core AI & Backend Projects
 
-### AI Engineering Lab & Math for AI Playground
-Open-source first-principles AI engineering curriculum and interactive browser visualizer (`https://maadan-dev.github.io/ai-engineering-lab/` & `https://maadan-dev.github.io/ai-engineering-lab/playground.html`, GitHub: `https://github.com/maadan-dev/ai-engineering-lab`) with 30/30 offline pytest tests passing across Labs 01–02. Lab 01 (`01-math-for-ai`, 20/20 pytest): pure NumPy/Python cosine similarity, numerically stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live browser visualizer. Lab 02 (`02-agent-from-scratch`, 10/10 pytest): zero-framework pure-Python ReAct tool-calling agent with Pydantic schema validation, AST-whitelisted safe calculator blocking prompt-injection code execution, structured JSON tracing, 8 offline HTTP/LLM drills (`02b-http-api-drills`), and verified live Groq (`openai/gpt-oss-120b`) CLI run — paired with a 6-lab curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker.
+### AI Engineering Lab (Independent Personal Project)
+Open-source hands-on AI engineering repository and live Studio Workbench UI (`https://maadan-dev.github.io/ai-engineering-lab/`, `https://maadan-dev.github.io/ai-engineering-lab/playground.html`, GitHub: `https://github.com/maadan-dev/ai-engineering-lab`) with 3 completed labs and 38/38 passing offline pytest tests verified in GitHub Actions CI:
+- **Lab 01 (`01-math-for-ai`):** Pure-NumPy cosine similarity, numerically stable softmax/cross-entropy, scalar autograd engine, and XOR MLP + interactive in-browser Math Visual Playground.
+- **Lab 02 (`02-agent-from-scratch`):** Pure-Python ReAct tool-calling agent with AST-sandboxed calculator, Pydantic schema validation, JSON tracing, and live Groq API CLI.
+- **Lab 03 (`03-hybrid-rag-eval`, benchmark report: `https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md`):** Section-first overlap chunking (`ingest.py`), pure-Python RRF + 4-mode `HybridRetriever` (`retriever.py`), and slice-based Recall@5 / MRR@5 / latency eval harness (`evaluate.py`) across 16 docs (43 chunks) and 28 labeled queries (`exact_code`, `semantic`, `multi_hop`, `unanswerable`) comparing `BAAI/bge-small-en-v1.5` + FAISS, `rank-bm25`, RRF hybrid, and `Xenova/ms-marco-MiniLM-L-6-v2` cross-encoder reranking. Measured findings: `hybrid` lifted `exact_code` Recall@5 0.875 → 1.000 (rescuing `FIN-03` where dense scored 0.00) at 19.8 ms p50 while lowering `semantic` MRR@5 (0.950 → 0.675); `hybrid_rerank` achieved 1.000 Recall@5 and 0.951 MRR@5 overall at 1,578.9 ms p50 (~80x CPU latency).
+- **Studio Workbench UI:** 68-problem spaced-repetition DSA Gym, 30-question AI Interview Defense Arena, interactive Math Visual Playground, and zero-backend GitHub Gist auto-sync.
 
 ### NextRole NG
 Two-stage anti-hallucination LLM CV analysis and optimization platform for the Nigerian job market (`https://nextroleng.tech`, case study at `https://www.maadan.dev/projects/nextrole-ng`). Go `net/http` backend with native PDF/DOCX parsing, Groq API structured JSON inference, SSE streaming, 24h SHA-256 Supabase caching, ~87% Go test coverage, and Linux GitHub Actions CI.

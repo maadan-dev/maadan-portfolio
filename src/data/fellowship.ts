@@ -16,6 +16,8 @@ export type CompanionLab = {
   repoUrl: string;
   liveUrl?: string;
   liveLabel?: string;
+  extraUrl?: string;
+  extraLabel?: string;
 };
 
 export const REPO_URL = "https://github.com/maadan-dev/python-project-series";
@@ -30,13 +32,15 @@ export const independentNotice =
 
 export const companionLabs: CompanionLab[] = [
   {
-    title: "AI Engineering Lab & Math Playground",
-    badge: "Independent Open-Source Lab · 30/30 Pytest",
+    title: "AI Engineering Lab",
+    badge: "Independent Personal Project · 38/38 Pytest in CI",
     summary:
-      "Lab 01 (20/20 pytest): pure NumPy/Python cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live in-browser Math Playground. Lab 02 (10/10 pytest): zero-framework pure-Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator blocking prompt-injection execution, JSON execution tracing, live Groq (openai/gpt-oss-120b) CLI run, and 8 offline HTTP/LLM drills (02b-http-api-drills) — paired with a 6-lab curriculum, 68-problem DSA gym, and private GitHub Gist auto-sync tracker.",
+      "3 completed hands-on labs verified by 38/38 offline pytest in GitHub Actions CI: Lab 01 (NumPy cosine similarity, stable softmax/cross-entropy, scalar autograd engine & XOR MLP), Lab 02 (pure-Python ReAct tool-calling agent with AST-sandboxed calculator, schema validation, JSON tracing & live Groq CLI), and Lab 03 (4-mode Hybrid RAG & slice-based Recall@5/MRR@5/latency eval harness across 16 docs / 43 chunks and 28 queries: hybrid lifted exact_code Recall@5 0.875 → 1.000 at 19.8 ms p50; hybrid_rerank hit 1.000 Recall@5 / 0.951 MRR@5 at 1,578.9 ms p50). Paired with a live Studio Workbench UI featuring a 68-problem DSA Gym, 30-question AI Interview Defense Arena, interactive Math Visual Playground, and zero-backend GitHub Gist auto-sync.",
     repoUrl: "https://github.com/maadan-dev/ai-engineering-lab",
-    liveUrl: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
-    liveLabel: "Open Math Playground",
+    liveUrl: "https://maadan-dev.github.io/ai-engineering-lab/",
+    liveLabel: "Open Studio Workbench",
+    extraUrl: "https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md",
+    extraLabel: "Lab 03 Benchmark Report",
   },
   {
     title: "Python Dojo",
@@ -50,7 +54,7 @@ export const companionLabs: CompanionLab[] = [
 export const recurringTheme =
   "Across these independent builds, the recurring engineering lessons were state ownership, strict type and schema boundaries, deterministic testing, and catching failure modes before runtime.";
 
-export const nowBuilding = "AI Engineering Lab — Labs 03–06 (Hybrid RAG & Evaluation Harness)";
+export const nowBuilding = "AI Engineering Lab — Labs 04–06 (PyTorch & MLflow, BPE Tokenizer & Mini-GPT)";
 
 export const projects: Project[] = [
   {

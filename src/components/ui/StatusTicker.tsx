@@ -12,7 +12,7 @@ const ITEMS = [
   'PYTHON · LLM SYSTEMS · MATH',
   'AI & BACKEND ENGINEER',
   'BASED IN LAGOS · OPEN TO REMOTE',
-  'LIVE: MATH FOR AI PLAYGROUND',
+  'LAB 03: HYBRID RAG BENCHMARK',
 ];
 
 export default function StatusTicker({ visible }: StatusTickerProps) {

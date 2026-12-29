@@ -74,7 +74,7 @@ export function ResumeClient() {
     if (name.includes('rest')) return 'rest-apis';
     if (name.includes('git')) return 'git-github-actions';
     if (name.includes('autograd')) return 'autograd';
-    if (name.includes('llm') || name.includes('rag') || name.includes('embed') || name.includes('prompt') || name.includes('eval') || name.includes('agent') || name.includes('tool-calling')) return 'llm-systems';
+    if (name.includes('llm') || name.includes('rag') || name.includes('embed') || name.includes('prompt') || name.includes('eval') || name.includes('agent') || name.includes('tool-calling') || name.includes('faiss') || name.includes('bm25') || name.includes('rrf') || name.includes('retrieval')) return 'llm-systems';
     if (name.includes('groq')) return 'groq-api';
     if (name.includes('gemini')) return 'gemini-api';
     if (name === 'go' || name.startsWith('go ')) return 'go';
@@ -566,10 +566,15 @@ export function ResumeClient() {
                           </Link>
                         )}
                         {proj.secondaryLink && (
-                          <a href={proj.secondaryLink.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
+                          <a href={proj.secondaryLink.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-medium text-emerald-400 hover:bg-emerald-500/20 transition-colors">
                             <span>{proj.secondaryLink.label}</span>
                           </a>
                         )}
+                        {proj.extraLinks?.map((item) => (
+                          <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
+                            <span>{item.label}</span>
+                          </a>
+                        ))}
                         {proj.link && (
                           <a href={proj.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
                             <span>Live</span>

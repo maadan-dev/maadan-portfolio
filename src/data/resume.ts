@@ -5,6 +5,7 @@ export interface ResumeProject {
   link?: string;
   linkDisplay?: string;
   secondaryLink?: { label: string; href: string };
+  extraLinks?: Array<{ label: string; href: string }>;
   github?: string;
   githubDisplay?: string;
   caseStudy?: string;
@@ -68,7 +69,7 @@ export const RESUME_SKILLS = [
   {
     title: "AI & LLM Systems",
     category: "ai",
-    skills: ["Tool-Calling Agents", "Structured Outputs", "Embeddings & Cosine Retrieval", "RAG Architecture", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"],
+    skills: ["Hybrid RAG (FAISS, BM25, RRF, Reranking)", "Retrieval Evaluation (Recall@K, MRR)", "Tool-Calling Agents", "Structured Outputs", "Prompt Engineering", "Groq / Gemini APIs"],
   },
   {
     title: "Working Familiarity / Delivery",
@@ -79,24 +80,31 @@ export const RESUME_SKILLS = [
 
 export const RESUME_PROJECTS: ResumeProject[] = [
   {
-    title: "AI Engineering Lab & Math Playground",
-    subtitle: "Pure-NumPy Math, Zero-Framework ReAct Agent (30/30 Pytest) & Live Visualizer",
-    role: "Creator · Applied AI, Agents & Math",
-    link: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
-    linkDisplay: "Live Playground",
+    title: "AI Engineering Lab",
+    subtitle: "Independent Personal Project — 3 Completed Labs (38/38 Pytest in GitHub Actions CI) & Studio Workbench UI",
+    role: "Creator · Independent Personal Project",
+    link: "https://maadan-dev.github.io/ai-engineering-lab/",
+    linkDisplay: "Studio Workbench",
     secondaryLink: {
-      label: "Curriculum Lab",
-      href: "https://maadan-dev.github.io/ai-engineering-lab/",
+      label: "Lab 03 Benchmark",
+      href: "https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md",
     },
+    extraLinks: [
+      {
+        label: "Math Playground",
+        href: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
+      },
+    ],
     github: "https://github.com/maadan-dev/ai-engineering-lab",
     githubDisplay: "github.com/maadan-dev/ai-engineering-lab",
-    tech: ["Python", "NumPy", "Pydantic", "Pytest", "Tool-Calling Agents", "Groq API"],
+    tech: ["Python", "NumPy", "FAISS", "BM25 / RRF", "Pydantic", "Pytest", "Groq API"],
     category: "ai backend",
-    tags: ["python", "numpy", "pydantic", "pytest", "autograd", "llm-systems", "groq-api", "mathematics"],
+    tags: ["python", "numpy", "pydantic", "pytest", "autograd", "llm-systems", "groq-api", "mathematics", "git-github-actions"],
     bullets: [
-      "Lab 01 — Math for AI (20/20 pytest): Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP from scratch in pure NumPy/Python, paired with an interactive in-browser Math Playground.",
-      "Lab 02 — Pure-Python ReAct Agent (10/10 pytest): Built a zero-framework tool-calling agent loop with Pydantic schema validation, an AST-whitelisted safe calculator blocking prompt-injection code execution, structured JSON tracing, 8 offline HTTP/LLM drills (02b-http-api-drills), and a verified live multi-step Groq (openai/gpt-oss-120b) CLI run.",
-      "Built a 6-lab self-testing curriculum, 68-problem DSA spaced-repetition gym, and private GitHub Gist auto-sync tracker (30/30 offline pytest passing across Labs 01–02).",
+      "Lab 01 & Lab 02: Built pure-NumPy cosine similarity, numerically stable softmax/cross-entropy, scalar autograd engine, and XOR MLP, plus a pure-Python ReAct tool-calling agent (AST-sandboxed calculator, Pydantic schema validation, JSON tracing, live Groq API CLI).",
+      "Lab 03 — Hybrid RAG & Retrieval Eval Harness: Built section-first overlap chunking (ingest.py), pure-Python RRF + 4-mode HybridRetriever (retriever.py), and slice-based Recall@5 / MRR@5 / latency evals (evaluate.py) benchmarking BAAI/bge-small-en-v1.5 ONNX + faiss-cpu, rank-bm25, RRF hybrid, and Xenova/ms-marco-MiniLM-L-6-v2 reranking across 16 docs (43 chunks) and 28 labeled queries (exact_code, semantic, multi_hop, unanswerable).",
+      "Measured retrieval trade-offs: hybrid boosted exact_code Recall@5 from 0.875 → 1.000 (rescuing FIN-03 where dense scored 0.00) at 19.8 ms p50 while revealing 50/50 RRF lowered semantic MRR@5 (0.950 → 0.675); hybrid_rerank achieved 1.000 Recall@5 and 0.951 MRR@5 overall at 1,578.9 ms p50 (~80× CPU latency, showing why reranking needs a GPU or smaller candidate pool).",
+      "Live Studio Workbench UI: 68-problem spaced-repetition DSA Gym, 30-question AI Interview Defense Arena, interactive Math Visual Playground, and zero-backend GitHub Gist auto-sync (38/38 offline pytest verified in GitHub Actions CI).",
     ],
   },
   {

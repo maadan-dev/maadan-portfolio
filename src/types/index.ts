@@ -12,6 +12,10 @@ export interface Project {
     label: string;
     href: string;
   };
+  extraLinks?: Array<{
+    label: string;
+    href: string;
+  }>;
   featured?: boolean;
   highlights?: string[];
   github?: string;

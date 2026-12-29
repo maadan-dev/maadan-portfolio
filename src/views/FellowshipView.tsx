@@ -168,6 +168,16 @@ export function FellowshipView() {
                       {lab.liveLabel || "Try Live"} ↗
                     </a>
                   )}
+                  {lab.extraUrl && (
+                    <a
+                      href={lab.extraUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-xs uppercase tracking-widest text-text-primary/80 hover:text-accent border-b border-border hover:border-accent pb-0.5 transition-colors"
+                    >
+                      {lab.extraLabel || "Benchmark Report"} ↗
+                    </a>
+                  )}
                   <a
                     href={lab.repoUrl}
                     target="_blank"

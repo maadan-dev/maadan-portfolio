@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <style>
   @page {
     size: Letter;
-    margin: 0.28in 0.40in 0.26in 0.40in;
+    margin: 0.26in 0.38in 0.24in 0.38in;
   }
 
   * {
@@ -25,8 +25,8 @@ const html = `<!DOCTYPE html>
     font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     color: #18181b;
     background: #ffffff;
-    font-size: 8.45pt;
-    line-height: 1.24;
+    font-size: 8.2pt;
+    line-height: 1.21;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -38,19 +38,19 @@ const html = `<!DOCTYPE html>
 
   code {
     font-family: 'Consolas', 'Courier New', monospace;
-    font-size: 7.9pt;
+    font-size: 7.7pt;
     color: #0f172a;
   }
 
   /* Header */
   .header {
-    margin-bottom: 6px;
-    padding-bottom: 5px;
+    margin-bottom: 5px;
+    padding-bottom: 4.5px;
     border-bottom: 1.5px solid #18181b;
   }
 
   .name {
-    font-size: 18pt;
+    font-size: 17.5pt;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: #09090b;
@@ -58,16 +58,16 @@ const html = `<!DOCTYPE html>
   }
 
   .headline {
-    font-size: 9.4pt;
+    font-size: 9.2pt;
     font-weight: 600;
     color: #1d4ed8;
-    margin-top: 2px;
+    margin-top: 1.5px;
   }
 
   .contact-row {
-    font-size: 8.2pt;
+    font-size: 8.0pt;
     color: #3f3f46;
-    margin-top: 2.5px;
+    margin-top: 2px;
   }
 
   .contact-row a {
@@ -81,18 +81,18 @@ const html = `<!DOCTYPE html>
 
   /* Sections */
   section {
-    margin-top: 6px;
+    margin-top: 5.5px;
   }
 
   h2 {
-    font-size: 8.6pt;
+    font-size: 8.4pt;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: #1e3a8a;
     border-bottom: 1px solid #d4d4d8;
     padding-bottom: 1.5px;
-    margin-bottom: 4px;
+    margin-bottom: 3.5px;
   }
 
   .summary {
@@ -107,7 +107,7 @@ const html = `<!DOCTYPE html>
   }
 
   .skill-row {
-    font-size: 8.05pt;
+    font-size: 7.95pt;
     color: #27272a;
   }
 
@@ -133,25 +133,25 @@ const html = `<!DOCTYPE html>
   }
 
   .entry-title {
-    font-size: 8.9pt;
+    font-size: 8.75pt;
     font-weight: 700;
     color: #09090b;
   }
 
   .entry-sub {
-    font-size: 8.15pt;
+    font-size: 8.0pt;
     color: #52525b;
     font-style: italic;
   }
 
   .entry-meta {
-    font-size: 8.0pt;
+    font-size: 7.9pt;
     color: #52525b;
     white-space: nowrap;
   }
 
   .entry-links {
-    font-size: 7.9pt;
+    font-size: 7.8pt;
     color: #1e40af;
     white-space: nowrap;
   }
@@ -162,7 +162,7 @@ const html = `<!DOCTYPE html>
   }
 
   li {
-    margin-bottom: 1.4px;
+    margin-bottom: 1.3px;
     color: #27272a;
   }
 
@@ -180,7 +180,7 @@ const html = `<!DOCTYPE html>
     justify-content: space-between;
     align-items: baseline;
     gap: 8px;
-    margin-bottom: 2px;
+    margin-bottom: 1.5px;
   }
 
   .cert-list {
@@ -217,7 +217,7 @@ const html = `<!DOCTYPE html>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
       <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Docker, Git &amp; GitHub Actions</div>
-      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Tool-Calling Agents, Structured Outputs, Embeddings &amp; Cosine Retrieval, RAG Architecture, Prompt Engineering, LLM Evaluation, Groq / Gemini APIs</div>
+      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Hybrid RAG (FAISS, BM25, RRF, Reranking), Retrieval Evals (Recall@K, MRR), Tool-Calling Agents, Structured Outputs, Groq/Gemini</div>
       <div class="skill-row"><span class="skill-label">Working Familiarity / Delivery:</span> Go (net/http &amp; testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid &amp; Admin GraphQL, Supabase</div>
     </div>
   </section>
@@ -228,18 +228,21 @@ const html = `<!DOCTYPE html>
     <div class="entry">
       <div class="entry-head">
         <div>
-          <span class="entry-title">AI Engineering Lab &amp; Math Playground</span>
-          <span class="entry-sub"> — Open-Source AI Lab (30/30 Pytest CI)</span>
+          <span class="entry-title">AI Engineering Lab</span>
+          <span class="entry-sub"> — Independent Project (38/38 Pytest in CI)</span>
         </div>
         <div class="entry-links">
-          <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">Live Playground</a>
+          <a href="https://maadan-dev.github.io/ai-engineering-lab/">Workbench</a>
+          <span class="sep">|</span>
+          <a href="https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md">Lab 03 Benchmark</a>
           <span class="sep">|</span>
           <a href="https://github.com/maadan-dev/ai-engineering-lab">github.com/maadan-dev/ai-engineering-lab</a>
         </div>
       </div>
       <ul>
-        <li><strong>Lab 01 (20/20 pytest):</strong> Implemented cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, and a scalar autograd DAG + XOR MLP in pure NumPy/Python, paired with an interactive in-browser Math Playground.</li>
-        <li><strong>Lab 02 (10/10 pytest):</strong> Built a zero-framework pure-Python ReAct tool-calling agent with Pydantic validation, an <code>ast</code>-whitelisted calculator blocking prompt-injection code execution, JSON tracing, 8 offline HTTP/LLM drills, and a live Groq (<code>openai/gpt-oss-120b</code>) CLI run.</li>
+        <li><strong>Lab 01 &amp; Lab 02:</strong> Built pure-NumPy cosine similarity, stable softmax/cross-entropy, scalar autograd &amp; XOR MLP, plus a pure-Python ReAct tool-calling agent (AST-sandboxed calculator, Pydantic validation, JSON tracing, live Groq CLI).</li>
+        <li><strong>Lab 03 — Hybrid RAG &amp; Eval Harness:</strong> Built section-first chunking (<code>ingest.py</code>), pure-Python RRF 4-mode <code>HybridRetriever</code> (<code>retriever.py</code>), and slice-based Recall@5/MRR@5/latency evals (<code>evaluate.py</code>) across 16 docs (43 chunks) &amp; 28 queries comparing <code>bge-small</code>+FAISS, BM25, RRF, and <code>ms-marco-MiniLM</code> reranking.</li>
+        <li><strong>Measured Findings &amp; Workbench UI:</strong> <code>hybrid</code> lifted <code>exact_code</code> Recall@5 0.875&rarr;1.000 (rescuing <code>FIN-03</code>) at 19.8 ms p50 (<code>semantic</code> MRR@5 0.950&rarr;0.675); <code>hybrid_rerank</code> hit 1.000 Recall@5 / 0.951 MRR@5 at 1,578.9 ms p50 (~80&times; CPU latency). Studio Workbench adds a 68-problem DSA Gym, 30-question Interview Arena, Math Playground &amp; Gist sync.</li>
       </ul>
     </div>
 

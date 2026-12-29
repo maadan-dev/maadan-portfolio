@@ -386,7 +386,7 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
         {/* Highlights */}
         {project.highlights && (
           <ul className="flex flex-col gap-2.5 pt-4 border-t border-zinc-800/40">
-            {project.highlights.slice(0, 2).map((h, i) => (
+            {project.highlights.slice(0, 3).map((h, i) => (
               <li key={i} className="flex gap-2.5 text-xs text-zinc-500 leading-normal">
                 <span className="text-[#60a5fa] shrink-0 select-none font-bold mt-px">·</span>
                 <span>{h}</span>
@@ -417,11 +417,22 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
                 href={project.secondaryLink.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
+                className="font-mono text-[10px] uppercase tracking-wider text-emerald-400 hover:text-white transition-colors whitespace-nowrap"
               >
                 {project.secondaryLink.label} ↗
               </a>
             )}
+            {project.extraLinks?.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
+              >
+                {item.label} ↗
+              </a>
+            ))}
             {project.caseStudy && (
               <Link
                 href={project.caseStudy}

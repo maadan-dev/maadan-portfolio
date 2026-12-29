@@ -44,24 +44,31 @@ export const testimonials = [
 export const projects: Project[] = [
   // ── Tier 1: Core AI & Backend Engineering (Primary) ──
   {
-    title: "AI Engineering Lab & Math Playground",
-    role: "Core AI, Agents & Math From Scratch",
-    problem: "First-principles AI engineering labs (30/30 pytest): pure-NumPy math, zero-framework ReAct agent, and an interactive Math Playground.",
-    execution: "Built Lab 01 (NumPy cosine similarity, stable softmax, Log-Sum-Exp, scalar autograd DAG + XOR MLP, 20/20 pytest, interactive playground.html) and Lab 02 (zero-framework pure-Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator blocking prompt-injection code execution, JSON execution tracing, 10/10 mock-LLM pytest, live Groq openai/gpt-oss-120b CLI run, plus 8 offline HTTP/LLM drills), paired with a 6-lab curriculum, 68-problem DSA gym, and private GitHub Gist auto-sync tracker.",
-    result: "30/30 offline pytest across Lab 01 (NumPy cosine, stable softmax, Log-Sum-Exp, scalar autograd XOR MLP + live Math Playground) and Lab 02 (zero-framework Python ReAct tool-calling agent with Pydantic schemas, AST-safe calculator, JSON tracing & live Groq CLI run) — plus a 6-lab curriculum, 68-problem DSA gym, 8 HTTP/LLM drills, and Gist auto-sync tracker.",
-    tech: ["Python", "NumPy", "Pydantic", "Pytest", "Tool-Calling Agents", "Groq API"],
-    image: "/images/ai-engineering-lab.webp",
-    link: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
-    linkLabel: "Math Playground",
+    title: "AI Engineering Lab",
+    role: "Independent Personal Project · 38/38 Pytest in CI",
+    problem: "First-principles AI engineering labs (3 completed, 38/38 pytest in GitHub Actions CI) paired with a Studio Workbench tracker and Math Visual Playground.",
+    execution: "Built 3 hands-on labs from scratch with 38/38 offline pytest verified in GitHub Actions CI: Lab 01 (NumPy cosine similarity, stable softmax/cross-entropy, scalar autograd engine, XOR MLP), Lab 02 (pure-Python ReAct tool-calling agent with AST-sandboxed calculator, Pydantic schema validation, JSON tracing, live Groq CLI), and Lab 03 (4-mode Hybrid RAG & slice-based retrieval evaluation harness benchmarking FAISS dense, BM25, RRF hybrid, and MiniLM cross-encoder reranking across 16 docs / 43 chunks and 28 queries). Paired with a Studio Workbench UI featuring a 68-problem spaced-repetition DSA Gym, 30-question AI Interview Defense Arena, interactive Math Visual Playground, and zero-backend GitHub Gist auto-sync.",
+    result: "3 completed independent AI labs verified by 38/38 offline pytest in GitHub Actions CI — spanning from-scratch NumPy autograd, a pure-Python ReAct tool-calling agent, and a benchmarked Hybrid RAG & retrieval evaluation harness — plus a live Studio Workbench UI (68-problem DSA Gym, 30-question AI Interview Defense Arena, Math Visual Playground, and Gist auto-sync).",
+    tech: ["Python", "NumPy", "FAISS", "BM25 / RRF", "Pydantic", "Pytest", "Groq API"],
+    image: "/images/ai-engineering-lab-workbench.webp",
+    link: "https://maadan-dev.github.io/ai-engineering-lab/",
+    linkLabel: "Studio Workbench",
     secondaryLink: {
-      label: "Curriculum Lab",
-      href: "https://maadan-dev.github.io/ai-engineering-lab/",
+      label: "Lab 03 Benchmark",
+      href: "https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md",
     },
+    extraLinks: [
+      {
+        label: "Math Playground",
+        href: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
+      },
+    ],
     github: "https://github.com/maadan-dev/ai-engineering-lab",
     featured: true,
     highlights: [
-      "Lab 01 (20/20 pytest): Pure NumPy cosine similarity, stable softmax, Log-Sum-Exp, and scalar autograd DAG + XOR MLP with live in-browser Math Playground.",
-      "Lab 02 (10/10 pytest): Zero-framework Python ReAct agent with Pydantic validation, AST-whitelisted safe calculator, structured JSON tracing, 8 HTTP/LLM drills, and live Groq CLI run."
+      "Lab 01 & Lab 02: Pure-NumPy math & scalar autograd XOR MLP, plus a pure-Python ReAct agent (AST-sandboxed calculator, schema validation, JSON tracing, live Groq CLI).",
+      "Lab 03 — Hybrid RAG & Eval Harness: Benchmarked dense (bge-small + FAISS), BM25, RRF hybrid, and MiniLM cross-encoder reranking across 16 docs (43 chunks) & 28 queries.",
+      "Measured trade-offs: hybrid lifted exact_code Recall@5 0.875 → 1.000 (rescuing FIN-03) at 19.8 ms p50; hybrid_rerank hit 1.000 Recall@5 / 0.951 MRR@5 at 1,578.9 ms p50 (~80× CPU latency)."
     ]
   },
   {
@@ -170,7 +177,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "AI & LLM Systems",
-    skills: ["Tool-Calling Agents", "Structured Outputs", "Embeddings & Cosine Retrieval", "RAG Architecture", "Prompt Engineering", "LLM Evaluation", "Groq / Gemini APIs"]
+    skills: ["Hybrid RAG (FAISS, BM25, RRF, Reranking)", "Retrieval Evaluation (Recall@K, MRR)", "Tool-Calling Agents", "Structured Outputs", "Prompt Engineering", "Groq / Gemini APIs"]
   },
   {
     title: "Working Familiarity / Delivery",
