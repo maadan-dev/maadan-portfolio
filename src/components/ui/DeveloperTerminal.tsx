@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useChat } from '@ai-sdk/react';
 import type { UIMessage } from '@ai-sdk/react';
@@ -55,6 +56,36 @@ export function DeveloperTerminal() {
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [hasLoaded, setHasLoaded] = useState(true);
+  const pathname = usePathname();
+  const [mobileHidden, setMobileHidden] = useState(false);
+  const lastScrollY = useRef(0);
+
+  useEffect(() => {
+    setMobileHidden(false);
+    lastScrollY.current = typeof window !== 'undefined' ? window.scrollY : 0;
+  }, [pathname]);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const y = window.scrollY;
+      if (window.innerWidth >= 768) {
+        setMobileHidden(false);
+        lastScrollY.current = y;
+        return;
+      }
+      const delta = y - lastScrollY.current;
+      if (y <= 60) {
+        setMobileHidden(false);
+      } else if (delta > 6) {
+        setMobileHidden(true);
+      } else if (delta < -10) {
+        setMobileHidden(false);
+      }
+      lastScrollY.current = y;
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   useEffect(() => {
     if (window.location.pathname === '/' && !sessionStorage.getItem('hasLoaded')) {
@@ -162,23 +193,26 @@ export function DeveloperTerminal() {
       {hasLoaded && (
         <motion.button
           initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.4 }}
+          animate={{
+            opacity: mobileHidden ? 0 : 1,
+            scale: mobileHidden ? 0.85 : 1,
+            y: mobileHidden ? 12 : 0,
+          }}
+          transition={{ duration: 0.22, ease: 'easeOut' }}
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-6 right-6 z-50 flex items-center justify-center rounded-full shadow-lg group no-print"
+          className="fixed bottom-4 right-4 md:bottom-6 md:right-6 w-11 h-11 md:w-14 md:h-14 z-50 flex items-center justify-center rounded-full shadow-lg group no-print"
           style={{
-            width: 56,
-            height: 56,
             background: 'rgba(5,5,5,0.9)',
             border: `1px solid rgba(96,165,250,0.3)`,
             backdropFilter: 'blur(10px)',
             display: isOpen ? 'none' : 'flex',
+            pointerEvents: mobileHidden ? 'none' : 'auto',
           }}
           data-hover
           aria-label="Open AI Terminal (Ctrl+K)"
           title="Ask AI about Maadan (Ctrl+K)"
         >
-          <Terminal size={24} color={ACCENT} />
+          <Terminal className="w-[18px] h-[18px] md:w-6 md:h-6" color={ACCENT} />
         </motion.button>
       )}
 

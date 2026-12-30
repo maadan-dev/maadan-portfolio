@@ -135,41 +135,44 @@ export function WhereHybridLostPost() {
           </span>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse font-mono text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse font-mono text-[11.5px] sm:text-sm">
             <thead>
-              <tr className="border-b border-border/60 text-[10px] sm:text-[11px] uppercase tracking-wider text-text-secondary/70 bg-background/40">
-                <th className="py-3 px-4 sm:px-5 font-medium">Mode</th>
-                <th className="py-3 px-4 sm:px-5 font-medium text-right">Recall@5</th>
-                <th className="py-3 px-4 sm:px-5 font-medium text-right">MRR@5</th>
-                <th className="py-3 px-4 sm:px-5 font-medium text-right whitespace-nowrap">Median latency</th>
+              <tr className="border-b border-border/60 text-[9.5px] sm:text-[11px] uppercase tracking-normal sm:tracking-wider text-text-secondary/70 bg-background/40">
+                <th className="py-2.5 sm:py-3.5 pl-3 pr-1.5 sm:px-5 font-medium">Mode</th>
+                <th className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 font-medium text-right">Recall@5</th>
+                <th className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 font-medium text-right">MRR@5</th>
+                <th className="py-2.5 sm:py-3.5 pl-1.5 pr-3 sm:px-5 font-medium text-right whitespace-nowrap">
+                  <span className="sm:hidden">p50</span>
+                  <span className="hidden sm:inline">Median latency</span>
+                </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-border/40">
               <tr className="hover:bg-white/[0.02] transition-colors">
-                <td className="py-3.5 px-4 sm:px-5 text-text-primary font-medium">Dense</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-secondary">0.958</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-[#60a5fa] font-semibold">0.917</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-secondary whitespace-nowrap">18.0 ms</td>
+                <td className="py-2.5 sm:py-3.5 pl-3 pr-1.5 sm:px-5 text-text-primary font-medium">Dense</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-secondary">0.958</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-[#60a5fa] font-semibold">0.917</td>
+                <td className="py-2.5 sm:py-3.5 pl-1.5 pr-3 sm:px-5 text-right text-text-secondary whitespace-nowrap">18.0 ms</td>
               </tr>
               <tr className="hover:bg-white/[0.02] transition-colors">
-                <td className="py-3.5 px-4 sm:px-5 text-text-primary font-medium">BM25</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-secondary">0.750</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-secondary">0.740</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-primary font-semibold whitespace-nowrap">0.7 ms</td>
+                <td className="py-2.5 sm:py-3.5 pl-3 pr-1.5 sm:px-5 text-text-primary font-medium">BM25</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-secondary">0.750</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-secondary">0.740</td>
+                <td className="py-2.5 sm:py-3.5 pl-1.5 pr-3 sm:px-5 text-right text-text-primary font-semibold whitespace-nowrap">0.7 ms</td>
               </tr>
               <tr className="bg-accent/[0.04] hover:bg-accent/[0.07] transition-colors">
-                <td className="py-3.5 px-4 sm:px-5 text-text-primary font-medium">Hybrid</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-[#60a5fa] font-semibold">0.979</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-primary font-semibold">0.823</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-primary whitespace-nowrap">19.8 ms</td>
+                <td className="py-2.5 sm:py-3.5 pl-3 pr-1.5 sm:px-5 text-text-primary font-medium">Hybrid</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-[#60a5fa] font-semibold">0.979</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-primary font-semibold">0.823</td>
+                <td className="py-2.5 sm:py-3.5 pl-1.5 pr-3 sm:px-5 text-right text-text-primary whitespace-nowrap">19.8 ms</td>
               </tr>
               <tr className="hover:bg-white/[0.02] transition-colors">
-                <td className="py-3.5 px-4 sm:px-5 text-text-primary font-medium whitespace-nowrap">Hybrid + re-rank</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-primary font-semibold">1.000</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right text-text-primary font-semibold">0.951</td>
-                <td className="py-3.5 px-4 sm:px-5 text-right whitespace-nowrap">
+                <td className="py-2.5 sm:py-3.5 pl-3 pr-1.5 sm:px-5 text-text-primary font-medium whitespace-nowrap">Hybrid + re-rank</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-primary font-semibold">1.000</td>
+                <td className="py-2.5 sm:py-3.5 px-1.5 sm:px-5 text-right text-text-primary font-semibold">0.951</td>
+                <td className="py-2.5 sm:py-3.5 pl-1.5 pr-3 sm:px-5 text-right whitespace-nowrap">
                   <span className="text-text-primary font-semibold">1,578.9 ms</span>
-                  <span className="ml-2 inline-block text-[10px] px-1.5 py-0.5 rounded bg-background/80 border border-border text-text-secondary">
+                  <span className="block sm:inline-block sm:ml-2 text-[9.5px] sm:text-[10px] text-text-secondary sm:px-1.5 sm:py-0.5 sm:rounded sm:bg-background/80 sm:border sm:border-border">
                     ~80× CPU
                   </span>
                 </td>
@@ -199,17 +202,14 @@ export function WhereHybridLostPost() {
           <span className="block font-mono text-[10px] uppercase tracking-widest text-accent mb-1.5">
             Source &amp; Reproducibility
           </span>
-          <div className="text-sm text-text-secondary break-words">
-            Full code and benchmark report:{' '}
-            <a
-              href="https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-accent underline underline-offset-4 decoration-accent/40 hover:decoration-accent font-mono text-xs break-all sm:break-normal"
-            >
-              ai-engineering-lab/labs/03-hybrid-rag-eval/benchmark_report.md
-            </a>
-          </div>
+          <a
+            href="https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-accent underline underline-offset-4 decoration-accent/40 hover:decoration-accent font-mono text-xs sm:text-[13px]"
+          >
+            View benchmark_report.md &amp; full code ↗
+          </a>
         </div>
         <a
           href="https://maadan-dev.github.io/ai-engineering-lab/"

@@ -40,8 +40,25 @@ export function Navigation() {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: E as any }}
     >
+      {/* Top edge mask so scrolled content never peeks above the floating pill */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          height: '100%',
+          background: 'linear-gradient(to bottom, #050505 0%, #050505 55%, rgba(5,5,5,0.78) 80%, rgba(5,5,5,0) 100%)',
+          opacity: scrolled && showNav ? 1 : 0,
+          pointerEvents: 'none',
+          transition: 'opacity 0.4s ease',
+        }}
+      />
       <div
         style={{
+          position: 'relative',
+          zIndex: 1,
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
