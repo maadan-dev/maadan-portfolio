@@ -10,10 +10,12 @@ import { HallucinationPost } from '../components/blog/posts/HallucinationPost';
 import { MotivationPost } from '../components/blog/posts/MotivationPost';
 import { DavidorlahPost } from '../components/blog/posts/DavidorlahPost';
 import { BugWasntWherePost } from '../components/blog/posts/BugWasntWherePost';
+import { WhereHybridLostPost } from '../components/blog/posts/WhereHybridLostPost';
 import { TableOfContents } from '../components/blog/TableOfContents';
 import { PostInteractions } from '../components/blog/PostInteractions';
 
 const postContent: Record<string, React.ComponentType> = {
+  'where-hybrid-search-lost': WhereHybridLostPost,
   'hallucination-architecture': HallucinationPost,
   'motivation-is-a-bug': MotivationPost,
   'client-side-pdf-generator': DavidorlahPost,
@@ -102,7 +104,7 @@ export function BlogPost({ slug: propSlug }: { slug?: string }) {
           transition={{ duration: 0.6 }}
         >
           <p className="text-text-secondary mb-4 italic">
-            "The room you’re in is already deciding how far you go."
+            "{post.closingQuote || 'The room you’re in is already deciding how far you go.'}"
           </p>
           <Link
             href="/#contact"

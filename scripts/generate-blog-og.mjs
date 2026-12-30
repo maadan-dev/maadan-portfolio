@@ -14,6 +14,10 @@ async function generateBlogOGImages() {
   await page.setViewport({ width: 1200, height: 630 });
 
   for (const post of posts) {
+    if (post.customOg) {
+      console.log(`Skipping custom OG image for ${post.slug}`);
+      continue;
+    }
     // Load the blog OG template
     const templatePath = path.join(__dirname, 'blog-og-template.html');
     await page.goto(`file://${templatePath}`);

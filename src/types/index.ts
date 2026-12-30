@@ -41,5 +41,6 @@ export interface BlogPost {
   readTime: string;
   category: string;
   ogImage?: string;
+  closingQuote?: string;
 }
 

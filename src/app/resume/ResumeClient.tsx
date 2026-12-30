@@ -570,11 +570,17 @@ export function ResumeClient() {
                             <span>{proj.secondaryLink.label}</span>
                           </a>
                         )}
-                        {proj.extraLinks?.map((item) => (
-                          <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
-                            <span>{item.label}</span>
-                          </a>
-                        ))}
+                        {proj.extraLinks?.map((item) =>
+                          item.href.startsWith('/') ? (
+                            <Link key={item.href} href={item.href} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-xs font-medium text-accent hover:bg-accent/20 transition-colors">
+                              <span>{item.label}</span>
+                            </Link>
+                          ) : (
+                            <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
+                              <span>{item.label}</span>
+                            </a>
+                          )
+                        )}
                         {proj.link && (
                           <a href={proj.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-border text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-white/10 transition-colors">
                             <span>Live</span>

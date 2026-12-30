@@ -18,6 +18,8 @@ export type CompanionLab = {
   liveLabel?: string;
   extraUrl?: string;
   extraLabel?: string;
+  blogUrl?: string;
+  blogLabel?: string;
 };
 
 export const REPO_URL = "https://github.com/maadan-dev/python-project-series";
@@ -41,6 +43,8 @@ export const companionLabs: CompanionLab[] = [
     liveLabel: "Open Studio Workbench",
     extraUrl: "https://github.com/maadan-dev/ai-engineering-lab/blob/main/labs/03-hybrid-rag-eval/benchmark_report.md",
     extraLabel: "Lab 03 Benchmark Report",
+    blogUrl: "/blog/where-hybrid-search-lost",
+    blogLabel: "Read Benchmark Essay",
   },
   {
     title: "Python Dojo",

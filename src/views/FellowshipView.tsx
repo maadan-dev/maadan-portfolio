@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import {
   projects,
   projectUrl,
@@ -167,6 +168,14 @@ export function FellowshipView() {
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                       {lab.liveLabel || "Try Live"} ↗
                     </a>
+                  )}
+                  {lab.blogUrl && (
+                    <Link
+                      href={lab.blogUrl}
+                      className="font-mono text-xs uppercase tracking-widest text-accent hover:text-white border-b border-accent/40 hover:border-white pb-0.5 transition-colors"
+                    >
+                      {lab.blogLabel || "Blog Write-up"} →
+                    </Link>
                   )}
                   {lab.extraUrl && (
                     <a

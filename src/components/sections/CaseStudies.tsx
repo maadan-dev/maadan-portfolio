@@ -422,17 +422,27 @@ function FeaturedRow({ project, isVideo, isReversed, num, idx }: FeaturedRowProp
                 {project.secondaryLink.label} ↗
               </a>
             )}
-            {project.extraLinks?.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
-              >
-                {item.label} ↗
-              </a>
-            ))}
+            {project.extraLinks?.map((item) =>
+              item.href.startsWith('/') ? (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="font-mono text-[10px] uppercase tracking-wider text-[#60a5fa] hover:text-white transition-colors whitespace-nowrap"
+                >
+                  {item.label} →
+                </Link>
+              ) : (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 hover:text-[#60a5fa] transition-colors whitespace-nowrap"
+                >
+                  {item.label} ↗
+                </a>
+              )
+            )}
             {project.caseStudy && (
               <Link
                 href={project.caseStudy}

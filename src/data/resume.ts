@@ -91,6 +91,10 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     },
     extraLinks: [
       {
+        label: "Blog Write-up",
+        href: "/blog/where-hybrid-search-lost",
+      },
+      {
         label: "Math Playground",
         href: "https://maadan-dev.github.io/ai-engineering-lab/playground.html",
       },

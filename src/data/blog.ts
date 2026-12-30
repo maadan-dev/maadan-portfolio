@@ -7,9 +7,20 @@ export interface PostMeta {
   readTime: string;
   category: string;
   ogImage?: string;
+  closingQuote?: string;
 }
 
 export const posts: PostMeta[] = [
+  {
+    slug: "where-hybrid-search-lost",
+    title: "I Benchmarked Dense, BM25, Hybrid (RRF), and Cross-Encoder Re-Ranking on a CPU Laptop. Here’s Where Hybrid Lost",
+    subtitle: "Hybrid search is supposed to be the upgrade. On my test set, it made paraphrased questions worse — dropping semantic MRR@5 from 0.950 to 0.675.",
+    date: "December 30, 2026",
+    readTime: "4 min read",
+    category: "Engineering Deep Dive",
+    ogImage: "/og/blog/where-hybrid-search-lost.jpg?v=2",
+    closingQuote: "Assumptions tell you what should win. Benchmarks tell you what actually broke."
+  },
   {
     slug: "the-bug-wasnt-where-i-was-looking",
     title: "The Bug Wasn't Where I Was Looking",
