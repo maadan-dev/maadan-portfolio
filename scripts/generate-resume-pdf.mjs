@@ -217,7 +217,7 @@ const html = `<!DOCTYPE html>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
       <div class="skill-row"><span class="skill-label">Core Engineering:</span> Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Docker, Git &amp; GitHub Actions</div>
-      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Hybrid RAG (FAISS, BM25, RRF, Reranking), Retrieval Evals (Recall@K, MRR), Tool-Calling Agents, Structured Outputs, Groq/Gemini</div>
+      <div class="skill-row"><span class="skill-label">AI &amp; LLM Systems:</span> Hybrid RAG (FAISS, BM25, RRF, Reranking), Retrieval Evals (Recall@K/MRR), LangGraph Agents, Structured Outputs, Groq/Gemini</div>
       <div class="skill-row"><span class="skill-label">Working Familiarity / Delivery:</span> Go (net/http &amp; testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid &amp; Admin GraphQL, Supabase</div>
     </div>
   </section>
@@ -355,8 +355,8 @@ const html = `<!DOCTYPE html>
       <div class="entry-meta">2019 – 2024</div>
     </div>
     <ul class="cert-list">
-      <li><strong>Hugging Face</strong> — AI Agents Unit 1: Fundamentals of Agents (100%) &amp; LLM Unit 1: Fundamentals of LLMs (100%) (Dec 2026)</li>
-      <li><strong>freeCodeCamp</strong> — Python Developer Certification (August 2026) &middot; Responsive Web Design (June 2022)</li>
+      <li><strong>Hugging Face</strong> — AI Agents Course: Certificate of Excellence (40% GAIA Level 1 via LangGraph + Groq <code>openai/gpt-oss-120b</code>, Dec 2026)</li>
+      <li><strong>freeCodeCamp</strong> — Python Developer Certification (August 2026)</li>
     </ul>
   </section>
 </body>

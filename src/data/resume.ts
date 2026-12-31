@@ -69,7 +69,7 @@ export const RESUME_SKILLS = [
   {
     title: "AI & LLM Systems",
     category: "ai",
-    skills: ["Hybrid RAG (FAISS, BM25, RRF, Reranking)", "Retrieval Evaluation (Recall@K, MRR)", "Tool-Calling Agents", "Structured Outputs", "Prompt Engineering", "Groq / Gemini APIs"],
+    skills: ["Hybrid RAG (FAISS, BM25, RRF, Reranking)", "Retrieval Evaluation (Recall@K, MRR)", "Tool-Calling Agents (LangGraph)", "Structured Outputs", "Prompt Engineering", "Groq / Gemini APIs"],
   },
   {
     title: "Working Familiarity / Delivery",
@@ -216,13 +216,7 @@ export const RESUME_EDUCATION: ResumeEducation[] = [
 
 export const RESUME_CERTIFICATIONS: ResumeCertification[] = [
   {
-    name: "AI Agents Course: Unit 1 — Fundamentals of Agents (100%)",
-    issuer: "Hugging Face",
-    date: "December 2026",
-    category: "ai",
-  },
-  {
-    name: "LLM Course: Unit 1 — Fundamentals of LLMs (100%)",
+    name: "AI Agents Course — Certificate of Excellence (40% GAIA Level 1 via LangGraph + Groq openai/gpt-oss-120b)",
     issuer: "Hugging Face",
     date: "December 2026",
     category: "ai",
@@ -232,11 +226,5 @@ export const RESUME_CERTIFICATIONS: ResumeCertification[] = [
     issuer: "freeCodeCamp",
     date: "August 2026",
     category: "backend",
-  },
-  {
-    name: "Responsive Web Design",
-    issuer: "freeCodeCamp",
-    date: "June 2022",
-    category: "delivery",
   },
 ];

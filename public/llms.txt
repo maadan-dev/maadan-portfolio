@@ -6,12 +6,12 @@
 
 Yekeen Maadan (brand: Maadan Dev) is a Mathematics graduate (FUNAAB) and AI & Backend Engineer specializing in Python backend systems, from-scratch ML/math fundamentals, and anti-hallucination LLM orchestration. Alongside core AI & backend work, he has delivered commercial Shopify storefronts, automated GraphQL catalog pipelines, and client-side document tools for paying clients in Nigeria and Canada.
 
-Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja, Lagos, July 2026) — selected from ~50,000 applicants after completing the 30-day Go/Unix systems Piscine (100% quest completion, 85% final checkpoint). Completed Hugging Face AI Agents Course Unit 1: Fundamentals of Agents (100%, December 2026) and Hugging Face LLM Course Unit 1: Fundamentals of LLMs (100%, December 2026).
+Currently enrolled in the Learn2Earn AI Engineering Fellowship (Cohort 2, Ikeja, Lagos, July 2026) — selected from ~50,000 applicants after completing the 30-day Go/Unix systems Piscine (100% quest completion, 85% final checkpoint). Earned the Hugging Face AI Agents Course Certificate of Excellence (December 2026) by scoring 40% exact match (8/20, passing bar 30%) on the GAIA Level 1 benchmark with a LangGraph ReAct agent on Groq (`openai/gpt-oss-120b`, `https://github.com/maadan-dev/gaia-langgraph-agent`), and holds freeCodeCamp's Python Developer Certification.
 
 ## Skills
 
 - Core Engineering: Python, NumPy, FastAPI, SQL / SQLite, Pydantic, Pytest, REST APIs, Git & GitHub Actions
-- AI & LLM Systems: Hybrid RAG (FAISS, BM25, RRF, Cross-Encoder Reranking), Retrieval Evaluation (Recall@K, MRR, latency), Tool-Calling Agents, Structured Outputs, Prompt Engineering, Groq / Gemini APIs
+- AI & LLM Systems: Hybrid RAG (FAISS, BM25, RRF, Cross-Encoder Reranking), Retrieval Evaluation (Recall@K, MRR, latency), Tool-Calling Agents (LangGraph), Structured Outputs, Prompt Engineering, Groq / Gemini APIs
 - Working Familiarity / Client Delivery: Go (net/http & testing), JavaScript / TypeScript, React / Next.js, Shopify Liquid & Admin GraphQL, Supabase
 
 ## Core AI & Backend Projects
